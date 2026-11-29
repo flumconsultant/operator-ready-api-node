@@ -1,0 +1,313 @@
+{
+  "estado": "borrador",
+  "fecha": "2026-11-29",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "hay-que-informar-a-los-trabajadores-antes-de-usar-ia",
+    "titulo": "¿Hay que informar al comité antes de usar IA?",
+    "entradilla": "Sí, cuando el sistema influye en decisiones sobre personas. En España, el Estatuto de los Trabajadores obliga a informar al comité de los parámetros y reglas de cualquier algoritmo que afecte a las condiciones de trabajo o al empleo, sea o no IA. En la Unión Europea, el AI Act añade el deber de avisar a los representantes y a los afectados antes de usar en el trabajo un sistema de alto riesgo. Lo difícil casi nunca es redactar el aviso: es saber qué sistemas de la empresa ya toman ese tipo de decisiones.",
+    "descripcion": "Sí, si el algoritmo influye en condiciones de trabajo o empleo. Lo difícil no es el aviso, es saber qué sistemas ya deciden sobre personas.",
+    "linkedin": {
+      "texto": "Muchas empresas creen que el deber de informar a la plantilla sobre IA empieza el día que lanzan un proyecto de IA.\n\nLa obligación sigue a la decisión, no a la etiqueta. El software de turnos o el filtro de CV que se compró hace años ya entra, y casi nadie lo tiene inventariado.\n\nQué sistemas entran, quién es el dueño del aviso y qué hay que contar.",
+      "hashtags": [
+        "IA",
+        "Personas",
+        "Gobierno"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Sí, cuando el sistema influye en decisiones sobre personas. En España, el Estatuto de los Trabajadores obliga a informar al comité de los parámetros y reglas de cualquier algoritmo que afecte a las condiciones de trabajo o al empleo, sea o no IA. En la Unión Europea, el AI Act añade el deber de avisar a los representantes y a los afectados antes de usar en el trabajo un sistema de alto riesgo. Lo difícil casi nunca es redactar el aviso: es saber qué sistemas de la empresa ya toman ese tipo de decisiones."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por cómo suele plantearse la pregunta. Alguien propone usar un modelo para preseleccionar candidatos, y RR. HH. pregunta si hay que contárselo antes al comité de empresa. La conversación gira entonces alrededor de ese proyecto nuevo. Es una buena pregunta formulada demasiado tarde y sobre el sistema equivocado."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las decisiones automatizadas sobre personas llevan años funcionando. El programa que arma los cuadrantes de turnos, la herramienta que puntúa la productividad en un almacén, el filtro del sistema de selección que descarta CV por palabras clave, el módulo que reparte rutas entre repartidores. Se compraron como software de gestión y nadie los llamó IA. Para la ley española eso da igual: lo que activa el deber de informar es que un algoritmo intervenga en decisiones sobre condiciones de trabajo o empleo, no la tecnología que lleva dentro."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Tenemos que informar a los trabajadores o al comité de empresa antes de usar IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En España, sí, y desde 2021. La Ley 12/2021, conocida como ley rider, añadió al artículo 64.4.d del Estatuto de los Trabajadores el derecho del comité de empresa a ser informado de los parámetros, reglas e instrucciones en que se basan los algoritmos o sistemas de inteligencia artificial que afectan a decisiones sobre condiciones de trabajo, acceso y mantenimiento del empleo, incluida la elaboración de perfiles. Nació pensando en el reparto, pero se aplica a cualquier sector. El Ministerio de Trabajo publicó en 2022 una guía práctica sobre cómo cumplir esa obligación."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A eso se suma el Reglamento europeo de IA. Su artículo 26.7 obliga al empleador que vaya a usar un sistema de alto riesgo en el lugar de trabajo a informar, antes de ponerlo en marcha, a los representantes de los trabajadores y a las personas afectadas. El anexo III considera de alto riesgo, entre otros, los sistemas que se usan para seleccionar personal, decidir ascensos o despidos, asignar tareas según el comportamiento o los rasgos de cada persona, y supervisar o evaluar su desempeño. El calendario de las obligaciones de alto riesgo se ha discutido en Bruselas y conviene confirmarlo con el área legal, pero el sentido no cambia: se informa antes, no después. Fuera de Europa la obligación varía mucho por país; el razonamiento operativo sigue valiendo, porque la plantilla se entera igual."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El alcance",
+        "texto": "La obligación sigue a la decisión, y por eso el primer trabajo es un inventario"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Si el deber se activa por lo que el sistema decide, hay que saber qué decide cada sistema, y ese inventario casi nunca existe. TI tiene la lista de aplicaciones contratadas, RR. HH. tiene la lista de procesos, y nadie ha cruzado las dos para preguntar en cuáles una regla automática influye en quién entra, quién trabaja qué turno, quién recibe un incentivo o quién sale."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en un centro logístico que usa un sistema de gestión de almacén con un módulo que mide las líneas preparadas por hora y marca a quien queda por debajo del objetivo. Ese módulo alimenta la decisión de renovar contratos temporales. Nadie lo compró como IA, pero interviene en el mantenimiento del empleo, y si la empresa no sabe explicar cómo funciona, el problema ya no es el aviso."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Señales de sistemas que nadie ha mirado:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Turnos, rutas o cargas de trabajo que se generan solos y el mando solo retoca.",
+          "El sistema de selección ordena o descarta candidatos antes de que una persona los vea.",
+          "Existen indicadores de productividad individual calculados por software que se usan en evaluaciones o renovaciones.",
+          "Nadie en RR. HH. sabe decir qué variables usa el proveedor para puntuar, ni si se pueden pedir."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El dueño",
+        "texto": "El deber de informar tiene un dueño que nadie ha nombrado"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es quién responde cuando el comité pide la información. RR. HH. habla con el comité pero no conoce los parámetros, TI conoce el sistema pero no la relación laboral, y legal sabe qué exige la norma pero no qué hace el software. Y quien de verdad conoce las reglas del algoritmo suele ser el proveedor, que no tiene ninguna obligación de contarlas si el contrato no lo dice."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la decisión que más ayuda es poner un nombre al deber, normalmente en RR. HH., con un apoyo fijo de TI y de legal. Y llevar esa obligación a compras: cada contrato de software que toque a personas debería incluir una cláusula por la que el proveedor entregue, en lenguaje comprensible, qué datos usa su sistema, qué pesa más en el resultado y qué se puede configurar. Sin ella, la empresa debe explicar algo que no puede conocer."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El deber de informar no se activa por la palabra IA, se activa cuando una regla automática decide algo sobre una persona.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El momento",
+        "texto": "Informar antes del despliegue cuesta menos que explicar después"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El miedo habitual es que avisar al comité frene el proyecto. Suele ocurrir lo contrario. Si la plantilla descubre el sistema cuando alguien no entiende por qué le cambió el turno, la conversación empieza desde la sospecha. Si se informa con el sistema todavía en diseño, las preguntas del comité funcionan como una revisión gratuita: quien trabaja en el almacén sabe antes que nadie qué variable va a castigar a quien hace el trabajo más difícil."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Informar tampoco obliga a entregar el código ni secretos del proveedor. La norma habla de parámetros, reglas e instrucciones: qué entra en la decisión, qué pesa y qué hace una persona con el resultado. Si eso no cabe en una página, la empresa está usando un sistema que tampoco sabría defender ante un inspector."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Qué contar",
+        "texto": "Tres preguntas bastan para que la información sea útil"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Qué decisión toca el sistema",
+            "definicion": "Selección, turnos, asignación de tareas, evaluación, incentivos o salida. Importa porque es lo que determina si entra en el artículo 64.4.d y si es de alto riesgo según el AI Act, y porque es lo primero que el comité necesita para entender el alcance."
+          },
+          {
+            "termino": "2. Qué datos usa y qué pesa más en el resultado",
+            "definicion": "Las variables de entrada, cuáles tienen más peso y cuáles se excluyen a propósito. Importa porque es donde aparecen los sesgos que nadie buscó, como un indicador de velocidad que penaliza a quien tiene reducción de jornada."
+          },
+          {
+            "termino": "3. Quién revisa el resultado y cómo se reclama",
+            "definicion": "Qué persona valida la decisión antes de que tenga efecto y por qué vía puede alguien pedir que se revise. Importa porque convierte un sistema opaco en uno supervisado, y porque el RGPD ya da a las personas derechos frente a las decisiones basadas solo en tratamiento automatizado."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Pide a RR. HH. y a TI una sola tabla que cruce los procesos de personas con el software que interviene en cada uno, y marca dónde una regla automática influye en quién entra, qué turno hace, cómo se le evalúa o si continúa. Esa tabla es el inventario que exige la ley y el borrador de lo que hay que contar al comité."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué dice el artículo 64.4.d del Estatuto de los Trabajadores sobre algoritmos?",
+            "respuesta": "Reconoce al comité de empresa el derecho a ser informado de los parámetros, reglas e instrucciones en que se basan los algoritmos o sistemas de inteligencia artificial que afectan a decisiones sobre condiciones de trabajo, acceso y mantenimiento del empleo, incluida la elaboración de perfiles. Lo introdujo la Ley 12/2021, la llamada ley rider. Se aplica a cualquier empresa y sector, no solo a plataformas de reparto, y no exige que el sistema sea de IA: basta con que sea un algoritmo que influya en esas decisiones."
+          },
+          {
+            "pregunta": "¿Qué exige el AI Act a las empresas que usan IA con sus trabajadores?",
+            "respuesta": "El artículo 26.7 del Reglamento europeo de IA obliga al empleador que vaya a usar un sistema de alto riesgo en el lugar de trabajo a informar a los representantes de los trabajadores y a las personas afectadas antes de ponerlo en marcha. Son de alto riesgo, entre otros, los sistemas para seleccionar personal, decidir ascensos o despidos, asignar tareas y supervisar o evaluar el desempeño. El calendario de aplicación de estas obligaciones conviene confirmarlo con el área legal."
+          },
+          {
+            "pregunta": "¿Hay que informar al comité de empresa si el software no es de inteligencia artificial?",
+            "respuesta": "En España, sí, si el software usa un algoritmo que interviene en decisiones sobre condiciones de trabajo o empleo. La obligación del Estatuto de los Trabajadores habla de algoritmos o sistemas de IA, así que un programa de turnos o un filtro de candidatos basado en reglas fijas también entra. El inventario debe partir de las decisiones sobre personas, no de los proyectos de IA."
+          },
+          {
+            "pregunta": "¿Informar al comité obliga a revelar el código o los secretos del proveedor?",
+            "respuesta": "No. Lo que se informa son los parámetros, reglas e instrucciones del sistema: qué datos usa, qué pesa más en el resultado y qué hace una persona con él. Eso se puede explicar en lenguaje comprensible sin entregar el código. Para poder hacerlo, conviene que el contrato con el proveedor le obligue a facilitar esa información a la empresa."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La obligación suele llegar a dirección como un trámite legal más. Pero cumplirla bien exige algo que la empresa necesita de todos modos: saber qué reglas automáticas deciden hoy sobre su gente. La pregunta para el comité de dirección es concreta: si mañana el comité de empresa pidiera esa lista, ¿cuánto tardaría la empresa en tenerla?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué sistemas deciden hoy sobre las personas de tu empresa",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "do-we-have-to-tell-the-works-council-before-using-ai",
+    "titulo": "Must we tell the works council before using AI?",
+    "entradilla": "Yes, whenever the system shapes decisions about people. In Spain, the Workers' Statute requires employers to tell the works council the parameters and rules of any algorithm that affects working conditions or employment, whether or not it is AI. Across the European Union, the AI Act adds a duty to inform worker representatives and affected staff before a high-risk system is used at work. The hard part is rarely writing the notice. It is knowing which of your systems already make those decisions.",
+    "descripcion": "Yes, if an algorithm shapes working conditions or employment. The notice is easy. Knowing which systems already decide about people is not.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Yes, whenever the system shapes decisions about people. In Spain, the Workers' Statute requires employers to tell the works council the parameters and rules of any algorithm that affects working conditions or employment, whether or not it is AI. Across the European Union, the AI Act adds a duty to inform worker representatives and affected staff before a high-risk system is used at work. The hard part is rarely writing the notice. It is knowing which of your systems already make those decisions."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with how the question usually comes up in a leadership meeting. Someone proposes using a model to shortlist candidates or allocate tasks in an operations centre, and HR asks whether the works council needs to hear about it first. The discussion then centres on that one new project: how to announce it, when, in what tone. It is a good question, asked too late and about the wrong system."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Automated decisions about people have been running in operations for years. The tool that builds shift rosters, the software that scores productivity in a warehouse, the applicant tracking filter that drops CVs on keywords, the module that splits routes between drivers. They were bought as management software and nobody called them AI. Spanish law doesn't care: what triggers the duty is an algorithm taking part in decisions about working conditions or employment, not the technology inside it."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Do we have to inform workers or the works council before using AI?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In Spain, yes, and since 2021. Law 12/2021, known as the rider law, added to Article 64.4.d of the Workers' Statute the works council's right to be told the parameters, rules and instructions behind algorithms or AI systems that affect decisions on working conditions, access to and retention of employment, including profiling. It was written with delivery platforms in mind, but it applies to every company in every sector. The Ministry of Labour published a practical guide on meeting the obligation in 2022."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The EU AI Act sits on top of that. Article 26.7 requires an employer about to use a high-risk system in the workplace to inform worker representatives and the affected people before putting it into service. Annex III treats as high-risk, among others, systems used to recruit, decide promotions or dismissals, allocate tasks based on individual behaviour or traits, and monitor or evaluate performance. The timetable for the high-risk obligations has been debated in Brussels, so confirm it with your legal team. The direction doesn't change: you inform before, not after."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Outside Spain and the EU, the legal duty varies widely and in many countries doesn't exist in this form. The operational argument here still holds, because staff find out anyway and trust is won or lost the same way."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Scope",
+        "texto": "The duty follows the decision, so the first job is an inventory"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "If what triggers the duty is what a system decides, the only way to comply is to know what each system decides. That inventory almost never exists. IT has the list of licensed applications, HR has the list of processes, and nobody has laid one over the other to ask where an automatic rule shapes who gets hired, who works which shift, who earns a bonus or who leaves."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a distribution centre running a warehouse management system with a module that tracks lines picked per hour and flags anyone below target. That module feeds performance conversations and, sometimes, the decision on whether to renew a temporary contract. Nobody bought it as AI, yet it is an algorithm involved in retention. If the works council asks about it and the company can't explain how it works, the issue is no longer the notice. The company doesn't know its own rules."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs there are systems inside the scope that nobody has looked at:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Rosters, routes or workloads are generated automatically and supervisors only tweak them.",
+          "The recruiting system ranks or rejects candidates before a person sees them.",
+          "Software calculates individual productivity scores that are used in reviews or contract renewals.",
+          "Nobody in HR can say which variables the vendor uses to score people, or whether you're entitled to ask."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Ownership",
+        "texto": "The duty to inform has an owner nobody has named"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters is who answers when the works council asks. HR talks to the council but doesn't know the parameters. IT knows the system but not the employment relationship. Legal knows what the rule requires but not what the software does. And the party that actually knows the algorithm's rules is usually the vendor, which has no duty to share them unless the contract says so."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "So the most useful decision is to put a name on the duty, normally in HR, with standing support from IT and legal. Then take it to procurement: every software contract that touches people should require the vendor to explain, in plain language, what data the system uses, what weighs most in the result and what can be configured. Without that clause, the company is obliged to explain something it has no right to know."
+      },
+      {
+        "tipo": "cita",
+        "texto": "The duty to inform isn't triggered by the word AI. It is triggered when an automatic rule decides something about a person.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Timing",
+        "texto": "Informing before rollout costs less than explaining afterwards"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The usual fear is that telling the council will stall the project. In practice the opposite happens. If staff discover the system on their own, say when someone can't work out why their shift changed, the conversation starts from suspicion and every explanation sounds like an excuse. Inform while the system is still being designed and the council's questions become a free review: the people on the warehouse floor know before anyone which variable will punish whoever does the hardest work."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Nor does informing mean handing over code or vendor trade secrets. The law speaks of parameters, rules and instructions: what goes into the decision, what weighs most and what a person does with the result. That fits on one page. If it doesn't, the company is running a system it couldn't defend in front of a judge or a labour inspector either."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What to tell",
+        "texto": "Three questions are enough to make the information useful"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Which decision the system touches",
+            "definicion": "Hiring, shifts, task allocation, evaluation, incentives or exit. Why it matters: this decides whether Article 64.4.d applies and whether the AI Act treats it as high-risk, and it is the first thing the council needs to grasp the scope."
+          },
+          {
+            "termino": "2. What data it uses and what weighs most",
+            "definicion": "The input variables, which carry most weight and which are deliberately excluded. Why it matters: this is where unintended bias shows up, such as a speed metric that penalises people on reduced hours."
+          },
+          {
+            "termino": "3. Who reviews the result and how to challenge it",
+            "definicion": "Which person validates the decision before it takes effect, and how someone can ask for it to be reviewed. Why it matters: it turns an opaque system into a supervised one, and the GDPR already gives people rights over decisions based solely on automated processing."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Ask HR and IT to map, in a single table, each people process against the software involved in it, and flag every case where an automatic rule shapes who gets in, which shift they work, how they are evaluated or whether they stay. That table is both the inventory the law expects and the draft of what the council needs to hear. Then name an owner and review the contracts of every vendor on the flagged rows."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What does Article 64.4.d of Spain's Workers' Statute say about algorithms?",
+            "respuesta": "It gives the works council the right to be told the parameters, rules and instructions behind algorithms or AI systems that affect decisions on working conditions, access to and retention of employment, including profiling. It was introduced by Law 12/2021, the so-called rider law. It applies to every company and sector, not only delivery platforms, and the system doesn't have to be AI: any algorithm that shapes those decisions is covered."
+          },
+          {
+            "pregunta": "What does the EU AI Act require from employers using AI with their staff?",
+            "respuesta": "Article 26.7 requires an employer about to use a high-risk AI system in the workplace to inform worker representatives and the affected people before putting it into service. High-risk systems include, among others, those used to recruit, decide promotions or dismissals, allocate tasks, and monitor or evaluate performance. Confirm the application timetable for these obligations with your legal team."
+          },
+          {
+            "pregunta": "Do we have to inform the works council if the software isn't AI?",
+            "respuesta": "In Spain, yes, if the software uses an algorithm that takes part in decisions on working conditions or employment. The Workers' Statute refers to algorithms or AI systems, so a rostering tool or a rule-based candidate filter is covered too. That is why the inventory should start from decisions about people, not from the list of AI projects."
+          },
+          {
+            "pregunta": "Does informing the works council mean disclosing code or vendor secrets?",
+            "respuesta": "No. What you share are the system's parameters, rules and instructions: what data it uses, what weighs most in the result and what a person does with it. That can be explained in plain language without handing over code. To be able to do it, the vendor contract should oblige the vendor to give the company that information."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The duty to inform usually reaches leadership as one more legal formality, and gets handled as one. Doing it properly, though, demands something the company needs anyway: knowing which automatic rules decide things about its people today, and who answers for each. The question for any leadership team is concrete: if the works council asked for that list tomorrow, how long would it take you to produce it?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's review which systems decide things about your people today",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
