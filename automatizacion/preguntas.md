@@ -51,6 +51,7 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Cómo cambiamos la selección de personal ahora que los candidatos usan IA en las entrevistas?
 - ¿Cómo cobramos a los clientes cuando la IA hace buena parte del trabajo que antes facturábamos por horas?
 - ¿Cómo debe usar la IA un directivo sin perder la confianza de su equipo?
+- ¿Puede la IA dejar obsoleto mi modelo de negocio, y cómo lo sé a tiempo?
 
 ## Agentic work
 
@@ -67,6 +68,8 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Cómo se prueba un agente de IA antes de ponerlo en producción?
 - ¿Cuándo basta una automatización tradicional (RPA) y cuándo hace falta un agente de IA?
 - ¿Cómo se le da a un agente de IA el contexto y el conocimiento de la empresa que necesita para trabajar bien?
+- [sin verificar] ¿Cómo preparamos la empresa para que nos compren agentes de IA en nombre de los clientes?
+- [sin verificar] ¿Cuántos agentes de IA tenemos ya funcionando en la empresa y quién los controla?
 
 ## Operating-model reinvention
 
@@ -85,6 +88,8 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Cómo gestionamos la carga de revisión cuando la IA multiplica lo que produce el equipo?
 - Mi CEO quiere ir a por todas con la IA: ¿cómo lo convierto en un plan con sentido?
 - ¿Contratamos más personal administrativo o lo cubrimos con IA?
+- [sin verificar] Si la IA multiplica lo que produce una persona, ¿le subimos el sueldo o le subimos los objetivos?
+- [sin verificar] ¿Cómo anunciamos la estrategia de IA, y los posibles recortes, sin romper la confianza de la plantilla?
 
 ## Value and adoption
 
@@ -113,6 +118,7 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Cuánto presupuestamos en IA por empleado y cómo controlamos el gasto por consumo?
 - ¿Conviene obligar al equipo a usar IA, y qué hacemos con quien se niega?
 - ¿Está la IA intensificando el trabajo y quemando al equipo en lugar de aliviarlo?
+- ¿Debemos medir el uso de IA en la evaluación de desempeño de los empleados?
 
 ## Responsible scale
 
@@ -136,3 +142,11 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Cómo evitamos que el equipo pierda capacidades al delegar en la IA?
 - ¿Permitimos asistentes de IA que graban y resumen las reuniones?
 - ¿Qué hacemos cuando ponemos en producción trabajo hecho por IA que nadie del equipo entiende del todo?
+- ¿Tenemos que informar a los trabajadores o al comité de empresa antes de usar IA o algoritmos que les afectan?
+- ¿Qué nos exige la alfabetización en IA del AI Act y a quién tenemos que formar?
+- ¿Cómo protegemos a la empresa del fraude con voz o vídeo falsos del CEO (deepfakes)?
+- ¿Qué hay que revisar sobre IA antes de comprar o invertir en una empresa (due diligence)?
+- ¿Vale la pena certificarse en ISO 42001?
+- [sin verificar] ¿Pueden nuestros consejeros usar ChatGPT con la documentación del consejo?
+- [sin verificar] ¿Podemos usar IA para evaluar el desempeño de los empleados sin meternos en un problema legal?
+- [sin verificar] ¿Dejamos que empleados no técnicos creen sus propias aplicaciones con IA (vibe coding)?
