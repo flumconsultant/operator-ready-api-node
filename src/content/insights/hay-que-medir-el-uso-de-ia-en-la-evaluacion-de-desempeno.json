@@ -1,0 +1,297 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-11-30",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "value-adoption",
+  "formato": "perspective",
+  "es": {
+    "slug": "hay-que-medir-el-uso-de-ia-en-la-evaluacion-de-desempeno",
+    "titulo": "¿Medir el uso de IA en la evaluación de desempeño?",
+    "entradilla": "No como indicador propio, y menos atado al bonus. Lo que entra en la evaluación se convierte en meta, y una meta de uso se cumple usando, no trabajando mejor. Lo que sí hay que cambiar es qué cuenta como buen resultado: la IA abarató el volumen y la buena presentación, y con eso dejaron de distinguir a quien trabaja bien de quien solo entrega rápido.",
+    "descripcion": "No como métrica propia. Medir el uso premia el consumo. La evaluación debe mirar resultados, criterio al revisar y el estándar de cada proceso.",
+    "linkedin": {
+      "texto": "El uso de IA es el dato más fácil de llevar a la evaluación de desempeño. Ya está en el panel de licencias, por persona y por semana.\n\nPor eso tienta. Y por eso falla: lo que entra en la evaluación se vuelve meta, y una meta de uso se cumple usando.\n\nLo que la IA sí cambió es otra cosa. El volumen y la buena presentación ya no distinguen a quien trabaja bien. ¿Qué mide entonces la evaluación de este año?",
+      "hashtags": ["IA", "Personas", "Liderazgo"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "No como indicador propio, y menos atado al bonus. Lo que entra en la evaluación se convierte en meta, y una meta de uso se cumple usando, no trabajando mejor. Lo que sí hay que cambiar es qué cuenta como buen resultado: la IA abarató el volumen y la buena presentación, y con eso dejaron de distinguir a quien trabaja bien de quien solo entrega rápido."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por cómo llegó la pregunta a los comités. En abril de 2025, el CEO de Shopify publicó un memorando interno en el que decía que el uso de IA pasaba a ser una expectativa básica y que la empresa añadiría preguntas sobre ese uso a sus evaluaciones de desempeño y entre pares. El texto circuló mucho, y desde entonces la idea de llevar la IA a la evaluación dejó de sonar extraña. Para una dirección que compró licencias y no ve el retorno, además, tiene un atractivo evidente: el dato ya existe. El panel del proveedor dice cuántas consultas hace cada persona, cada semana."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ahí empieza el problema. Ese número describe cuánto se consume una herramienta, que es un insumo. La evaluación de desempeño existe para juzgar otra cosa: qué resultado produce una persona en su puesto y con qué criterio lo produce. Mezclar las dos cosas parece una forma de acelerar la adopción y termina cambiando lo que la gente entiende por hacer bien su trabajo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Debemos medir el uso de IA en la evaluación de desempeño de los empleados?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Como indicador con peso propio, no. Lo que sí conviene es revisar la evaluación entera a la luz de la IA, porque varias de sus medidas dejaron de significar lo que significaban. Son dos decisiones distintas y suelen confundirse. La primera añade una casilla; la segunda pregunta si las casillas que ya existían siguen midiendo algo. Estas son las señales de que una empresa tomó la primera y se saltó la segunda:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "El formulario de evaluación tiene una pregunta nueva sobre uso de IA, y el resto del formulario es idéntico al de hace dos años.",
+          "Los objetivos individuales siguen contando entregables por mes, aunque producir un borrador ahora cuesta minutos.",
+          "Nadie mide cuánto trabajo de una persona vuelve corregido desde el paso siguiente del proceso.",
+          "Las personas con más uso registrado no tienen mejores resultados que el resto, y nadie se lo ha preguntado.",
+          "Los mandos no saben decir en qué procesos existe una forma acordada de trabajar con IA."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer motivo",
+        "texto": "Lo que entra en la evaluación deja de ser un dato y pasa a ser una meta"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esto se conoce desde hace décadas en cualquier sistema de incentivos: en cuanto una medida decide el bonus o la promoción, la gente optimiza la medida. Con el uso de IA ocurre más rápido que con casi cualquier otra cosa, porque subir el número no cuesta nada. Basta con pedirle a la herramienta un resumen que no se necesitaba o pasar por ella un correo que ya estaba bien escrito."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en un equipo de análisis de crédito al que se le dice que el uso de IA contará en la evaluación del año. Los analistas empiezan a redactar con el asistente todos los memorandos para el comité. Los memorandos salen más largos, mejor escritos y con más tablas. El comité tarda más en leerlos, encuentra los mismos riesgos que antes y, de vez en cuando, uno que el asistente describió con seguridad y que nadie verificó. El panel de uso dice que el equipo está muy avanzado. La operación dice que el comité trabaja más."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El costo no se queda en el indicador inútil. Una medida de uso le comunica a la persona qué valora la empresa, y lo que comunica es actividad con la herramienta. Quien revisa con cuidado y usa la IA solo donde sirve sale peor evaluado que quien la usa para todo. Es exactamente el comportamiento contrario al que la empresa necesita."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo motivo",
+        "texto": "La IA abarató el volumen y la buena presentación, y con eso dejaron de distinguir a quien trabaja bien"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante años, muchas evaluaciones se apoyaron en dos atajos razonables. Quien producía más solía ser quien dominaba el trabajo, y quien entregaba documentos claros y bien armados solía haber pensado bien el problema. La IA rompió esa relación. Hoy cualquiera produce un informe ordenado, con buena redacción y en poco tiempo. El documento ya no prueba que detrás haya criterio."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Imagina a dos analistas que entregan el mismo informe mensual de costos, igual de limpio y a tiempo. Uno contrastó las cifras con el cierre contable y corrigió dos partidas que el asistente había clasificado mal. El otro no lo hizo. En el formulario de evaluación habitual los dos sacan la misma nota. La diferencia aparece semanas después, cuando el área de finanzas devuelve el segundo informe o, peor, cuando alguien toma una decisión con él."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la conversación útil no es si medir la IA, sino qué medir ahora que el volumen dejó de ser escaso. Lo escaso pasó a ser el criterio: saber qué revisar, qué descartar y cuándo la respuesta de la herramienta no sirve."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Medir el uso de IA premia a quien más consume la herramienta. La evaluación tiene que premiar a quien mejor decide qué hacer con lo que la herramienta produce.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco",
+        "texto": "¿Qué se evalúa entonces en lugar del uso?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tres cosas, que ya existían en la mayoría de los puestos y que ahora hay que mirar de otra forma. Ninguna exige un sistema de medición nuevo; exige que el mando sepa qué está mirando."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. El resultado del puesto, con la vara ajustada",
+            "definicion": "Se sigue evaluando lo que el puesto produce: casos resueltos, cierres a tiempo, clientes retenidos. Pero las metas que dependían del volumen se recalculan donde la IA cambió el esfuerzo que cuesta cada unidad. Una meta de entregables fijada antes de la herramienta premia a quien la usa para inflar el conteo."
+          },
+          {
+            "termino": "2. El criterio, medido aguas abajo",
+            "definicion": "Cuánto trabajo de la persona vuelve corregido desde el paso siguiente, qué errores detectó antes de entregar y qué tan seguido el revisor tiene que rehacer algo. Importa porque es lo único que separa el trabajo revisado del trabajo solo bien presentado, y porque el dato lo tiene quien recibe el trabajo, no el panel de licencias."
+          },
+          {
+            "termino": "3. El estándar del proceso, solo donde existe",
+            "definicion": "En los procesos donde la empresa ya acordó cómo se trabaja con IA, porque está probado que sale mejor, se evalúa si la persona trabaja así, igual que se evalúa si usa el ERP. Donde no hay estándar escrito, no se evalúa nada sobre la herramienta: no se puede exigir una forma de trabajar que nadie definió."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Queda un lugar legítimo para la IA en la conversación con cada persona: el de desarrollo. Qué sabe hacer hoy con la herramienta, qué le falta y qué formación necesita. Esa conversación es útil y conviene que exista, pero fuera de la parte que decide el bonus. Mezclarla con la compensación convierte una conversación sobre capacidades en una negociación sobre un número."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Antes del próximo ciclo de evaluación, toma el formulario de un puesto con mucho trabajo de redacción o análisis y pregunta, medida por medida, si sigue distinguiendo a quien trabaja bien ahora que el borrador cuesta minutos. Las que ya no distinguen se cambian. Y pide al área que recibe el trabajo de ese puesto un dato que casi nadie tiene: cuánto de lo que le llega vuelve a corregirse."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es buena idea incluir el uso de IA en la evaluación de desempeño?",
+            "respuesta": "Como indicador con peso propio no lo es, porque lo que entra en la evaluación se convierte en meta y el uso se puede inflar sin mejorar nada. La gente aprende a consultar la herramienta para cumplir el número. Es más útil revisar si las medidas que ya existen siguen distinguiendo el buen trabajo ahora que producir un borrador cuesta minutos."
+          },
+          {
+            "pregunta": "¿Qué medir en lugar del uso de IA en una evaluación de desempeño?",
+            "respuesta": "Tres cosas: el resultado del puesto con metas recalculadas donde la IA cambió el esfuerzo, el criterio de la persona medido por cuánto de su trabajo vuelve corregido desde el paso siguiente, y si trabaja según el estándar acordado en los procesos donde ese estándar existe. Ninguna requiere un sistema nuevo, solo que el mando sepa qué está mirando."
+          },
+          {
+            "pregunta": "¿Hay que atar el bonus al uso de IA?",
+            "respuesta": "No. Atar la compensación al uso premia la actividad con la herramienta y castiga a quien la usa solo donde sirve y revisa con cuidado. El bonus debe seguir dependiendo del resultado del puesto. La conversación sobre cuánto domina alguien la IA tiene su sitio en el plan de desarrollo, separada de la parte que decide la compensación."
+          },
+          {
+            "pregunta": "¿Cómo evitar premiar trabajo hecho con IA que nadie revisó?",
+            "respuesta": "Midiendo el trabajo donde se usa y no donde se entrega. El área que recibe un informe, un memorando o una respuesta a cliente sabe cuánto tiene que corregir, y ese dato separa el trabajo revisado del que solo está bien presentado. Si la evaluación solo mira volumen y presentación, el trabajo sin revisar sale igual de bien calificado que el revisado."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La tentación de medir el uso es comprensible: el dato está ahí y la inversión en licencias pide alguna prueba de que se aprovecha. Pero la evaluación de desempeño es una de las pocas señales que una empresa manda a toda su gente al mismo tiempo sobre qué considera buen trabajo. La pregunta para la dirección es concreta: en el formulario de este año, ¿qué medida distingue a quien revisa lo que la IA produce de quien solo lo entrega?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué mide hoy la evaluación de desempeño de tu equipo",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "should-ai-use-count-in-performance-reviews",
+    "titulo": "Should AI use count in performance reviews?",
+    "entradilla": "Not as a metric in its own right, and certainly not tied to the bonus. Whatever goes into a review becomes a target, and a usage target gets met by using the tool, not by doing better work. What does need to change is what counts as a good result: AI made volume and polish cheap, and with that they stopped separating people who work well from people who simply deliver fast.",
+    "descripcion": "Not as a metric of its own. Measuring AI use rewards consumption. Reviews should look at results, judgment in checking work and each process's standard.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Not as a metric in its own right, and certainly not tied to the bonus. Whatever goes into a review becomes a target, and a usage target gets met by using the tool, not by doing better work. What does need to change is what counts as a good result: AI made volume and polish cheap, and with that they stopped separating people who work well from people who simply deliver fast."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with how the question reached leadership teams. In April 2025, Shopify's CEO published an internal memo saying that using AI was now a baseline expectation and that the company would add questions about it to its performance and peer reviews. The memo travelled widely, and since then putting AI into the review has stopped sounding unusual. For an executive team that bought licences and is still waiting for the return, it also has an obvious appeal: the data already exists. The vendor dashboard shows how many prompts each person sends, every week."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That is where the trouble starts. The number describes how much of a tool gets consumed, which is an input. A performance review exists to judge something else: what a person delivers in their role and how much judgment goes into it. Blending the two looks like a way to speed up adoption, and ends up changing what people believe doing their job well means."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Should we measure employees' AI use in performance reviews?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "As a weighted metric of its own, no. What is worth doing is looking at the whole review again, because several of its measures no longer mean what they used to. These are two separate decisions and they get confused all the time. The first adds a box to the form; the second asks whether the boxes already there still measure anything. Signs that a company made the first decision and skipped the second:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "The review form has a new question about AI use, and everything else on it is the same as two years ago.",
+          "Individual goals still count deliverables per month, even though a first draft now takes minutes.",
+          "Nobody tracks how much of a person's work comes back for correction from the next step in the process.",
+          "The heaviest recorded users don't have better results than anyone else, and nobody has asked why.",
+          "Managers can't name the processes where there is an agreed way of working with AI."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The first reason",
+        "texto": "Whatever goes into the review stops being a data point and becomes a target"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Anyone who has designed an incentive scheme knows this: once a measure decides the bonus or the promotion, people optimise the measure. With AI use it happens faster than with almost anything else, because pushing the number up costs nothing. Ask the tool for a summary nobody needed, or run an email that was already fine through it, and the count goes up."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a credit analysis team told that AI use will count in this year's review. The analysts start drafting every credit committee memo with the assistant. The memos get longer, better written and fuller of tables. The committee takes longer to read them, finds the same risks as before, and every so often finds one the assistant described with confidence and nobody checked. The usage dashboard says the team is well ahead. The operation says the committee is working harder."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The cost goes beyond a useless indicator. A usage metric tells people what the company values, and what it tells them is activity with the tool. Someone who checks carefully and uses AI only where it helps scores worse than someone who runs everything through it. That is precisely the opposite of the behaviour the company needs."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The second reason",
+        "texto": "AI made volume and polish cheap, so they no longer tell you who works well"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For years, many reviews leaned on two reasonable shortcuts. The person who produced more usually knew the work best, and the person who handed in clear, well-structured documents had usually thought the problem through. AI broke that link. Anyone can now produce a tidy, well-written report in very little time. The document no longer proves there was judgment behind it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Imagine two analysts who hand in the same monthly cost report, equally clean and on time. One reconciled the figures against the ledger and fixed two items the assistant had misclassified. The other didn't. On the usual review form, both get the same rating. The difference shows up weeks later, when finance sends the second report back or, worse, when someone makes a decision based on it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "So the useful conversation is not whether to measure AI, but what to measure now that volume is no longer scarce. What became scarce is judgment: knowing what to check, what to throw away and when the tool's answer won't do."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Measuring AI use rewards whoever consumes the tool most. A review should reward whoever decides best what to do with what the tool produces.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The framework",
+        "texto": "What should a review assess instead of AI use?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Three things that already existed in most roles and now need to be read differently. None of them requires a new measurement system; they require the manager to know what they are looking at."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. The role's results, with the bar reset",
+            "definicion": "You still assess what the role delivers: cases resolved, closes on time, customers retained. But targets built on volume get recalculated wherever AI changed the effort each unit takes. A deliverables target set before the tool arrived rewards whoever uses it to pad the count."
+          },
+          {
+            "termino": "2. Judgment, measured downstream",
+            "definicion": "How much of the person's work comes back corrected from the next step, which errors they caught before handing it over, and how often a reviewer has to redo something. It matters because it is the only thing that separates checked work from work that merely looks good, and because the data sits with whoever receives the work, not on the licence dashboard."
+          },
+          {
+            "termino": "3. The process standard, only where one exists",
+            "definicion": "In processes where the company has agreed how the work is done with AI, because it is proven to come out better, you assess whether the person works that way, just as you would assess whether they use the ERP. Where no written standard exists, nothing about the tool is assessed: you cannot hold people to a way of working nobody has defined."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "AI does have a legitimate place in the conversation with each person: development. What they can do with the tool today, what they are missing and what training would help. That conversation is useful and should happen, but outside the part of the review that sets the bonus. Mixing it with pay turns a discussion about capability into a negotiation over a number."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Before the next review cycle, take the form for a role heavy on writing or analysis and ask, measure by measure, whether it still separates good work now that a draft takes minutes. Change the ones that no longer do. Then ask the team that receives that role's work for a figure almost nobody has: how much of what reaches them has to be corrected."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is it a good idea to include AI use in performance reviews?",
+            "respuesta": "Not as a weighted metric of its own, because whatever goes into a review becomes a target and usage can be inflated without improving anything. People learn to query the tool to hit the number. It is more useful to check whether the existing measures still separate good work now that producing a draft takes minutes."
+          },
+          {
+            "pregunta": "What should you measure instead of AI use in a performance review?",
+            "respuesta": "Three things: the role's results, with targets recalculated where AI changed the effort involved; the person's judgment, measured by how much of their work comes back corrected from the next step; and whether they follow the agreed standard in processes where one exists. None of these needs a new system, only a manager who knows what they are looking at."
+          },
+          {
+            "pregunta": "Should bonuses be tied to AI use?",
+            "respuesta": "No. Tying pay to usage rewards activity with the tool and penalises people who use it only where it helps and check their work carefully. Bonuses should keep depending on the role's results. How well someone handles AI belongs in their development plan, kept apart from the part of the review that decides pay."
+          },
+          {
+            "pregunta": "How do you avoid rewarding AI-generated work nobody checked?",
+            "respuesta": "By measuring work where it is used, not where it is handed in. The team that receives a report, a memo or a customer reply knows how much it has to fix, and that figure separates checked work from work that only looks polished. If the review looks only at volume and presentation, unchecked work scores as well as checked work."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The urge to measure usage is understandable: the data is right there, and the licence spend calls for some proof it is being used. But the performance review is one of the few signals a company sends to everyone at once about what it considers good work. The question for leadership is a practical one: on this year's form, which measure tells apart the person who checks what AI produces from the person who just passes it on?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's look at what your team's performance review measures today",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
