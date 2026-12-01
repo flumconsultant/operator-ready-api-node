@@ -1,0 +1,303 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-01",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "operating-model",
+  "formato": "field-note",
+  "es": {
+    "slug": "contrato-a-un-administrativo-o-lo-hago-con-ia",
+    "titulo": "¿Contrato a un administrativo o lo hago con IA?",
+    "entradilla": "Depende menos del presupuesto que del tipo de trabajo que se acumula. La IA cubre bien el volumen que sigue una regla: registrar facturas, conciliar pagos, agendar. Lo que no cubre es hacerse cargo: resolver la excepción, perseguir al proveedor, responder por el error. Si la carga es sobre todo lo primero, una herramienta basta. Si es lo segundo, hace falta una persona, y conviene que sepa trabajar con IA.",
+    "descripcion": "Depende de la tarea. La IA cubre el volumen con regla; las excepciones y el trato con proveedores y clientes siguen pidiendo una persona.",
+    "linkedin": {
+      "texto": "Antes de contratar a un administrativo, muchas empresas se preguntan ahora si basta con IA.\n\nLa cuenta habitual compara un sueldo con una licencia. Deja fuera quién revisa lo que la herramienta produce y quién resuelve la factura que no cuadra. Cuando esa revisión cae en el dueño, la licencia sale cara.\n\nTres preguntas para decidir, tarea por tarea, qué cubre la IA y qué necesita a alguien.",
+      "hashtags": ["IA", "Pyme", "Operaciones"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Depende menos del presupuesto que del tipo de trabajo que se acumula. La IA cubre bien el volumen que sigue una regla: registrar facturas, conciliar pagos, agendar. Lo que no cubre es hacerse cargo: resolver la excepción, perseguir al proveedor, responder por el error. Si la carga es sobre todo lo primero, una herramienta basta. Si es lo segundo, hace falta una persona, y conviene que sepa trabajar con IA."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por el momento en que aparece la pregunta. Llega cuando el dueño de una empresa pequeña, o el gerente de un área, lleva meses cerrando el día con facturas por registrar, correos de proveedores sin contestar y una conciliación bancaria hecha a la carrera. Lo natural sería contratar a alguien. Pero desde abril de 2025, cuando el CEO de Shopify escribió en un memorando interno que los equipos debían demostrar por qué la IA no podía hacer un trabajo antes de pedir más personas, esa decisión ya no se toma igual. Ahora la pregunta previa es si hace falta la persona."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La forma habitual de responderla es una cuenta: el costo anual de un sueldo con sus cargas frente al costo anual de un par de licencias y una herramienta de automatización. Esa cuenta casi siempre favorece a la herramienta, y casi siempre está mal planteada, porque compara el costo completo de una persona con una parte del costo de la alternativa. Lo que falta en la cuenta es justamente lo que decide la respuesta."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Contrato a un administrativo o cubro ese trabajo con IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Depende de la mezcla de trabajo. Si la carga administrativa es sobre todo volumen que sigue una regla, la IA y una buena automatización la absorben, y contratar sería pagar por algo que una herramienta hace bien. Si la carga es sobre todo excepciones, seguimiento y trato con terceros, hace falta una persona. En la mayoría de las empresas la mezcla tiene de las dos cosas, así que la respuesta más frecuente es una tercera opción: contratar menos horas o un perfil distinto, alguien que opere las herramientas y se quede con lo que ellas no resuelven. Estas señales indican hacia qué lado se inclina la balanza:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Si la mayor parte del tiempo se va en pasar datos de un documento a un sistema (facturas, órdenes de compra, altas de clientes), la herramienta tiene mucho que absorber.",
+          "Si el tiempo se va en llamadas, correos que piden aclaraciones y pagos que no cuadran, el cuello de botella es criterio y seguimiento, y eso lo resuelve una persona.",
+          "Si el dueño ya revisa todo lo administrativo antes de que salga, automatizar sin una persona en medio le deja más revisión, no menos."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer motivo",
+        "texto": "La cuenta sueldo contra licencia deja fuera quién revisa y quién responde"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una licencia ejecuta tareas. Una persona administrativa, además de ejecutar, se hace cargo. Contesta al proveedor que reclama un pago, se da cuenta de que una factura viene duplicada, avisa de que un cliente lleva tres meses pagando tarde. Buena parte de ese trabajo no aparece en ninguna descripción de puesto, y por eso desaparece de la cuenta."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una distribuidora que recibe unas cuarenta facturas de proveedores a la semana. Una herramienta de lectura de documentos puede extraer los datos de cada una y dejarlos cargados en el sistema contable en minutos. Hasta ahí, la cuenta funciona. Pero una factura trae un precio distinto al pactado, otra corresponde a un pedido que llegó incompleto y otra viene de un proveedor que avisó por correo de un cambio de cuenta bancaria. La herramienta carga las tres igual que las demás. Detectarlas exige comparar contra el pedido y conocer al proveedor. Si nadie hace ese trabajo, la herramienta no ahorró un sueldo: movió el riesgo a un lugar donde nadie lo mira."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo motivo",
+        "texto": "La IA absorbe el volumen con regla, pero no la excepción ni el trato con terceros"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Dentro del trabajo administrativo hay tres clases de tarea que se comportan de forma muy distinta frente a la IA. La primera es el volumen con regla: registrar, clasificar, conciliar, agendar, redactar el recordatorio de cobro estándar. Ahí las herramientas actuales rinden bien. La segunda es la excepción: el caso que no encaja en la regla y obliga a decidir. La IA puede ayudar a detectarla y a preparar la respuesta, pero alguien tiene que decidir. La tercera es la relación: negociar un plazo con un proveedor, calmar a un cliente que recibió una factura equivocada, insistir con quien debe. Eso depende de quién llama y de la confianza que tiene, y ahí una herramienta aporta poco."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la misma pregunta tiene respuestas opuestas en dos empresas del mismo tamaño. En una tienda en línea con cientos de pedidos pequeños y casi sin incidencias, lo administrativo es casi todo volumen con regla, y la herramienta puede cubrir lo que haría una persona nueva. En una empresa de servicios con veinte clientes grandes, cada uno con sus condiciones de facturación, es casi todo excepción y relación. Allí la IA le ahorra horas a la persona que se contrate, pero no la reemplaza."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer motivo",
+        "texto": "Si quien revisa lo que hace la IA es el dueño, la herramienta sale más cara que la persona"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que produce la IA hay que revisarlo, al menos hasta saber en qué falla. Si no se contrata a nadie, esa revisión cae por defecto en quien ya estaba saturado: el dueño o el gerente. El resultado es una herramienta que hace el trabajo en minutos y una persona, la más cara de la empresa, que dedica las noches a comprobarlo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es de quién es el tiempo que se libera y de quién el que se consume. Una persona administrativa que trabaja con IA revisa lo que la herramienta produce y le deja al dueño solo las decisiones. Esa diferencia no aparece en la comparación de costos, y suele ser la que decide si la elección salió bien."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La IA puede hacer tareas administrativas. Lo que no puede es hacerse cargo de ellas. Contratar o no depende de cuánto de tu trabajo pendiente es cada cosa.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El criterio",
+        "texto": "¿Cómo se decide, tarea por tarea, qué cubre la IA y qué necesita a una persona?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La decisión sale mejor si se toma tarea por tarea y no para el puesto entero. Para cada tarea administrativa que hoy se acumula, tres preguntas:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. ¿Sigue una regla que se pueda escribir?",
+            "definicion": "Si alguien puede escribir en media página cómo se hace bien, con sus casos normales, la tarea es candidata a la herramienta. Si la explicación empieza por «depende», hay criterio dentro, y ese criterio tiene que tener un dueño."
+          },
+          {
+            "termino": "2. ¿El error se ve antes de hacer daño?",
+            "definicion": "Un recordatorio de cobro mal redactado se corrige con otro correo. Un pago a una cuenta bancaria equivocada puede no recuperarse nunca. Cuanto más caro e irreversible es el error, más necesita la tarea a una persona que revise antes de que salga, con IA o sin ella."
+          },
+          {
+            "termino": "3. ¿Alguien tiene que responder ante un tercero?",
+            "definicion": "Si la tarea termina en una llamada, una negociación o una explicación a un cliente o a un proveedor, necesita a alguien con nombre. La IA puede preparar el terreno, pero el tercero quiere hablar con una persona que pueda comprometerse."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las tareas que pasan las tres preguntas (regla escrita, error visible, ningún tercero esperando) van a la herramienta. Las que fallan en la segunda o en la tercera necesitan una persona. Si la suma de estas últimas llena una jornada, se contrata. Si llena unas horas a la semana, lo razonable es un perfil a tiempo parcial o un servicio externo, y en los dos casos conviene exigir que sepa trabajar con las herramientas que se van a usar."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Durante dos semanas, que quien hoy hace el trabajo administrativo anote en una hoja de cálculo cada tarea, cuánto le llevó y si fue rutina, excepción o trato con un tercero. Al final, separa las horas de rutina de las demás. Ese reparto responde la pregunta mejor que cualquier comparación entre un sueldo y una licencia."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿La IA puede reemplazar a un asistente administrativo?",
+            "respuesta": "Puede reemplazar una parte de su trabajo: registrar documentos, clasificar correos, conciliar movimientos y preparar recordatorios estándar. No reemplaza la parte que exige criterio ante una excepción ni el trato con proveedores y clientes. Cuanto más pesa esa segunda parte en el trabajo pendiente, más necesaria es una persona."
+          },
+          {
+            "pregunta": "¿Es más barato usar IA que contratar a un administrativo?",
+            "respuesta": "En la comparación directa de sueldo contra licencia casi siempre lo es, pero esa comparación deja fuera quién revisa lo que la IA produce y quién resuelve las excepciones. Si esa revisión la termina haciendo el dueño o el gerente, el costo real sube, porque se consume el tiempo más caro de la empresa."
+          },
+          {
+            "pregunta": "¿Qué tareas administrativas conviene automatizar primero con IA?",
+            "respuesta": "Las que siguen una regla que se puede escribir, se repiten muchas veces y tienen un error que se detecta antes de causar daño. Registrar facturas y preparar recordatorios de cobro estándar son buenos ejemplos. Los pagos, los cambios de datos bancarios y cualquier tarea con un error difícil de revertir deben conservar una revisión humana antes de ejecutarse."
+          },
+          {
+            "pregunta": "¿Qué perfil administrativo contratar si la empresa ya usa IA?",
+            "respuesta": "Alguien que opere las herramientas y se quede con lo que ellas no resuelven: revisar lo que producen, decidir en las excepciones y tratar con proveedores y clientes. Importa más su criterio que su velocidad para digitar. Muchas veces ese perfil no necesita jornada completa, porque la herramienta ya absorbe el volumen."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una empresa que resuelve lo administrativo con una licencia y nadie en medio suele descubrir, meses después, que el trabajo se hizo y las excepciones se acumularon en otra parte. La pregunta para quien dirige es concreta: de las horas administrativas que hoy le faltan a tu empresa, ¿cuántas son rutina y cuántas son alguien que tiene que responder?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué parte de tu trabajo administrativo puede cubrir la IA",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "should-i-hire-an-admin-assistant-or-use-ai",
+    "titulo": "Should I hire an admin assistant or use AI?",
+    "entradilla": "It depends less on the budget than on what kind of work is piling up. AI handles rule-based volume well: logging invoices, reconciling payments, scheduling. What it doesn't do is own the work: resolve the exception, chase the supplier, answer for the mistake. If the backlog is mostly the first kind, a tool will do. If it's mostly the second, you need a person, ideally one who knows how to work with AI.",
+    "descripcion": "It depends on the work. AI handles rule-based volume; exceptions and dealing with suppliers and customers still need a person, often part-time.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "It depends less on the budget than on what kind of work is piling up. AI handles rule-based volume well: logging invoices, reconciling payments, scheduling. What it doesn't do is own the work: resolve the exception, chase the supplier, answer for the mistake. If the backlog is mostly the first kind, a tool will do. If it's mostly the second, you need a person, ideally one who knows how to work with AI."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with when the question comes up. It arrives when the owner of a small company, or the head of a department, has spent months ending the day with invoices still to log, supplier emails unanswered and a bank reconciliation done in a rush. The obvious move would be to hire someone. But since April 2025, when Shopify's CEO wrote in an internal memo that teams had to show why AI couldn't do a job before asking for more people, that decision gets made differently. The first question now is whether you need the person at all."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The usual way to answer it is a calculation: the annual cost of a salary with benefits against the annual cost of a couple of licences and an automation tool. That calculation nearly always favours the tool, and it is nearly always framed wrong, because it sets the full cost of a person against part of the cost of the alternative. What it leaves out is exactly what decides the answer."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Should I hire an administrative assistant or cover the work with AI?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "It depends on the mix of work. If the admin load is mostly volume that follows a rule, AI and decent automation will absorb it, and hiring would mean paying for something a tool does well. If the load is mostly exceptions, follow-up and dealing with outside parties, you need a person. Most companies have some of both, so the most common answer is a third option: hire fewer hours, or a different profile, someone who runs the tools and takes whatever they can't handle. These signs show which way the scale tips:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "If most of the time goes on moving data from a document into a system (invoices, purchase orders, new customer records), the tool has a lot to absorb.",
+          "If the time goes on phone calls, emails asking for clarification and payments that don't match, the bottleneck is judgment and follow-up, and a person solves that.",
+          "If the owner already checks every piece of admin before it goes out, automating without a person in between leaves them more checking, not less."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The first reason",
+        "texto": "Salary versus licence leaves out who checks the work and who answers for it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A licence carries out tasks. An administrative assistant carries them out and also takes ownership. They reply to the supplier chasing a payment, notice that an invoice has come in twice, flag that a customer has been paying late for three months. Much of that work appears in no job description, which is why it drops out of the calculation."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a distributor that receives around forty supplier invoices a week. A document-reading tool can pull the data out of each one and post it to the accounting system in minutes. So far, the calculation holds. But one invoice carries a price different from the one agreed, another belongs to an order that arrived short, and a third comes from a supplier who emailed to say their bank details had changed. The tool posts all three like the rest. Catching them means checking against the purchase order and knowing the supplier. If nobody does that, the tool hasn't saved a salary. It has moved the risk somewhere nobody is looking."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The second reason",
+        "texto": "AI absorbs rule-based volume, but not exceptions or dealing with outside parties"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Inside admin work there are three kinds of task that behave very differently when AI arrives. The first is rule-based volume: logging, sorting, reconciling, scheduling, writing the standard payment reminder. Current tools do that well. The second is the exception: the case that doesn't fit the rule and forces a decision. AI can help spot it and draft the response, but someone has to decide. The third is the relationship: negotiating terms with a supplier, calming down a customer who got the wrong invoice, pressing someone who owes you money. That depends on who makes the call and how much trust they have, and a tool adds little there."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That is why the same question gets opposite answers in two companies of the same size. In an online shop with hundreds of small orders and hardly any problems, admin is almost all rule-based volume, and a tool can cover what a new hire would do. In a services firm with twenty large clients, each with its own billing terms, the work is almost all exceptions and relationships. There, AI saves the person you hire a lot of hours, but it doesn't replace them."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The third reason",
+        "texto": "If the owner ends up checking the AI's work, the tool costs more than the person"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Whatever AI produces has to be checked, at least until you know where it goes wrong and how often. In a small company that doesn't hire, that checking falls by default on whoever was already stretched: the owner or the manager. The result is a tool that does the work in minutes and a person, the most expensive one in the company, who spends their evenings verifying it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters here is whose time gets freed and whose gets used up. An assistant who works with AI checks what the tool produces and leaves the owner only the decisions. That difference never shows up in the cost comparison, and it is usually what decides whether the choice worked out."
+      },
+      {
+        "tipo": "cita",
+        "texto": "AI can do administrative tasks. What it can't do is own them. Whether to hire depends on how much of your backlog is each.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The test",
+        "texto": "How do you decide, task by task, what AI covers and what needs a person?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The decision comes out better made task by task rather than for the whole role. For each piece of admin that is piling up today, ask three questions:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Does it follow a rule you could write down?",
+            "definicion": "If someone can write half a page on how to do it right, normal cases included, the task is a candidate for the tool. If the explanation starts with \"it depends\", there is judgment inside it, and that judgment needs an owner."
+          },
+          {
+            "termino": "2. Does the mistake show up before it does damage?",
+            "definicion": "A badly worded payment reminder gets fixed with another email. A payment sent to the wrong bank account may never come back. The more costly and irreversible the mistake, the more the task needs a person checking it before it goes out, with AI or without."
+          },
+          {
+            "termino": "3. Does someone have to answer to an outside party?",
+            "definicion": "If the task ends in a phone call, a negotiation or an explanation to a customer or supplier, it needs someone with a name. AI can prepare the ground, but the other side wants to talk to a person who can commit."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tasks that pass all three (a written rule, a visible mistake, nobody on the other end) go to the tool. Tasks that fail the second or third need a person. If those add up to a full working day, hire. If they add up to a few hours a week, the sensible route is a part-time role or an outside service, and in both cases it is worth insisting they know how to work with the tools you plan to use."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "For two weeks, have whoever does the admin today log every task, how long it took and whether it was routine, an exception or dealing with an outside party. You don't need a system: a spreadsheet is enough. At the end, separate the routine hours from the rest. That split answers the question better than any comparison between a salary and a licence."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Can AI replace an administrative assistant?",
+            "respuesta": "It can replace part of the job: logging documents, sorting email, reconciling transactions and drafting standard reminders. It doesn't replace the judgment an exception calls for, or dealing with suppliers and customers. The more of the backlog is that second kind of work, the more you need a person."
+          },
+          {
+            "pregunta": "Is AI cheaper than hiring an admin assistant?",
+            "respuesta": "In a straight salary-versus-licence comparison it nearly always is, but that comparison leaves out who checks what the AI produces and who resolves the exceptions. If the owner or manager ends up doing that checking, the real cost rises, because it uses up the most expensive time in the company. A fair comparison includes the hours of supervision each option requires."
+          },
+          {
+            "pregunta": "Which admin tasks should you automate with AI first?",
+            "respuesta": "The ones that follow a rule you can write down, repeat often and have mistakes that get caught before they cause harm. Logging invoices, sorting documents, scheduling and drafting standard payment reminders are good examples. Payments, changes to bank details and any task whose mistakes are hard to reverse should keep a human check before they are carried out."
+          },
+          {
+            "pregunta": "What kind of admin person should you hire if you already use AI?",
+            "respuesta": "Someone who runs the tools and takes on what they can't handle: checking their work, deciding on exceptions and dealing with suppliers and customers. Their judgment and how they communicate matter more than their typing speed. Often that role doesn't need to be full-time, because the tool already absorbs the volume."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A company that solves its admin with a licence and nobody in between usually finds out, months later, that the work got done and the exceptions piled up somewhere else. The question for whoever runs the business is a practical one: of the admin hours your company is short of today, how many are routine and how many are someone who has to answer for something?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's look at which part of your admin work AI can cover",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
