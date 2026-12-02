@@ -1,0 +1,305 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-02",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "ai-native",
+  "formato": "framework",
+  "es": {
+    "slug": "puede-la-ia-dejar-obsoleto-mi-modelo-de-negocio",
+    "titulo": "¿Puede la IA dejar obsoleto mi modelo de negocio?",
+    "entradilla": "Puede, y no hace falta que la empresa se quede atrás para que ocurra. Un modelo de negocio queda expuesto cuando una parte grande de lo que el cliente paga es trabajo que la IA abarata. Adoptar IA para producir ese trabajo más barato no lo protege. La señal llega antes en lo que el cliente pide que en las ventas.",
+    "descripcion": "Sí, si el cliente paga sobre todo por trabajo que la IA abarata. La primera señal aparece en lo que el cliente pide, antes que en las ventas.",
+    "linkedin": {
+      "texto": "Muchas empresas creen que el riesgo de la IA es adoptarla tarde.\n\nEl riesgo mayor es otro: adoptarla para producir más barato justo lo que el cliente está dejando de pagar. La eficiencia interna no protege un precio que se está cayendo.\n\nTres preguntas para saber qué parte del valor de tu negocio está expuesta, y qué señales lo anuncian antes que las ventas.",
+      "hashtags": ["IA", "Estrategia", "ModeloDeNegocio"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Puede, y no hace falta que la empresa se quede atrás para que ocurra. Un modelo de negocio queda expuesto cuando una parte grande de lo que el cliente paga es trabajo que la IA abarata. Adoptar IA para producir ese trabajo más barato no lo protege. La señal llega antes en lo que el cliente pide que en las ventas."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hasta hace poco, la conversación sobre IA en los comités de dirección tenía una sola dirección: cuánto se puede ahorrar, qué procesos se pueden automatizar, cuántas horas se liberan. Es una conversación sobre eficiencia, y da por hecho que el negocio sigue igual y solo cambia el costo de operarlo. Esa suposición funciona mientras el cliente siga pagando por lo mismo que pagaba antes."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El problema aparece cuando el cliente descubre que puede obtener por su cuenta, o con un proveedor nuevo, una parte de lo que compraba. Entonces la eficiencia interna sirve de poco: se produce más barato algo que vale menos. La pregunta que importa a quien dirige no es si la empresa usa IA, sino qué parte de su precio paga un trabajo que la IA está abaratando, y cómo enterarse a tiempo de que el cliente ya lo notó."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Cómo sé si la IA puede dejar obsoleto mi modelo de negocio?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Se sabe desarmando el precio, no mirando la tecnología. Todo lo que una empresa cobra paga, en proporciones distintas, tres cosas: el trabajo de producir algo, la responsabilidad sobre el resultado y el acceso a algo que el cliente no tiene. La IA abarata mucho la primera y poco las otras dos. Cuanto más del precio depende de producir, más expuesto está el modelo."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Si el cliente paga sobre todo por horas de redacción, análisis, traducción, clasificación o primeros borradores, esa parte del precio está bajo presión.",
+          "Si paga porque alguien firma, responde ante un regulador o asume el costo del error, esa parte resiste mucho mejor.",
+          "Si paga por acceso a una red, a datos propios, a una licencia o a una capacidad física, la IA cambia poco lo que vale.",
+          "Si la empresa no sabe en qué proporción paga el cliente cada cosa, ese es el primer diagnóstico pendiente."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer apoyo",
+        "texto": "Lo que se abarata es la parte del precio que paga producir siguiendo una regla"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La IA generativa hace barato el trabajo que se puede describir: un informe con estructura conocida, un contrato estándar, la traducción de un catálogo, el resumen de un expediente, la primera versión de una campaña. Durante décadas, mucho de ese trabajo se cobró por horas o por entregable, y el precio reflejaba lo que costaba producirlo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una agencia que cobra por cada pieza de contenido que entrega. Si su cliente puede generar un borrador razonable en minutos, la agencia no compite contra otra agencia, compite contra un borrador gratis. Puede usar IA para producir más rápido, y aun así el cliente empezará a preguntar por qué paga lo mismo. Lo que se sostiene es la parte que el borrador gratis no trae: saber qué decir, para quién y con qué riesgo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo apoyo",
+        "texto": "Adoptar IA para producir más barato no protege un precio que se cae"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este es el error que menos se ve, porque se parece a la respuesta correcta. Una empresa expuesta incorpora IA, baja sus costos, mejora el margen durante unos trimestres y concluye que está bien posicionada. Pero el margen mejoró sobre una base que se está encogiendo. El ahorro llega primero y la caída de precio llega después, y cuando llega, la empresa ya no tiene la eficiencia como ventaja, porque sus competidores también la tienen."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay un caso público que lo ilustra. En abril de 2023, Chegg, una empresa estadounidense de ayuda con tareas para estudiantes, anunció un asistente propio construido con OpenAI. Unas semanas después, en su presentación de resultados del primer trimestre de 2023, su CEO reconoció que el interés de los estudiantes por ChatGPT estaba afectando la captación de nuevos clientes, aunque los ingresos del trimestre todavía estaban dentro de lo esperado. La empresa había adoptado IA. Lo que su cliente dejaba de pagar era justo lo que vendía."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La IA no deja obsoleta a una empresa que no la usa. Deja obsoleto lo que su cliente pagaba por algo que ahora le cuesta poco conseguir.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer apoyo",
+        "texto": "La señal temprana está en lo que pide el cliente, no en la cuenta de resultados"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las ventas son un indicador tardío. Un cliente con contrato anual, una relación de años o un proceso de compra lento sigue pagando mucho después de haber empezado a dudar. Cuando la caída se ve en los ingresos, el cliente ya decidió. Lo que cambia antes es la conversación: qué pregunta en la negociación, qué trae hecho a la reunión, a quién más está escuchando."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso las señales que importan están en comercial y en atención, no en finanzas. El vendedor que oye por primera vez «esto lo puedo hacer yo con IA» tiene una información que el comité de dirección no verá en ningún tablero durante meses, salvo que alguien la pida de forma sistemática."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El diagnóstico",
+        "texto": "¿Qué señales avisan a tiempo de que el modelo de negocio está en riesgo?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El diagnóstico tiene tres piezas. Cada una responde a una pregunta concreta y se puede hacer sin consultores ni tecnología nueva:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. ¿Qué parte del precio paga producir?",
+            "definicion": "Toma las tres líneas de ingreso principales y reparte su precio entre producir, responder por el resultado y dar acceso. No hace falta precisión contable; basta una estimación del equipo que vende y del que entrega. Lo que importa es la proporción, porque es lo que dice cuánto del ingreso depende de algo que se abarata."
+          },
+          {
+            "termino": "2. ¿Qué pasaría si producir costara una décima parte?",
+            "definicion": "Para cada línea, imagina que un competidor nuevo produce lo mismo a una fracción del costo. Si el cliente seguiría pagando por responsabilidad o acceso, la línea resiste. Si solo le quedaría el precio de producir, esa línea necesita redefinirse antes de que el mercado lo haga por la empresa."
+          },
+          {
+            "termino": "3. ¿Qué está diciendo el cliente que antes no decía?",
+            "definicion": "Pide a comercial y a atención que registren cuatro cosas: clientes que cuestionan el precio de la parte rutinaria, clientes que traen el trabajo empezado con IA, clientes que piden pagar por resultado en vez de por hora o entregable, y competidores nuevos con precios de otro orden. Una sola de estas señales es anécdota. Varias en el mismo trimestre son una tendencia."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las líneas que salen expuestas en las dos primeras piezas no se abandonan de un día para otro. Se rediseñan: se mueve el precio hacia la parte que resiste, se deja de cobrar como servicio lo que el cliente ya puede hacer solo y se invierte en lo que la IA no abarata, como el criterio, la responsabilidad y el acceso."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "En la próxima reunión de dirección, dedica media hora a una sola línea de ingreso, la que más pesa. Reparte su precio entre producir, responder y dar acceso, y pide a comercial que traiga las tres últimas objeciones de precio que escuchó. Si la mayor parte del precio es producir y las objeciones mencionan la IA, ya tienes la respuesta."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué tipo de negocios pueden quedar obsoletos por la IA?",
+            "respuesta": "Los más expuestos son los que cobran sobre todo por producir trabajo que sigue una regla: redacción, traducción, análisis estándar, clasificación o primeros borradores. No depende del sector sino de qué paga el cliente. Una consultora que cobra por informes está más expuesta que una que cobra por firmar y responder por una decisión, aunque las dos sean del mismo sector."
+          },
+          {
+            "pregunta": "¿Usar IA en mi empresa la protege de quedar obsoleta?",
+            "respuesta": "No por sí sola. Usar IA para producir más barato mejora el margen durante un tiempo, pero no protege si el cliente deja de pagar por lo que se produce. La protección viene de mover el precio hacia lo que la IA no abarata: la responsabilidad sobre el resultado, el criterio y el acceso a algo que el cliente no tiene."
+          },
+          {
+            "pregunta": "¿Cuál es la primera señal de que la IA está afectando mi negocio?",
+            "respuesta": "Suele aparecer en la conversación comercial antes que en las ventas. Clientes que cuestionan el precio de la parte rutinaria, que traen el trabajo empezado con IA o que piden pagar por resultado en vez de por hora son señales tempranas. Cuando la caída se ve en los ingresos, el cliente normalmente ya tomó la decisión."
+          },
+          {
+            "pregunta": "¿Qué hago si descubro que mi modelo de negocio está expuesto a la IA?",
+            "respuesta": "Rediseñar las líneas expuestas antes de que el mercado lo haga. Eso significa mover el precio hacia lo que resiste, dejar de cobrar como servicio lo que el cliente ya puede hacer solo y reforzar lo que la IA no abarata. Es una decisión de estrategia y de precios, no un proyecto de tecnología, y le corresponde a la dirección."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una empresa puede tener la mejor adopción de IA de su sector y aun así descubrir tarde que su cliente ya no paga por lo mismo. La pregunta para quien dirige no es cuánta IA usa su empresa, sino esta: de lo que hoy le pagan sus clientes, ¿cuánto sigue valiendo si producirlo cuesta casi nada?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué parte de tu modelo de negocio está expuesta a la IA",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-ai-make-my-business-model-obsolete",
+    "titulo": "Can AI make my business model obsolete?",
+    "entradilla": "It can, and the company doesn't have to fall behind for it to happen. A business model is exposed when a large share of what customers pay for is work that AI makes cheap. Adopting AI to produce that work more cheaply doesn't protect it. The warning shows up in what customers ask for well before it shows up in sales.",
+    "descripcion": "Yes, if customers mainly pay for work AI makes cheap. The first warning shows up in what customers ask for, well before it shows up in sales.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "It can, and the company doesn't have to fall behind for it to happen. A business model is exposed when a large share of what customers pay for is work that AI makes cheap. Adopting AI to produce that work more cheaply doesn't protect it. The warning shows up in what customers ask for well before it shows up in sales."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Until recently, the AI conversation in most leadership teams ran in one direction: how much can we save, which processes can we automate, how many hours do we free up. That is an efficiency conversation, and it assumes the business stays the same and only the cost of running it changes. The assumption holds as long as customers keep paying for what they paid for before."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The trouble starts when customers realise they can get part of what they were buying on their own, or from a new provider. At that point internal efficiency doesn't help much: you are producing something more cheaply that is worth less. The question that matters to the people running the business isn't whether the company uses AI. It's how much of its price pays for work that AI is making cheap, and how to find out in time that customers have already noticed."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "How do I know if AI could make my business model obsolete?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "You find out by taking the price apart, not by looking at the technology. Everything a company charges for pays, in different proportions, for three things: the work of producing something, accountability for the result, and access to something the customer doesn't have. AI makes the first much cheaper and barely touches the other two. The more of the price depends on producing, the more exposed the model is."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "If customers mainly pay for hours of drafting, analysis, translation, classification or first versions, that part of the price is under pressure.",
+          "If they pay because someone signs off, answers to a regulator or carries the cost of a mistake, that part holds up much better.",
+          "If they pay for access to a network, proprietary data, a licence or physical capacity, AI changes little about what it's worth.",
+          "If the company doesn't know in what proportion customers pay for each, that is the first piece of diagnosis still outstanding."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The first point",
+        "texto": "What gets cheaper is the part of the price that pays for rule-based production"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Generative AI makes cheap the work you can describe: a report with a familiar structure, a standard contract, a translated catalogue, a case summary, the first cut of a campaign. For decades much of that work was billed by the hour or by the deliverable, and the price reflected what it cost to produce."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture an agency that charges per piece of content delivered. If its client can generate a reasonable draft in minutes, the agency is no longer competing with another agency. It's competing with a free draft. It can use AI to produce faster, and the client will still start asking why the bill hasn't changed. What holds its value is what the free draft doesn't come with: knowing what to say, to whom, and at what risk."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The second point",
+        "texto": "Using AI to produce more cheaply won't protect a price that is falling"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "This is the mistake that's hardest to spot, because it looks like the right answer. An exposed company brings in AI, cuts its costs, improves its margin for a few quarters and concludes it's well positioned. But the margin improved on a base that is shrinking. The savings arrive first and the price pressure arrives later, and by then efficiency is no longer an advantage, because competitors have it too."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "There is a public case that shows it. In April 2023, Chegg, a US homework-help company, announced its own assistant built with OpenAI. A few weeks later, on its first-quarter 2023 earnings call, its CEO acknowledged that student interest in ChatGPT was hurting new customer growth, even though revenue for the quarter was still in line with expectations. The company had adopted AI. What its customers were walking away from was exactly what it sold."
+      },
+      {
+        "tipo": "cita",
+        "texto": "AI doesn't make a company obsolete for failing to use it. It makes obsolete whatever customers were paying for that they can now get for very little.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The third point",
+        "texto": "The early warning is in what customers ask for, not in the P&L"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sales are a lagging indicator. A customer on an annual contract, with a long relationship or a slow buying process, keeps paying well after they've started to have doubts. By the time the drop shows up in revenue, the customer has already decided. What changes first is the conversation: what they ask in the negotiation, what they bring to the meeting already done, who else they're listening to."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That is why the signals that matter sit in sales and customer service, not in finance. The salesperson who hears \"I can do this myself with AI\" for the first time has information the leadership team won't see on any dashboard for months, unless someone asks for it systematically."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The diagnosis",
+        "texto": "What signals warn you in time that your business model is at risk?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The diagnosis has three parts. Each answers a specific question, and none of them needs consultants or new technology:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. How much of the price pays for production?",
+            "definicion": "Take your three main revenue lines and split their price between producing, being accountable for the result and providing access. You don't need accounting precision; an estimate from the people who sell and the people who deliver is enough. The proportion is what matters, because it tells you how much revenue depends on something that's getting cheaper."
+          },
+          {
+            "termino": "2. What happens if production cost a tenth of what it does?",
+            "definicion": "For each line, imagine a new competitor producing the same thing at a fraction of the cost. If customers would still pay for accountability or access, the line holds. If all that's left is the price of production, the line needs redesigning before the market does it for you."
+          },
+          {
+            "termino": "3. What are customers saying that they didn't say before?",
+            "definicion": "Ask sales and customer service to log four things: customers questioning the price of the routine part, customers arriving with the work already started in AI, customers asking to pay for outcomes rather than hours or deliverables, and new competitors pricing on a different scale. One of these is an anecdote. Several in the same quarter is a trend."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lines that come out exposed in the first two parts aren't dropped overnight. They get redesigned: the price moves towards the part that holds, the company stops charging as a service for what customers can now do themselves, and it invests in what AI doesn't make cheap, which is judgment, accountability and access."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "At your next leadership meeting, spend half an hour on a single revenue line, the biggest one. Split its price between producing, being accountable and providing access, and ask sales to bring the last three pricing objections they heard. If most of the price is production and the objections mention AI, you have your answer."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What kinds of businesses can AI make obsolete?",
+            "respuesta": "The most exposed are those that mainly charge for producing rule-based work: drafting, translation, standard analysis, classification or first versions. It depends less on the sector than on what customers pay for. A consultancy that charges for reports is more exposed than one that charges for signing off and standing behind a decision, even in the same industry."
+          },
+          {
+            "pregunta": "Does using AI in my company protect it from becoming obsolete?",
+            "respuesta": "Not on its own. Using AI to produce more cheaply improves the margin for a while, but it doesn't help if customers stop paying for what you produce. Protection comes from moving the price towards what AI doesn't make cheap: accountability for the result, judgment, and access to something the customer doesn't have."
+          },
+          {
+            "pregunta": "What is the first sign that AI is affecting my business?",
+            "respuesta": "It usually shows up in sales conversations before it shows up in revenue. Customers questioning the price of the routine part, arriving with the work already started in AI, or asking to pay for outcomes rather than hours are early warnings. By the time revenue drops, the customer has usually already made up their mind."
+          },
+          {
+            "pregunta": "What should I do if my business model turns out to be exposed to AI?",
+            "respuesta": "Redesign the exposed lines before the market does it for you. That means shifting the price towards what holds its value, no longer charging as a service for what customers can do themselves, and strengthening what AI doesn't make cheap. It's a strategy and pricing decision, not a technology project, and it belongs to the leadership team."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A company can have the best AI adoption in its industry and still find out too late that its customers no longer pay for the same thing. The question for the people running it isn't how much AI the company uses. It's this: of what your customers pay you today, how much is still worth paying for once producing it costs almost nothing?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's look at which part of your business model is exposed to AI",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
