@@ -1,0 +1,297 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-03",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "framework",
+  "es": {
+    "slug": "que-revisar-sobre-ia-en-una-due-diligence",
+    "titulo": "¿Qué revisar sobre IA en una due diligence?",
+    "entradilla": "Antes de comprar o invertir en una empresa, la IA se revisa con tres preguntas: si la que declara funciona en producción, si su valor sobrevive al cambio de dueño y qué riesgos se heredan con ella. La mayoría de las revisiones se quedan en la tecnología y la propiedad intelectual. Lo que mueve la valoración está en la operación.",
+    "descripcion": "Tres cosas: si la IA declarada funciona en producción, si su valor sobrevive al cambio de dueño y qué riesgos legales y operativos hereda el comprador.",
+    "linkedin": {
+      "texto": "En muchas compras, la IA entra en la valoración por lo que dice la presentación al inversor.\n\nY sale del análisis sin que nadie haya preguntado cuántas decisiones toma cada semana, quién la corrige cuando se equivoca o si el contrato con su proveedor de modelos sigue vigente tras el cambio de control.\n\nTres preguntas que separan la IA que vale dinero de la que solo vale una diapositiva.",
+      "hashtags": ["IA", "FusionesYAdquisiciones", "Inversion"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Antes de comprar o invertir en una empresa, la IA se revisa con tres preguntas: si la que declara funciona en producción, si su valor sobrevive al cambio de dueño y qué riesgos se heredan con ella. La mayoría de las revisiones se quedan en la tecnología y la propiedad intelectual. Lo que mueve la valoración está en la operación."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hace pocos años, la IA ocupaba una línea en la due diligence técnica, junto a la seguridad informática y las licencias de software. Hoy aparece en la tesis de inversión: en la presentación al inversor, en el plan de márgenes y, a veces, en el múltiplo que se paga. Una empresa que dice haber automatizado su atención al cliente o su análisis de riesgo pide que se le valore como un negocio más escalable que sus competidores."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Pero la revisión no ha cambiado al mismo ritmo. Se sigue preguntando qué modelos usa, quién es dueño del código y si hay litigios abiertos. Son preguntas necesarias y no dicen si la IA hace el trabajo que la valoración le atribuye. La pregunta para quien compra no es qué tecnología tiene la empresa, sino cuánto del precio depende de que esa tecnología funcione, siga funcionando después de la compra y no arrastre un pasivo escondido."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Qué hay que revisar sobre IA antes de comprar o invertir en una empresa?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tres cosas, y en este orden, porque cada una solo tiene sentido si la anterior se cumple. Primero, que la IA declarada funciona en producción y no solo en una demostración. Segundo, que lo que la hace funcionar se puede transferir: los datos, los contratos con proveedores y las personas que la operan. Tercero, qué obligaciones y riesgos pasan al comprador junto con ella."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Si la empresa no puede mostrar cuántas decisiones o tareas resuelve la IA cada semana y con qué tasa de corrección, lo que hay es un proyecto, no una capacidad.",
+          "Si el sistema depende de dos personas, de un contrato que se puede rescindir por cambio de control o de datos que no son de la empresa, el valor puede no llegar al día después del cierre.",
+          "Si la IA toma o influye en decisiones sobre personas, crédito, empleo o salud, el comprador hereda obligaciones regulatorias que conviene conocer antes de firmar.",
+          "Si nadie en la empresa sabe responder a estas preguntas, esa ausencia ya es un hallazgo de la due diligence."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer apoyo",
+        "texto": "La IA que entra en la valoración tiene que demostrarse en la operación, no en la demostración"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una demostración enseña lo que el sistema puede hacer con casos elegidos. La operación enseña lo que hace con todos los demás. La diferencia entre las dos es justo lo que el comprador está pagando, y casi nunca está en la sala de datos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una empresa de servicios financieros que presenta un modelo de evaluación de solicitudes como el motor de su crecimiento. Lo que conviene pedir no es la arquitectura del modelo, sino tres registros de la operación: cuántas solicitudes pasaron por él el último trimestre, cuántas terminaron revisadas a mano y cuántas decisiones automáticas se revirtieron después. Si las revisiones manuales son la mayoría, el margen que promete el plan depende de un equipo que no aparece en él. Y si nadie guarda esos registros, la empresa no sabe cuánto rinde su IA, y el comprador tampoco."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo apoyo",
+        "texto": "El valor de la IA tiene que sobrevivir al cambio de dueño"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un sistema que funciona hoy puede dejar de funcionar el día que cambia la propiedad, sin que nadie toque una línea de código. Ocurre por tres caminos, y los tres se pueden revisar antes de firmar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El primero son los datos. Si el modelo se entrenó o se alimenta con datos de clientes cedidos para un fin concreto, o con datos de un socio comercial bajo licencia, hay que comprobar que ese permiso cubre el uso actual y que sigue vigente con el nuevo dueño. El segundo son los contratos con los proveedores de modelos y de nube: precios por uso que pueden cambiar, cláusulas de cambio de control y dependencia de un único proveedor. El tercero son las personas. Muchas veces la IA de una empresa mediana la entiende de verdad un equipo de dos o tres personas, y si su permanencia no está atada al cierre, el comprador paga por un conocimiento que puede irse con ellas."
+      },
+      {
+        "tipo": "cita",
+        "texto": "En una compra, la IA vale lo que vale después del cierre. Lo que funcionaba solo porque nada había cambiado no es un activo, es una condición.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer apoyo",
+        "texto": "Los riesgos de la IA se compran junto con la empresa"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La responsabilidad por lo que la IA ya decidió no se queda con el vendedor. Si un sistema ha estado rechazando solicitudes con un sesgo que nadie midió, o usando contenido protegido sin licencia, el problema llega con las acciones. Lo mismo vale para las obligaciones futuras: el Reglamento europeo de IA clasifica algunos usos como de alto riesgo, entre ellos ciertos sistemas de selección de personal y de evaluación de solvencia, y esos usos llevan obligaciones de documentación, supervisión humana y registro que el comprador tendrá que cumplir."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La forma práctica de revisarlo es un inventario. Qué sistemas de IA usa la empresa, para qué decisiones, con qué datos, quién los supervisa y qué rastro dejan. Una empresa que no tiene ese inventario no es necesariamente una mala compra, pero el precio y las garantías del contrato tienen que reflejar que el comprador va a tener que construirlo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El método",
+        "texto": "¿Cómo se hace una due diligence de IA en la práctica?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con tres pruebas, cada una con su evidencia. Ninguna exige un equipo técnico grande; exigen pedir los documentos correctos y hablar con quien opera el sistema, no solo con quien lo presenta:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Prueba de producción",
+            "definicion": "Pide los registros de uso de los últimos dos trimestres: volumen procesado, porcentaje revisado por personas, errores detectados y revertidos. Contrasta esas cifras con lo que dice el plan de negocio. Si el plan supone una automatización que los registros no muestran, la diferencia se descuenta del precio o se ata a un pago diferido."
+          },
+          {
+            "termino": "2. Prueba de transferencia",
+            "definicion": "Revisa los permisos sobre los datos que usa cada sistema, los contratos con proveedores de modelos y nube, con atención a las cláusulas de cambio de control, y la dependencia de personas concretas. Lo que no se pueda transferir se resuelve antes del cierre o se cubre con condiciones de permanencia."
+          },
+          {
+            "termino": "3. Prueba de herencia",
+            "definicion": "Pide el inventario de sistemas de IA y, si no existe, constrúyelo durante la revisión. Para cada sistema que toque decisiones sobre personas, identifica qué obligación regulatoria aplica y si hay rastro de cómo decidió. Lo que falte va a las garantías y declaraciones del contrato."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Antes de abrir la sala de datos, toma la presentación al inversor y subraya cada frase que atribuye a la IA un ahorro, un margen o un crecimiento. Cada una de esas frases es una afirmación que la due diligence tiene que comprobar con un registro de la operación. Si al terminar alguna sigue sin evidencia, ya sabes qué parte del precio está sin respaldo."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué es una due diligence de IA?",
+            "respuesta": "Es la revisión que hace un comprador o inversor para comprobar qué aporta la IA a la empresa que va a adquirir y qué riesgos trae. No se limita a la tecnología: comprueba si los sistemas funcionan en la operación real, si su valor se mantiene tras el cambio de dueño y qué obligaciones legales y contractuales se heredan. Su resultado debería reflejarse en el precio y en las garantías del contrato."
+          },
+          {
+            "pregunta": "¿Qué documentos hay que pedir para revisar la IA de una empresa?",
+            "respuesta": "Los registros de uso de cada sistema en producción, con volumen, revisiones manuales y errores. Los permisos sobre los datos que usan los modelos, los contratos con proveedores de modelos y de nube, y el inventario de sistemas de IA con su finalidad y su responsable. Si la empresa no tiene alguno de estos documentos, esa ausencia es en sí misma un hallazgo."
+          },
+          {
+            "pregunta": "¿Cómo sé si la IA de una empresa funciona de verdad o solo en la demostración?",
+            "respuesta": "Comparando lo que dice el plan de negocio con lo que muestran los registros de la operación. Una IA que funciona deja rastro: cuántos casos procesa, cuántos revisa una persona y cuántas decisiones se corrigen. Si la empresa no puede enseñar esas cifras, o si la revisión manual sigue siendo mayoritaria, la automatización que se presenta todavía no existe a escala."
+          },
+          {
+            "pregunta": "¿Qué debe preparar el vendedor sobre su IA antes de una venta?",
+            "respuesta": "El mismo material que va a pedir el comprador: un inventario de sus sistemas de IA, los registros de uso en producción, los permisos sobre los datos y los contratos con proveedores revisados para un cambio de control. Llegar con eso preparado acorta la revisión y evita que el comprador descuente del precio lo que no puede comprobar. Una IA bien documentada se defiende mejor en la negociación que una bien presentada."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La IA ya forma parte de lo que se paga en muchas compras, y por eso tiene que revisarse con el mismo rigor que la caja o los contratos con clientes. Para quien compra, la pregunta no es si la empresa usa IA, sino esta: si mañana quitara de la valoración todo lo que la IA no puede demostrar con un registro, ¿seguiría pagando lo mismo?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué parte de la IA de una empresa sostiene su valoración",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "what-to-check-on-ai-in-due-diligence",
+    "titulo": "What should you check on AI in due diligence?",
+    "entradilla": "Before buying or investing in a company, AI comes down to three questions: does the AI it claims work in production, does its value survive the change of ownership, and what risks come with it. Most reviews stop at the technology and the intellectual property. What moves the valuation sits in the operation.",
+    "descripcion": "Three things: whether the claimed AI works in production, whether its value survives the change of owner, and which legal and operating risks you inherit.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Before buying or investing in a company, AI comes down to three questions: does the AI it claims work in production, does its value survive the change of ownership, and what risks come with it. Most reviews stop at the technology and the intellectual property. What moves the valuation sits in the operation."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A few years ago, AI took up a line in technical due diligence, next to cybersecurity and software licences. Today it shows up in the investment thesis: in the investor deck, in the margin plan and sometimes in the multiple being paid. A company that says it has automated customer service or risk analysis is asking to be valued as a more scalable business than its peers."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "But the review hasn't moved at the same pace. Buyers still ask which models the company uses, who owns the code and whether there is litigation pending. Those questions matter, and they don't tell you whether the AI does the work the valuation credits it with. The question for the buyer isn't what technology the target has. It's how much of the price depends on that technology working, continuing to work after the deal closes, and not carrying a hidden liability."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "What should you check on AI before buying or investing in a company?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Three things, in this order, because each only makes sense if the one before holds. First, that the AI the company claims works in production and not just in a demo. Second, that whatever makes it work can be transferred: the data, the supplier contracts and the people who run it. Third, which obligations and risks pass to the buyer along with it."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "If the company can't show how many decisions or tasks the AI handles each week, and how often they get corrected, what you have is a project, not a capability.",
+          "If the system depends on two people, on a contract that can be terminated on change of control, or on data the company doesn't own, the value may not make it to the day after closing.",
+          "If the AI makes or shapes decisions about people, credit, employment or health, the buyer inherits regulatory obligations worth understanding before signing.",
+          "If nobody at the company can answer these questions, that gap is already a diligence finding."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The first point",
+        "texto": "AI that shapes the valuation has to prove itself in operations, not in a demo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A demo shows what the system can do with hand-picked cases. Operations show what it does with everything else. The gap between the two is exactly what the buyer is paying for, and it is almost never in the data room."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a financial services company that presents an application-scoring model as the engine of its growth. What's worth asking for isn't the model architecture but three operational records: how many applications went through it last quarter, how many ended up reviewed by hand, and how many automated decisions were reversed later. If manual reviews are the majority, the margin in the plan depends on a team the plan doesn't mention. And if nobody keeps those records, the company doesn't know how well its AI performs, and neither does the buyer."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The second point",
+        "texto": "The value of AI has to survive the change of owner"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A system that works today can stop working the day ownership changes, without anyone touching a line of code. It happens in three ways, and all three can be checked before signing."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The first is data. If the model was trained on, or runs on, customer data provided for a specific purpose, or on a partner's data under licence, you need to confirm that the permission covers current use and still holds under the new owner. The second is the contracts with model and cloud providers: usage pricing that can change, change-of-control clauses and dependence on a single supplier. The third is people. In a mid-sized company, the AI is often truly understood by a team of two or three, and if their retention isn't tied to the deal, the buyer is paying for know-how that can walk out the door."
+      },
+      {
+        "tipo": "cita",
+        "texto": "In an acquisition, AI is worth what it is worth after closing. Something that only worked because nothing had changed is a condition, not an asset.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The third point",
+        "texto": "You buy the AI risks along with the company"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Liability for what the AI has already decided doesn't stay with the seller. If a system has been rejecting applications with a bias nobody measured, or using protected content without a licence, the problem arrives with the shares. The same goes for future obligations: the EU AI Act classifies some uses as high-risk, including certain recruitment and creditworthiness systems, and those uses carry documentation, human oversight and record-keeping obligations the buyer will have to meet."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The practical way to check this is an inventory. Which AI systems the company uses, for which decisions, with what data, who oversees them and what trail they leave. A company without that inventory isn't necessarily a bad deal, but the price and the contractual warranties need to reflect that the buyer will have to build it."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The method",
+        "texto": "How do you run AI due diligence in practice?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "With three tests, each with its own evidence. None of them needs a large technical team; they need the right documents and a conversation with whoever runs the system, not just whoever presents it:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. The production test",
+            "definicion": "Ask for usage records from the last two quarters: volume processed, share reviewed by people, errors caught and reversed. Compare those figures with the business plan. If the plan assumes automation the records don't show, the difference comes off the price or gets tied to an earn-out."
+          },
+          {
+            "termino": "2. The transfer test",
+            "definicion": "Review the permissions on the data each system uses, the contracts with model and cloud providers, paying attention to change-of-control clauses, and the dependence on specific individuals. Whatever can't be transferred gets resolved before closing or covered with retention terms."
+          },
+          {
+            "termino": "3. The inheritance test",
+            "definicion": "Ask for the inventory of AI systems and, if there isn't one, build it during the review. For each system that touches decisions about people, identify which regulatory obligation applies and whether there's a record of how it decided. Whatever is missing goes into the warranties and representations."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Before opening the data room, take the investor deck and underline every sentence that credits AI with a saving, a margin or growth. Each of those sentences is a claim the diligence has to verify against an operational record. If any are still unsupported at the end, you know which part of the price has nothing behind it."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What is AI due diligence?",
+            "respuesta": "It's the review a buyer or investor carries out to establish what AI contributes to the company being acquired and what risks it brings. It goes beyond the technology: it checks whether the systems work in real operations, whether their value holds after the change of ownership, and which legal and contractual obligations are inherited. The findings should show up in the price and in the contract warranties."
+          },
+          {
+            "pregunta": "What documents should you request to review a company's AI?",
+            "respuesta": "Usage records for each system in production, with volume, manual reviews and errors. The permissions on the data the models use, the contracts with model and cloud providers, and the inventory of AI systems with their purpose and owner. If the company is missing any of these, the gap is a finding in its own right."
+          },
+          {
+            "pregunta": "How can you tell whether a company's AI really works or only works in a demo?",
+            "respuesta": "By comparing what the business plan says with what the operational records show. AI that works leaves a trail: how many cases it processes, how many a person reviews and how many decisions get corrected. If the company can't produce those numbers, or manual review is still the norm, the automation being presented doesn't yet exist at scale."
+          },
+          {
+            "pregunta": "What should a seller prepare about its AI before a sale?",
+            "respuesta": "The same material the buyer will ask for: an inventory of its AI systems, production usage records, data permissions and supplier contracts reviewed for a change of control. Having that ready shortens the review and stops the buyer from discounting what it can't verify. Well-documented AI holds up better in a negotiation than well-presented AI."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "AI is now part of what gets paid for in many deals, which is why it deserves the same rigour as cash or customer contracts. For the buyer, the question isn't whether the company uses AI. It's this: if you took out of the valuation everything the AI can't prove with an operational record, would you still pay the same price?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's look at which part of a company's AI actually supports its valuation",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
