@@ -1,0 +1,303 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-04",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "field-note",
+  "es": {
+    "slug": "como-proteger-a-la-empresa-del-fraude-del-ceo-con-deepfakes",
+    "titulo": "¿Cómo protegerse del fraude del CEO con deepfakes?",
+    "entradilla": "La empresa se protege del fraude con voz o vídeo falsos del CEO cambiando sus controles de pago, no entrenando el oído de sus empleados. Ninguna orden de dinero debería depender de reconocer una cara o una voz: tiene que confirmarse por otro canal, con otra persona, y sin excepciones por urgencia o por rango.",
+    "descripcion": "Rediseñando los pagos: confirmar cada orden por otro canal, exigir una segunda firma independiente y no aceptar excepciones por urgencia ni por rango.",
+    "linkedin": {
+      "texto": "Durante años, reconocer la voz del director general bastaba para confiar en una orden.\n\nHoy esa voz se copia con unos minutos de audio público. El punto débil ya no es el empleado que no detecta la falsificación. Es el proceso que le permite pagar sin confirmar por otro canal.\n\nCinco controles de pago que siguen funcionando aunque la voz suene perfecta.",
+      "hashtags": ["IA", "Ciberseguridad", "Finanzas"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "La empresa se protege del fraude con voz o vídeo falsos del CEO cambiando sus controles de pago, no entrenando el oído de sus empleados. Ninguna orden de dinero debería depender de reconocer una cara o una voz: tiene que confirmarse por otro canal, con otra persona, y sin excepciones por urgencia o por rango."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El fraude del CEO no es nuevo. Durante años llegó por correo: un mensaje que parecía del director general pedía una transferencia urgente y confidencial a un proveedor desconocido. Las empresas aprendieron a defenderse con una regla sencilla, la de llamar para confirmar. Si la voz al otro lado era la del jefe, la orden era buena."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esa regla dejó de servir. Con unos minutos de audio de una entrevista o de una junta de accionistas, hoy se puede imitar la voz de un directivo de forma convincente, y en vídeo ya se ha hecho con varias personas a la vez. Lo que la empresa usaba como prueba de identidad ahora es justo lo que el fraude falsifica. Por eso la pregunta para quien dirige no es cómo detectar una voz falsa, sino cómo diseñar los pagos para que no importe si la voz es falsa."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Cómo protegemos a la empresa del fraude con voz o vídeo falsos del CEO?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con controles de proceso que no dependen de la percepción de nadie. Tres ideas sostienen esa respuesta, y cada una corrige un supuesto que muchas empresas siguen dando por bueno."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Reconocer una cara o una voz ya no prueba quién da una orden, así que no puede ser el control.",
+          "El fraude entra por la vía de excepción: la orden urgente, confidencial y que viene de arriba, que es justo la que se salta los pasos normales.",
+          "La verificación tiene que estar escrita en el proceso de pago y ser obligatoria para todos, empezando por el propio director general."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer apoyo",
+        "texto": "Reconocer al jefe en una llamada dejó de ser una prueba de identidad"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El caso que cambió la conversación ocurrió en Hong Kong a comienzos de 2024. Un empleado del área financiera de una multinacional de ingeniería recibió un mensaje del director financiero sobre una operación confidencial. Desconfió, y pidió una videollamada. En ella vio al director financiero y a otros colegas, los reconoció y siguió sus instrucciones: quince transferencias por unos 200 millones de dólares de Hong Kong, alrededor de 25 millones de dólares estadounidenses. Todos los demás participantes de la llamada eran recreaciones generadas por IA. Fuente: Policía de Hong Kong, febrero de 2024; la empresa, Arup, confirmó el caso a la prensa en mayo de 2024."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es que el empleado hizo lo que le habían enseñado. Sospechó y buscó confirmación. El problema es que la confirmación que eligió, ver y oír a las personas, ya no confirma nada. Pedirle a la plantilla que detecte falsificaciones cada vez mejores es pedirle que gane una carrera que pierde por diseño. La formación sigue siendo útil para que la gente reconozca la situación de riesgo, pero no puede ser la barrera que separa a la empresa de una pérdida."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo apoyo",
+        "texto": "El fraude no ataca el proceso de pagos, ataca su excepción"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Casi todas las empresas medianas tienen un procedimiento de pagos razonable: alta de proveedores, órdenes de compra, dos firmas por encima de cierto importe. El fraude no intenta pasar por ahí. Busca la ruta paralela que existe en todas partes y que nadie ha escrito: la petición que llega directamente del director general, con prisa, con la indicación de no comentarla con nadie porque se trata de una adquisición o de un asunto delicado."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una tesorera un viernes a las seis de la tarde. Recibe una llamada con la voz del consejero delegado, que dice estar en un aeropuerto, que el cierre de una compra depende de una transferencia de hoy y que el director financiero no puede enterarse todavía. Cada elemento de esa llamada está pensado para desactivar un control: la hora reduce a quién se puede consultar, la urgencia elimina el tiempo de comprobar y la confidencialidad aísla a la persona. Si la cultura de la empresa premia resolver lo que pide el jefe sin hacer preguntas, el fraude solo tiene que imitar al jefe."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Un control de pagos que se salta cuando la orden viene de arriba no protege a la empresa. Le indica al estafador a quién tiene que imitar.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer apoyo",
+        "texto": "La verificación tiene que vivir en el proceso, no en el criterio de quien atiende la llamada"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un control que depende de que alguien decida aplicarlo bajo presión falla justo cuando más se necesita. Por eso la confirmación tiene que ser un paso del proceso, igual que la segunda firma: algo que el sistema exige y que nadie tiene que tener el valor de pedir. Si una transferencia nueva no puede salir sin una confirmación registrada por un canal distinto, la tesorera del viernes no tiene que desafiar a su jefe. Solo tiene que decir que el sistema no le deja."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esto tiene una consecuencia que conviene asumir desde la dirección: el director general también tiene que pasar por el proceso, y tiene que decirlo en público. Cuando la plantilla sabe que el propio CEO nunca pedirá un pago por teléfono fuera del circuito, cualquier llamada que lo haga se vuelve sospechosa por definición."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Los controles",
+        "texto": "Cinco controles que funcionan aunque la voz suene perfecta"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Confirmación por un canal distinto",
+            "definicion": "Toda orden de pago fuera de lo habitual se confirma llamando a un número que ya consta en el directorio interno, nunca al que aparece en el mensaje ni devolviendo la misma llamada."
+          },
+          {
+            "termino": "2. Segunda firma independiente",
+            "definicion": "Por encima de un importe, el pago necesita la aprobación de una segunda persona que no recibió la petición original. El fraude tiene que engañar a dos personas por separado, y eso es mucho más difícil."
+          },
+          {
+            "termino": "3. Sin excepciones por urgencia ni por rango",
+            "definicion": "La urgencia y la confidencialidad se tratan como señales de alerta, no como motivos para acelerar. Ningún cargo puede ordenar saltarse el circuito, y así lo deja escrito la dirección."
+          },
+          {
+            "termino": "4. Pausa para beneficiarios nuevos o modificados",
+            "definicion": "Una cuenta bancaria nueva, o el cambio de cuenta de un proveedor conocido, no recibe pagos el mismo día. Esa espera da tiempo a comprobar por el canal habitual."
+          },
+          {
+            "termino": "5. Un ensayo al año",
+            "definicion": "Tesorería y dirección simulan una petición urgente con suplantación, igual que se ensaya una evacuación. Así se ve qué paso falla antes de que lo descubra un estafador."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Pide a tesorería que describa cómo se ejecutaría hoy una transferencia urgente pedida por teléfono por el director general. Si en algún punto de la respuesta aparece «depende de quién lo pida», ese es el control que hay que escribir primero."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué es el fraude del CEO con deepfakes?",
+            "respuesta": "Es una estafa en la que alguien suplanta a un alto directivo usando una voz o un vídeo generados con IA para ordenar un pago urgente. Es la evolución del fraude del CEO por correo electrónico: la técnica es la misma, la presión de la jerarquía y la prisa, pero ahora la suplantación es casi imposible de distinguir de la persona real en una llamada o una videollamada."
+          },
+          {
+            "pregunta": "¿Se puede detectar una voz clonada por IA?",
+            "respuesta": "A veces sí, pero no conviene apoyar la seguridad de la empresa en ello. Las imitaciones mejoran rápido y quien recibe la llamada suele estar bajo presión de tiempo. Lo eficaz es que la identidad de quien ordena un pago no se compruebe por cómo suena, sino confirmando la orden por un canal distinto y con una segunda persona."
+          },
+          {
+            "pregunta": "¿Sirve una palabra clave entre el CEO y tesorería?",
+            "respuesta": "Ayuda como capa adicional, pero no sustituye a los controles del proceso. Una palabra clave se puede olvidar, compartir o filtrar, y depende de que alguien la pida en mitad de una llamada tensa. Es más robusto que el sistema de pagos exija una confirmación por otro canal y una segunda aprobación, porque eso no depende de la memoria ni del valor de nadie."
+          },
+          {
+            "pregunta": "¿Quién debe ser responsable de prevenir este fraude en la empresa?",
+            "respuesta": "La dirección financiera, porque el riesgo se materializa en un pago, con el apoyo de seguridad de la información. Pero la decisión que más protege la toma el director general: comprometerse en público a no pedir nunca pagos fuera del circuito establecido. Sin ese compromiso, cualquier control queda expuesto a la excepción que pide alguien con rango."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La IA ha abaratado la suplantación hasta el punto de que cualquier empresa con directivos que hablan en público es un objetivo posible. La defensa no exige comprar tecnología nueva; exige revisar quién puede saltarse los pasos de un pago y por qué. Para quien dirige, la pregunta útil es esta: si mañana alguien imitara tu voz a la perfección, ¿qué le impediría mover dinero en tu nombre?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué excepciones de tus procesos de pago podría aprovechar una suplantación",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "how-to-protect-your-company-from-deepfake-ceo-fraud",
+    "titulo": "How do you stop deepfake CEO fraud?",
+    "entradilla": "A company protects itself from fake-voice and fake-video CEO fraud by changing its payment controls, not by training its staff to spot fakes. No payment instruction should rely on recognising a face or a voice. It should be confirmed through a separate channel, by a second person, with no exceptions for urgency or seniority.",
+    "descripcion": "Redesign payments: confirm every unusual instruction through a separate channel, require an independent second approver, and allow no exceptions for rank.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "A company protects itself from fake-voice and fake-video CEO fraud by changing its payment controls, not by training its staff to spot fakes. No payment instruction should rely on recognising a face or a voice. It should be confirmed through a separate channel, by a second person, with no exceptions for urgency or seniority."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "CEO fraud is not new. For years it arrived by email: a message that looked like it came from the chief executive asked for an urgent, confidential transfer to an unfamiliar supplier. Companies learned to defend themselves with a simple rule. Call to confirm. If the voice on the other end was the boss, the instruction was good."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That rule no longer holds. A few minutes of audio from an interview or an investor call are now enough to imitate an executive's voice convincingly, and it has already been done on video with several people at once. What companies relied on as proof of identity is exactly what the fraud now fakes. So the question for leadership is not how to detect a fake voice. It is how to design payments so that it does not matter whether the voice is fake."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "How do we protect the company from fake-voice or fake-video CEO fraud?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "With process controls that do not depend on anyone's perception. Three points support that answer, and each one corrects an assumption many companies still make."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Recognising a face or a voice no longer proves who is giving an instruction, so it cannot be the control.",
+          "Fraud comes in through the exception route: the urgent, confidential request from the top, which is precisely the one that skips the normal steps.",
+          "Verification has to be written into the payment process and apply to everyone, starting with the chief executive."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The first point",
+        "texto": "Recognising your boss on a call is no longer proof of identity"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The case that changed the conversation happened in Hong Kong in early 2024. A finance employee at a multinational engineering firm received a message from the chief financial officer about a confidential deal. He was suspicious and asked for a video call. On the call he saw the CFO and several colleagues, recognised them and followed their instructions: fifteen transfers totalling about HK$200 million, roughly US$25 million. Every other person on the call was an AI-generated recreation. Source: Hong Kong Police, February 2024; the company, Arup, confirmed the case to the press in May 2024."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters here is that the employee did what he had been taught. He was suspicious and he looked for confirmation. The trouble is that the confirmation he chose, seeing and hearing the people involved, no longer confirms anything. Asking staff to catch ever better fakes is asking them to win a race they are built to lose. Training still helps people recognise a risky situation, but it cannot be the barrier between the company and a loss."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The second point",
+        "texto": "The fraud does not attack the payment process, it attacks the exception to it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Most mid-sized companies have a sensible payment procedure: supplier onboarding, purchase orders, two signatures above a threshold. The fraud does not try to get through that. It looks for the parallel route that exists everywhere and that nobody has written down: the request that comes straight from the chief executive, in a hurry, with instructions not to mention it to anyone because it concerns an acquisition or a sensitive matter."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a treasurer at six o'clock on a Friday. She gets a call in the CEO's voice. He says he is at an airport, that closing a deal depends on a transfer going out today, and that the CFO cannot know yet. Every element of that call is built to switch off a control. The hour limits who she can check with, the urgency removes the time to verify, and the secrecy isolates her. If the company's culture rewards getting done whatever the boss asks without questions, the fraudster only needs to sound like the boss."
+      },
+      {
+        "tipo": "cita",
+        "texto": "A payment control that gets waived when the request comes from the top does not protect the company. It tells the fraudster whom to impersonate.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The third point",
+        "texto": "Verification has to live in the process, not in the judgement of whoever takes the call"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A control that depends on someone choosing to apply it under pressure fails exactly when it is needed most. That is why confirmation has to be a step in the process, like the second signature: something the system requires and nobody needs the nerve to ask for. If a new transfer cannot go out without a logged confirmation through a separate channel, the treasurer on Friday does not have to stand up to her boss. She only has to say the system will not let her."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "This has a consequence leadership should accept up front. The chief executive has to go through the process too, and has to say so publicly. Once staff know the CEO will never ask for a payment by phone outside the agreed route, any call that does becomes suspicious by definition."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The controls",
+        "texto": "Five controls that still work when the voice sounds perfect"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Confirmation through a separate channel",
+            "definicion": "Any unusual payment instruction is confirmed by calling a number already held in the internal directory, never the one in the message and never by calling the same line back."
+          },
+          {
+            "termino": "2. An independent second approver",
+            "definicion": "Above a set amount, the payment needs sign-off from a second person who did not receive the original request. The fraudster then has to fool two people separately, which is far harder."
+          },
+          {
+            "termino": "3. No exceptions for urgency or rank",
+            "definicion": "Urgency and secrecy are treated as warning signs, not reasons to move faster. No role can order the process to be bypassed, and leadership puts that in writing."
+          },
+          {
+            "termino": "4. A waiting period for new or changed payees",
+            "definicion": "A new bank account, or a change to a known supplier's account, does not receive money the same day. The delay buys time to check through the usual channel."
+          },
+          {
+            "termino": "5. A rehearsal once a year",
+            "definicion": "Treasury and leadership simulate an urgent impersonation request, the way a company runs a fire drill. It shows which step breaks before a fraudster finds out."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Ask treasury to walk through how an urgent transfer requested by phone by the chief executive would be executed today. If the answer at any point includes «it depends who is asking», that is the control to write down first."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What is deepfake CEO fraud?",
+            "respuesta": "It is a scam in which someone impersonates a senior executive using an AI-generated voice or video to order an urgent payment. It is the next stage of email-based CEO fraud: the technique is the same, hierarchy and time pressure, but the impersonation is now almost impossible to tell apart from the real person on a phone or video call."
+          },
+          {
+            "pregunta": "Can you detect an AI-cloned voice?",
+            "respuesta": "Sometimes, but a company should not rest its security on it. Imitations are improving quickly, and the person taking the call is usually under time pressure. What works is checking the identity of whoever orders a payment not by how they sound, but by confirming the instruction through a separate channel and with a second person."
+          },
+          {
+            "pregunta": "Does a code word between the CEO and treasury help?",
+            "respuesta": "It helps as an extra layer, but it does not replace process controls. A code word can be forgotten, shared or leaked, and it depends on someone remembering to ask for it in the middle of a tense call. It is more robust for the payment system to require confirmation through another channel and a second approval, because that does not rely on anyone's memory or nerve."
+          },
+          {
+            "pregunta": "Who should own the prevention of this fraud?",
+            "respuesta": "The finance function, because the risk turns into a payment, supported by information security. But the decision that protects the company most is made by the chief executive: a public commitment never to request payments outside the agreed route. Without that commitment, every control remains exposed to the exception requested by someone senior."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "AI has made impersonation cheap enough that any company whose executives speak in public is a plausible target. The defence does not require new technology. It requires a hard look at who can bypass the steps of a payment, and why. For anyone running a company, the useful question is this: if someone could imitate your voice perfectly tomorrow, what would stop them moving money in your name?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's review which exceptions in your payment process an impersonator could exploit",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
