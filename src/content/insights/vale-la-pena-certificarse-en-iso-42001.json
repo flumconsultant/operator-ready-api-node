@@ -1,0 +1,297 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-05",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "vale-la-pena-certificarse-en-iso-42001",
+    "titulo": "¿Vale la pena certificarse en ISO 42001?",
+    "entradilla": "Certificarse en ISO 42001 vale la pena cuando alguien con poder de compra la va a pedir, o cuando la empresa desarrolla IA que vende a otros. Si la empresa solo usa IA de terceros y ningún cliente la exige, conviene aplicar la norma como guía y dejar el certificado para después. Lo que protege es el sistema de gestión; el certificado solo lo acredita ante terceros.",
+    "descripcion": "Sí, si un cliente o un contrato la exige o si vende IA a otros. Si solo usa IA de terceros, conviene aplicar la norma como guía y certificar después.",
+    "linkedin": {
+      "texto": "Muchas empresas preguntan si deben certificarse en ISO 42001 antes de preguntarse quién se lo va a pedir.\n\nEl certificado acredita un sistema de gestión de la IA. Si ese sistema no existe en la operación, la auditoría lo documenta igual, y el riesgo sigue donde estaba.\n\nTres situaciones que separan la certificación que abre contratos de la que solo cuelga en la pared.",
+      "hashtags": ["IA", "ISO42001", "Gobierno"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Certificarse en ISO 42001 vale la pena cuando alguien con poder de compra la va a pedir, o cuando la empresa desarrolla IA que vende a otros. Si la empresa solo usa IA de terceros y ningún cliente la exige, conviene aplicar la norma como guía y dejar el certificado para después. Lo que protege es el sistema de gestión; el certificado solo lo acredita ante terceros."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La ISO/IEC 42001 se publicó en diciembre de 2023 y es la primera norma internacional de sistemas de gestión para la inteligencia artificial. Sigue la misma lógica que ISO 9001 en calidad o ISO 27001 en seguridad de la información: no dice qué modelo usar ni cómo construirlo, sino cómo una organización decide, controla y mejora su uso de la IA. Y, como aquellas, se puede certificar con una auditoría externa."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Eso la ha convertido en un producto. Las certificadoras la ofrecen, los proveedores de software la anuncian y algunos departamentos de compras empiezan a incluirla en sus cuestionarios. Para quien dirige, la presión llega en forma de pregunta: ¿nos certificamos o nos quedamos atrás? Pero esa pregunta mezcla dos decisiones distintas. Una es si la empresa necesita un sistema para gestionar su IA. La otra es si necesita demostrarlo ante alguien con un sello."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Cuándo vale la pena certificarse en ISO 42001?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Cuando el certificado resuelve un problema comercial o contractual que la empresa ya tiene. En la práctica, eso ocurre en tres situaciones, y si ninguna se da, el dinero rinde más en construir el sistema que en auditarlo:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Un cliente relevante, un pliego de licitación o un contrato marco la pide o la puntúa. Ahí el certificado ahorra cuestionarios, auditorías del cliente y semanas de negociación.",
+          "La empresa desarrolla o integra IA que vende a otros, y sus clientes tienen que responder ante sus propios reguladores por lo que compran.",
+          "La empresa ya tiene ISO 27001 o ISO 9001 y su equipo de cumplimiento sabe operar un sistema de gestión. Añadir la 42001 al mismo ciclo de auditoría cuesta bastante menos que empezar de cero.",
+          "Fuera de esos casos, la norma sirve más como guía de trabajo que como meta."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer apoyo",
+        "texto": "El certificado tiene valor cuando quien compra lo pide, no cuando quien vende lo enseña"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un certificado es una señal hacia fuera. Su valor depende de que alguien al otro lado la use para decidir. Piensa en una empresa de software que vende un módulo de análisis de documentos a bancos. Cada banco le envía un cuestionario de riesgo de proveedor con decenas de preguntas sobre cómo se entrenan los modelos, quién revisa los errores y cómo se avisa de un incidente. Si el área de compras de esos bancos acepta el certificado como respuesta a buena parte del cuestionario, la certificación se paga con el tiempo que libera al equipo comercial y al de seguridad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ahora piensa en una cadena de clínicas que usa un asistente de redacción de informes comprado a un proveedor grande. Sus pacientes no van a pedir el certificado, y su regulador sanitario le va a preguntar por los controles concretos sobre datos y supervisión clínica, no por el sello. Esa empresa necesita esos controles funcionando. El certificado no le abre ninguna puerta que hoy tenga cerrada."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo apoyo",
+        "texto": "La norma ordena el trabajo aunque no se certifique"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo útil de la 42001 está en lo que obliga a tener: una política de uso de IA aprobada por la dirección, responsables con nombre, un inventario de sistemas, una evaluación de riesgos y de impacto para cada uno y un catálogo de controles que se revisan con el tiempo. Ninguna de esas piezas exige una auditoría externa para funcionar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso, para una empresa que solo usa IA de terceros, la secuencia razonable es la inversa a la que proponen muchas ofertas comerciales. Primero se construye el sistema con la norma como índice. Se hace el inventario, se asigna un dueño a cada sistema y se definen las revisiones. Después de uno o dos ciclos de funcionamiento real, se decide si merece la pena certificarlo. Una empresa que llega a la auditoría con el sistema ya rodado la pasa con menos esfuerzo, y una que no llega nunca tampoco ha perdido nada: tiene sus riesgos ordenados."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La ISO 42001 no hace que la IA de una empresa sea más segura. Lo que la hace más segura es el sistema que la norma describe, y ese sistema existe o no existe con independencia del certificado.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer apoyo",
+        "texto": "Un certificado sobre un sistema de papel cuesta dos veces"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El riesgo de certificarse demasiado pronto no es solo el coste de la auditoría. Es que la empresa termine con un sistema diseñado para aprobar, no para gestionar. Las políticas se redactan pensando en el auditor, los registros se rellenan el mes anterior a cada revisión y el inventario de sistemas se queda congelado en la fecha de la certificación, mientras los equipos siguen contratando herramientas nuevas."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ese sistema se paga dos veces. Una al montarlo y sostenerlo en cada auditoría de seguimiento. Otra el día que falla algo de verdad, porque entonces se descubre que el control documentado no existía en la operación. Conviene recordar también que la certificación no equivale a cumplir el Reglamento europeo de IA ni otra regulación: la norma ordena cómo se gestiona la IA, mientras que la ley fija obligaciones concretas según el uso de cada sistema. Una cosa ayuda a la otra, pero no la sustituye."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El criterio",
+        "texto": "¿Cómo decidir si tu empresa debe certificarse ahora?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con tres preguntas, en este orden. La primera decide casi siempre:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. ¿Quién nos lo va a pedir?",
+            "definicion": "Haz la lista de clientes, licitaciones y contratos de los próximos dos años que exigen o puntúan la certificación. Si la lista está vacía, el certificado no resuelve ningún problema comercial todavía. Si tiene nombres, cada uno es un argumento con importe."
+          },
+          {
+            "termino": "2. ¿Tenemos ya el sistema funcionando?",
+            "definicion": "Comprueba si existen hoy un inventario de sistemas de IA actualizado, un responsable por sistema y una evaluación de riesgos que se haya revisado al menos una vez. Si faltan, el trabajo empieza por ahí, se certifique o no."
+          },
+          {
+            "termino": "3. ¿Podemos sumarlo a lo que ya auditamos?",
+            "definicion": "Si la empresa tiene ISO 27001 u otro sistema de gestión certificado, integra la 42001 en el mismo ciclo, con el mismo equipo y la misma certificadora si es posible. Si no tiene ninguno, cuenta con que la primera certificación exige crear también la disciplina de operarlo."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Antes de pedir presupuesto a una certificadora, pide a cada área que liste las herramientas de IA que usa, para qué decisión y quién responde de ellas. Ese inventario es la primera pieza de la norma y la que más se suele saltar. Con él en la mano, la decisión de certificarse deja de ser una apuesta y pasa a ser una cuenta."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué es la ISO 42001?",
+            "respuesta": "La ISO/IEC 42001 es una norma internacional, publicada en diciembre de 2023, que define cómo debe ser un sistema de gestión de la inteligencia artificial en una organización. Exige una política de uso de IA, responsables definidos, evaluación de riesgos e impacto de cada sistema y controles que se revisan con el tiempo. Sigue la misma estructura que otras normas de gestión como ISO 9001 o ISO 27001 y se puede certificar mediante auditoría externa."
+          },
+          {
+            "pregunta": "¿Es obligatoria la certificación ISO 42001?",
+            "respuesta": "No. Es una norma voluntaria, y ninguna ley general obliga a una empresa a certificarse en ella. Se vuelve obligatoria en la práctica cuando un cliente, una licitación o un contrato la exige como condición. Fuera de esos casos, cada empresa decide si el certificado le aporta más de lo que cuesta mantenerlo."
+          },
+          {
+            "pregunta": "¿Certificarse en ISO 42001 equivale a cumplir el Reglamento europeo de IA?",
+            "respuesta": "No. La norma describe cómo gestionar la IA dentro de una organización, mientras que el Reglamento europeo de IA fija obligaciones concretas según el tipo y el uso de cada sistema. Tener un sistema de gestión basado en la 42001 facilita mucho el cumplimiento, porque obliga a inventariar y evaluar los sistemas, pero no lo sustituye. Cada obligación legal se tiene que comprobar por separado."
+          },
+          {
+            "pregunta": "¿Le conviene la ISO 42001 a una empresa que solo usa IA de terceros?",
+            "respuesta": "Le conviene aplicar la norma, pero no siempre certificarse. Una empresa que usa herramientas de IA compradas necesita igualmente saber qué sistemas tiene, quién responde de cada uno y qué riesgos asume, y la norma es una buena guía para ordenarlo. El certificado tiene sentido cuando un cliente o un contrato lo pide; si nadie lo pide, el sistema bien operado protege igual."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La ISO 42001 es una buena herramienta para ordenar el uso de la IA, y el certificado es una buena herramienta para demostrarlo a quien lo necesita ver. Confundir las dos lleva a pagar por la segunda sin haber hecho el trabajo de la primera. La pregunta para tu comité no es si la competencia ya está certificada, sino esta: si mañana un cliente pidiera ver cómo gestionamos nuestra IA, ¿qué le enseñaríamos que no hubiera que preparar esa misma semana?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos si tu empresa necesita el sistema, el certificado o las dos cosas",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "is-iso-42001-certification-worth-it",
+    "titulo": "Is ISO 42001 certification worth it?",
+    "entradilla": "ISO 42001 certification is worth it when someone with buying power is going to ask for it, or when the company builds AI it sells to others. If the company only uses third-party AI and no customer requires it, use the standard as a guide and leave the certificate for later. What protects you is the management system; the certificate only proves it to outsiders.",
+    "descripcion": "Yes, if a customer or contract requires it or you sell AI to others. If you only use third-party AI, apply the standard as a guide and certify later.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "ISO 42001 certification is worth it when someone with buying power is going to ask for it, or when the company builds AI it sells to others. If the company only uses third-party AI and no customer requires it, use the standard as a guide and leave the certificate for later. What protects you is the management system; the certificate only proves it to outsiders."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "ISO/IEC 42001 was published in December 2023 and is the first international management system standard for artificial intelligence. It follows the same logic as ISO 9001 for quality or ISO 27001 for information security: it doesn't tell you which model to use or how to build it, but how an organisation decides on, controls and improves its use of AI. And like those standards, it can be certified through an external audit."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That has turned it into a product. Certification bodies sell it, software vendors advertise it and some procurement teams are starting to put it in their questionnaires. For executives, the pressure arrives as a question: do we certify or fall behind? But that question bundles two separate decisions. One is whether the company needs a system to manage its AI. The other is whether it needs to prove that to someone with a stamp."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "When is ISO 42001 certification worth it?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "When the certificate solves a commercial or contractual problem the company already has. In practice that happens in three situations, and if none of them applies, the money does more building the system than auditing it:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "A major customer, a tender or a framework agreement requires it or scores it. There the certificate saves questionnaires, customer audits and weeks of negotiation.",
+          "The company builds or integrates AI that it sells to others, and its customers have to answer to their own regulators for what they buy.",
+          "The company already holds ISO 27001 or ISO 9001 and its compliance team knows how to run a management system. Adding 42001 to the same audit cycle costs far less than starting from scratch.",
+          "Outside those cases, the standard is more useful as a working guide than as a goal."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The first point",
+        "texto": "A certificate is worth something when the buyer asks for it, not when the seller shows it off"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A certificate is a signal to the outside world. Its value depends on someone on the other side using it to make a decision. Take a software company that sells a document analysis module to banks. Every bank sends it a vendor risk questionnaire with dozens of questions on how the models are trained, who reviews errors and how incidents are reported. If those banks' procurement teams accept the certificate as an answer to much of the questionnaire, certification pays for itself in time handed back to the sales and security teams."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Now take a chain of clinics using a report-drafting assistant bought from a large vendor. Its patients won't ask for the certificate, and its health regulator will ask about specific controls on data and clinical oversight, not about the stamp. That company needs those controls in place. The certificate doesn't open any door that is closed to it today."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The second point",
+        "texto": "The standard organises the work even if you never certify"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What makes 42001 useful is what it requires you to have: an AI policy approved by leadership, named owners, an inventory of systems, a risk and impact assessment for each one, and a set of controls that get reviewed over time. None of those pieces needs an external audit to work."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "So for a company that only uses third-party AI, the sensible sequence is the reverse of what many sales pitches suggest. First you build the system, using the standard as a table of contents. You take the inventory, give every system an owner and set the review cadence. After one or two cycles of real operation, you decide whether certifying it is worth the cost. A company that reaches the audit with a system already running passes it with less effort, and one that never gets there hasn't lost anything: its risks are in order."
+      },
+      {
+        "tipo": "cita",
+        "texto": "ISO 42001 doesn't make a company's AI safer. The system the standard describes does, and that system either exists or it doesn't, whatever the certificate says.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The third point",
+        "texto": "A certificate on a paper system costs you twice"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The risk of certifying too early isn't just the audit fee. It's ending up with a system designed to pass rather than to manage. Policies get written for the auditor, records get filled in the month before each review, and the systems inventory freezes on the certification date while teams keep signing up for new tools."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "You pay for that system twice. Once to set it up and keep it alive through every surveillance audit. And again the day something actually goes wrong, because that's when you find out the documented control never existed in operations. It's also worth remembering that certification isn't the same as complying with the EU AI Act or any other regulation: the standard sets out how AI is managed, while the law sets specific obligations depending on how each system is used. One helps with the other, but doesn't replace it."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The test",
+        "texto": "How do you decide whether your company should certify now?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "With three questions, in this order. The first one usually settles it:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Who is going to ask us for it?",
+            "definicion": "List the customers, tenders and contracts over the next two years that require or score the certification. If the list is empty, the certificate doesn't solve a commercial problem yet. If it has names on it, each one is a business case with a number attached."
+          },
+          {
+            "termino": "2. Is the system already running?",
+            "definicion": "Check whether you have today an up-to-date inventory of AI systems, an owner for each system and a risk assessment that has been reviewed at least once. If any are missing, that's where the work starts, certificate or not."
+          },
+          {
+            "termino": "3. Can we add it to what we already audit?",
+            "definicion": "If the company holds ISO 27001 or another certified management system, fold 42001 into the same cycle, with the same team and ideally the same certification body. If it holds none, expect the first certification to require building the discipline of running one as well."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Before asking a certification body for a quote, ask each department to list the AI tools it uses, for which decision and who is accountable for them. That inventory is the first building block of the standard and the one most often skipped. Once you have it, the decision to certify stops being a bet and becomes a calculation."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What is ISO 42001?",
+            "respuesta": "ISO/IEC 42001 is an international standard, published in December 2023, that defines what an artificial intelligence management system should look like inside an organisation. It requires an AI policy, defined owners, a risk and impact assessment for each system and controls that are reviewed over time. It follows the same structure as other management standards such as ISO 9001 and ISO 27001, and it can be certified through an external audit."
+          },
+          {
+            "pregunta": "Is ISO 42001 certification mandatory?",
+            "respuesta": "No. It is a voluntary standard, and no general law requires a company to be certified against it. It becomes mandatory in practice when a customer, a tender or a contract makes it a condition. Outside those cases, each company decides whether the certificate is worth more than it costs to maintain."
+          },
+          {
+            "pregunta": "Does ISO 42001 certification mean you comply with the EU AI Act?",
+            "respuesta": "No. The standard describes how to manage AI within an organisation, while the EU AI Act sets specific obligations according to the type and use of each system. A management system based on 42001 makes compliance much easier, because it forces you to inventory and assess your systems, but it doesn't replace it. Each legal obligation has to be checked on its own."
+          },
+          {
+            "pregunta": "Is ISO 42001 worth it for a company that only uses third-party AI?",
+            "respuesta": "It's worth applying the standard, but not always worth certifying. A company that uses AI tools it has bought still needs to know which systems it has, who is accountable for each and what risks it carries, and the standard is a good guide for getting that in order. Certification makes sense when a customer or a contract asks for it; if nobody does, a well-run system protects you just as well."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "ISO 42001 is a good tool for organising how a company uses AI, and the certificate is a good tool for proving it to those who need to see it. Mixing the two up leads to paying for the second without doing the work of the first. The question for your leadership team isn't whether competitors are already certified. It's this: if a customer asked tomorrow to see how you manage your AI, what could you show them that you wouldn't have to put together that same week?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's work out whether you need the system, the certificate or both",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
