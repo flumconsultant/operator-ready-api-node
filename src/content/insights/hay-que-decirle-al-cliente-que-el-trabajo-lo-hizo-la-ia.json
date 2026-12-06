@@ -1,0 +1,307 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-06",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "value-adoption",
+  "formato": "perspective",
+  "es": {
+    "slug": "hay-que-decirle-al-cliente-que-el-trabajo-lo-hizo-la-ia",
+    "titulo": "¿Tenemos que decirle al cliente que usamos IA?",
+    "entradilla": "En la mayoría de los casos la ley no obliga a avisar, y aun así conviene hacerlo. El cliente no paga por saber quién escribió cada página: paga por saber quién revisó y quién responde si algo está mal. Lo que rompe la confianza no es el uso de IA, es descubrirlo después. Por eso la decisión se toma una vez, en el contrato, y no en cada entrega: qué hace la herramienta, qué revisa una persona y quién firma.",
+    "descripcion": "Conviene decirlo, aunque casi nunca sea obligatorio: una vez, en el contrato, explicando qué hizo la herramienta, qué revisó una persona y quién firma.",
+    "linkedin": {
+      "texto": "Una firma de servicios usa IA en sus entregables y no se lo dice al cliente. El trabajo es bueno. Nadie se queja.\n\nHasta que el cliente lo descubre por su cuenta. Ese día deja de preguntar por la calidad y empieza a preguntar qué más no le contaron.\n\nLa decisión de avisar no es legal ni técnica. Es comercial, y conviene tomarla antes del primer entregable, no después.",
+      "hashtags": [
+        "IA",
+        "ServiciosProfesionales",
+        "Confianza"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "En la mayoría de los casos la ley no obliga a avisar, y aun así conviene hacerlo. El cliente no paga por saber quién escribió cada página: paga por saber quién revisó y quién responde si algo está mal. Lo que rompe la confianza no es el uso de IA, es descubrirlo después. Por eso la decisión se toma una vez, en el contrato, y no en cada entrega: qué hace la herramienta, qué revisa una persona y quién firma."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por lo que hoy pasa dentro de casi cualquier consultora, agencia, despacho o firma contable. El equipo usa IA para la primera versión de un informe, para resumir entrevistas, para preparar el borrador de un contrato o para producir las piezas de una campaña. El entregable sale antes y, si el equipo revisa bien, sale igual de bueno. Y en la propuesta, en el contrato y en el correo de entrega no aparece una sola línea sobre cómo se hizo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ese silencio suele ser una decisión por omisión, no una estrategia. Nadie en la firma dijo «no se lo contemos»; simplemente nadie decidió contarlo. El problema es que el cliente también usa IA, reconoce sus giros y sus errores típicos, y tarde o temprano hace la pregunta. Cuando la hace, la firma ya no está explicando cómo trabaja. Está explicando por qué no lo dijo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El caso que puso esta pregunta sobre la mesa ocurrió en 2025 en Australia. Deloitte entregó al gobierno federal un informe que citaba trabajos académicos inexistentes y atribuía a una sentencia una frase que no contenía. Lo detectó un académico, no el cliente. La firma reeditó el informe, añadió una nota que reconocía el uso de IA generativa en su elaboración y devolvió parte de los honorarios. Lo que se discutió en la prensa no fue solo el error: fue que el uso de IA se conoció después, y por un tercero."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Tenemos que decirle al cliente que parte del trabajo lo hizo la IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Obligación legal general, casi nunca. En la mayoría de los servicios entre empresas no hay una norma que exija declarar qué herramientas se usaron para producir un entregable, igual que nadie declara que usó una hoja de cálculo. Las excepciones vienen del sector y del contrato: hay profesiones reguladas con deberes de información al cliente, hay contratos que ya incluyen cláusulas sobre uso de IA y sobre datos confidenciales, y hay contenidos que la regulación europea trata de forma específica. Si alguna de esas aplica, la pregunta está resuelta. Si ninguna aplica, la pregunta sigue abierta, y es una pregunta de negocio."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Mi respuesta es que conviene decirlo, por tres razones que no dependen de la ley. Lo que el cliente descubre solo se lee como ocultación. Lo que necesita saber no es la herramienta, sino quién revisó y quién responde. Y la forma más barata de decirlo es una sola vez, antes de empezar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que una firma ya tiene este problema, aunque nadie lo haya planteado:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Los equipos usan IA a diario, pero la propuesta comercial describe el método como si todo lo hiciera una persona.",
+          "Nadie sabe responder, sin consultar, qué datos del cliente pasaron por qué herramienta.",
+          "Un cliente ya preguntó «¿esto lo hizo la IA?» y la respuesta dependió de quién atendió la llamada.",
+          "El contrato marco tiene cláusulas de confidencialidad escritas antes de que el equipo usara IA y nadie las ha vuelto a leer."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La confianza",
+        "texto": "Lo que el cliente descubre solo se lee como ocultación, aunque el trabajo sea bueno"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La confianza en un servicio profesional se apoya en una suposición: que el cliente sabe, a grandes rasgos, cómo se hizo lo que compra. Cuando esa suposición se rompe, el cliente no evalúa el entregable que tiene delante. Revisa todos los anteriores. Piensa en un director financiero que encuentra en el informe de su asesor una referencia que no existe. Antes de llamar ya se pregunta qué más de lo que aprobó tenía el mismo origen."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es la asimetría. Avisar cuesta un párrafo en la propuesta y, quizá, una conversación incómoda sobre el precio. No avisar no cuesta nada mientras nadie pregunta, y cuesta la relación entera el día que alguien pregunta. Esa conversación sobre el precio va a llegar de todos modos; es mejor tenerla cuando la firma la elige que cuando la provoca un error."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El cliente no compra quién escribió cada página. Compra quién revisó y quién responde si está mal.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Qué se declara",
+        "texto": "Lo que hay que declarar es quién revisa y quién responde, no qué herramienta se usó"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una nota que dice «este documento se elaboró con ayuda de IA» no informa de nada. Es como avisar de que se usó un procesador de textos. Lo que el cliente necesita para confiar en el entregable son tres datos: qué partes produjo o aceleró una herramienta, qué revisó una persona con criterio y con qué profundidad, y quién firma y responde por el resultado. Con eso puede decidir cuánto contrastar por su cuenta."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por ejemplo, una agencia que entrega un análisis de mercado puede decir que la búsqueda y el resumen de fuentes se hicieron con IA, que cada cifra se verificó contra su fuente original y que las conclusiones y recomendaciones son del equipo. Esa frase no le resta valor al trabajo. Le dice al cliente dónde está el criterio que está pagando, y esa parte suele ser la que la firma más quiere que se vea."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Cuándo se decide",
+        "texto": "La decisión se toma una vez en el contrato, no en cada entrega"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Decidir entrega por entrega es la peor de las opciones: cada consultor lo resuelve a su manera y el cliente recibe mensajes distintos de la misma firma. La alternativa es una política que se escribe una vez y entra en la propuesta y en el contrato marco. Para abogados en Estados Unidos, la American Bar Association ya lo apuntó en su Opinión Formal 512 de julio de 2024: hay casos en los que el cliente debe ser informado, y una cláusula genérica en la carta de encargo no siempre basta para obtener su consentimiento informado. Fuera de la abogacía la lógica es la misma."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Qué hace la IA en el trabajo",
+            "definicion": "Una lista corta de tareas donde la firma usa IA: investigación, primeras versiones, análisis de datos, producción de piezas. Importa porque fija expectativas antes de la primera entrega y evita que cada consultor improvise su respuesta."
+          },
+          {
+            "termino": "2. Qué datos del cliente pasan por qué herramienta",
+            "definicion": "Qué información puede entrar en herramientas de IA, en qué versiones con contrato empresarial y cuál no entra nunca. Es lo primero que va a preguntar el área legal del cliente, y la respuesta tiene que existir por escrito."
+          },
+          {
+            "termino": "3. Quién revisa y quién firma",
+            "definicion": "El nivel de revisión humana de cada tipo de entregable y el nombre del responsable que lo firma. Es la pieza que sostiene la confianza, porque responde lo que al cliente realmente le importa: quién da la cara."
+          },
+          {
+            "termino": "4. Cómo se ajusta si el cliente no quiere IA",
+            "definicion": "Algunos clientes van a pedir que no se use en su cuenta. La política tiene que decir qué cambia entonces en plazos y en precio, para que esa petición se negocie y no se acepte a ciegas."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por los tres clientes más importantes de la firma. Para cada uno, anota qué entregables del último trimestre pasaron por una herramienta de IA y qué datos suyos entraron en ella. Si esa lista incomoda al leerla, es exactamente la conversación que conviene tener con ellos antes de la próxima renovación."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es obligatorio decirle al cliente que usamos IA en el trabajo que le entregamos?",
+            "respuesta": "En la mayoría de los servicios entre empresas no existe una obligación legal general de declarar qué herramientas se usaron para producir un entregable. La obligación puede venir del contrato, de las normas de una profesión regulada o de reglas específicas para ciertos contenidos. Aunque no sea obligatorio, conviene decirlo, porque el uso de IA que el cliente descubre por su cuenta se interpreta como ocultación."
+          },
+          {
+            "pregunta": "¿Qué hay que decirle exactamente al cliente sobre el uso de IA?",
+            "respuesta": "No basta con una nota genérica que diga que se usó IA. El cliente necesita saber qué partes del trabajo produjo o aceleró una herramienta, qué revisó una persona y con qué profundidad, y quién firma y responde por el resultado. Con esa información puede decidir cuánto contrastar por su cuenta y sabe dónde está el criterio que paga."
+          },
+          {
+            "pregunta": "¿Si decimos que usamos IA, el cliente va a querer pagar menos?",
+            "respuesta": "Es posible que lo plantee, y esa conversación llegará igual si lo descubre por su cuenta, solo que en peores condiciones. La forma de sostener el precio es mostrar qué paga: el criterio, la revisión y la responsabilidad de quien firma, que la IA no abarata. Si el trabajo se cobra por hora, el tiempo facturado debe ser el tiempo realmente dedicado."
+          },
+          {
+            "pregunta": "¿Dónde se pone la declaración de uso de IA: en cada entregable o en el contrato?",
+            "respuesta": "Lo más eficaz es fijarla una vez en la propuesta y en el contrato marco, con qué tareas se hacen con IA, qué datos del cliente pueden usarse, quién revisa y quién firma. Así cada entrega no necesita su propia explicación y el cliente recibe el mismo mensaje de toda la firma. En entregables sensibles, una línea específica de revisión complementa lo pactado en el contrato."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La pregunta de fondo para quien dirige una firma no es si el cliente se va a enterar, porque se va a enterar. Es si prefiere que se entere por una política que la firma escribió y defiende, o por un error que otro encontró primero."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos cómo usa IA tu firma en lo que entrega y cómo contarlo en tus contratos",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "should-you-tell-clients-ai-did-part-of-the-work",
+    "titulo": "Should you tell clients AI did part of the work?",
+    "entradilla": "In most cases the law doesn't require it, and you should do it anyway. Clients aren't paying to know who drafted each page. They're paying to know who checked it and who stands behind it if it's wrong. What damages trust isn't the use of AI, it's finding out later. So the decision belongs in the contract, made once, not in every delivery: what the tool does, what a person reviews, and who signs.",
+    "descripcion": "Usually it isn't required, but you should. Do it once, in the contract: what the tool did, what a person reviewed, and who signs off.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "In most cases the law doesn't require it, and you should do it anyway. Clients aren't paying to know who drafted each page. They're paying to know who checked it and who stands behind it if it's wrong. What damages trust isn't the use of AI, it's finding out later. So the decision belongs in the contract, made once, not in every delivery: what the tool does, what a person reviews, and who signs."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with what is happening inside almost every consultancy, agency, law firm and accounting practice right now. Teams use AI for the first draft of a report, to summarise interviews, to prepare a contract draft or to produce campaign assets. The work ships faster and, if the team reviews it properly, it's just as good. And nowhere in the proposal, the contract or the cover email is there a single line about how it was made."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That silence is usually a default, not a strategy. Nobody at the firm decided to keep it quiet; nobody decided to say anything either. The trouble is that clients use AI too. They recognise its phrasing and its typical mistakes, and sooner or later they ask. When they do, the firm is no longer explaining how it works. It's explaining why it didn't mention it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The case that put this question on every partner's desk happened in Australia in 2025. Deloitte delivered a report to the federal government that cited academic work that didn't exist and attributed to a court ruling a quote it didn't contain. An academic caught it, not the client. The firm reissued the report, added a note acknowledging that generative AI had been used to prepare it, and refunded part of its fee. The press coverage wasn't only about the errors. It was about the AI use coming to light afterwards, and through a third party."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Do we have to tell clients that AI did part of the work?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A general legal duty, rarely. For most business-to-business services there is no rule requiring you to declare which tools produced a deliverable, any more than you'd declare a spreadsheet. The exceptions come from the sector and the contract: some regulated professions owe clients specific disclosures, some master agreements already include clauses on AI use and confidential data, and European rules treat certain kinds of content separately. If one of those applies, the question is settled. If none does, the question is still open, and it's a commercial one."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "My answer is that you should tell them, for three reasons that have nothing to do with the law. What a client finds out on their own reads as concealment. What they need to know isn't the tool, it's who reviewed the work and who answers for it. And the cheapest way to say it is once, before the work starts."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs a firm already has this problem, even if nobody has raised it:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Teams use AI every day, but the proposal describes the method as if a person did everything.",
+          "Nobody can say, without checking, which client data went into which tool.",
+          "A client has already asked \"did AI write this?\" and the answer depended on who picked up the phone.",
+          "The master agreement's confidentiality clauses predate the team's use of AI and nobody has reread them."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Trust",
+        "texto": "What a client discovers alone reads as concealment, even when the work is good"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Trust in professional services rests on an assumption: the client knows, roughly, how the thing they're buying was made. When that assumption breaks, the client stops judging the deliverable in front of them and starts re-examining everything before it. Picture a CFO who finds a reference in their adviser's report that doesn't exist. Before picking up the phone, they're already wondering what else they signed off on came from the same place."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters here is the asymmetry. Telling the client costs a paragraph in the proposal and perhaps an awkward conversation about price. Staying quiet costs nothing until someone asks, and then it costs the relationship. The price conversation is coming either way. Better to have it when the firm chooses than when a mistake forces it."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Clients don't buy who drafted each page. They buy who checked it and who answers for it if it's wrong.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What to disclose",
+        "texto": "Disclose who reviews and who answers for the work, not which tool you used"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A footnote saying \"this document was prepared with the help of AI\" tells the client nothing. It's like noting that you used a word processor. To trust a deliverable, the client needs three things: which parts a tool produced or sped up, what a person with judgement reviewed and how deeply, and who signs and is answerable for the result. With that, they can decide how much to check for themselves."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Take an agency delivering a market analysis. It can say that sourcing and summarising were done with AI, that every figure was checked against its original source, and that the conclusions and recommendations are the team's own. That sentence doesn't cheapen the work. It shows the client where the judgement they're paying for actually sits, which is usually the part the firm most wants them to see."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "When to decide",
+        "texto": "Decide once, in the contract, not with every delivery"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Deciding delivery by delivery is the worst option: each consultant handles it differently and the client gets mixed messages from the same firm. The alternative is a policy written once and built into the proposal and the master agreement. For US lawyers, the American Bar Association has already pointed this way in Formal Opinion 512, issued in July 2024: there are cases where the client must be informed, and boilerplate in an engagement letter isn't always enough to obtain informed consent. Outside the legal profession, the logic is the same."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. What AI does in the work",
+            "definicion": "A short list of the tasks where the firm uses AI: research, first drafts, data analysis, asset production. It matters because it sets expectations before the first delivery and stops each consultant from improvising an answer."
+          },
+          {
+            "termino": "2. Which client data goes into which tool",
+            "definicion": "What information can go into AI tools, under which enterprise agreements, and what never goes in. It's the first thing the client's legal team will ask, and the answer needs to exist in writing."
+          },
+          {
+            "termino": "3. Who reviews and who signs",
+            "definicion": "The level of review each type of deliverable gets and the name of the person who signs it off. This is the piece that holds trust up, because it answers what the client actually cares about: who stands behind it."
+          },
+          {
+            "termino": "4. What changes if the client doesn't want AI",
+            "definicion": "Some clients will ask you not to use it on their account. The policy should say what that means for timelines and price, so the request gets negotiated rather than accepted blind."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I'd start with the firm's three most important clients. For each one, list which deliverables from the last quarter went through an AI tool and which of their data went into it. If that list is uncomfortable to read, that's exactly the conversation to have with them before the next renewal."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Are we legally required to tell clients we used AI in the work we deliver?",
+            "respuesta": "For most business-to-business services there is no general legal duty to declare which tools were used to produce a deliverable. A duty can come from the contract, from the rules of a regulated profession or from specific rules for certain kinds of content. Even where it isn't required, it's worth disclosing, because AI use a client discovers on their own gets read as concealment."
+          },
+          {
+            "pregunta": "What exactly should we tell clients about our use of AI?",
+            "respuesta": "A generic note saying AI was used isn't enough. Clients need to know which parts of the work a tool produced or sped up, what a person reviewed and how thoroughly, and who signs and answers for the result. With that, they can decide how much to check themselves and can see where the judgement they pay for sits."
+          },
+          {
+            "pregunta": "If we disclose AI use, will clients expect to pay less?",
+            "respuesta": "Some will raise it, and that conversation will happen anyway if they find out on their own, just on worse terms. The way to hold the price is to show what they're paying for: the judgement, the review and the accountability of whoever signs, none of which AI makes cheaper. If the work is billed by the hour, the time billed should be the time actually spent."
+          },
+          {
+            "pregunta": "Where should AI disclosure go: in each deliverable or in the contract?",
+            "respuesta": "It works best set once in the proposal and the master agreement, covering which tasks use AI, which client data may be used, who reviews and who signs. That way each delivery doesn't need its own explanation and the client hears one message from the whole firm. For sensitive deliverables, a specific review line can supplement what the contract already says."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The real question for whoever runs a firm isn't whether the client will find out, because they will. It's whether they'd rather the client learn it from a policy the firm wrote and stands behind, or from a mistake someone else found first."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's review how your firm uses AI in what it delivers and how to put that in your contracts",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
