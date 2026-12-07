@@ -1,0 +1,307 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-07",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "field-note",
+  "es": {
+    "slug": "dejamos-que-empleados-no-tecnicos-creen-aplicaciones-con-ia",
+    "titulo": "¿Dejamos que no técnicos creen apps con IA?",
+    "entradilla": "Sí, conviene permitirlo, pero no para todo ni con las mismas reglas. Lo que decide el permiso es lo que la aplicación toca: qué datos lee, en qué sistemas escribe y a quién llega lo que produce. Una herramienta personal que ordena datos propios se deja libre. Una que mueve datos de clientes o escribe en el ERP pasa por TI. Y toda aplicación que use más de una persona necesita un dueño con nombre antes de que su autor cambie de puesto.",
+    "descripcion": "Sí, por zonas según lo que la app toca: libre con datos propios, registrada si la usa un equipo y con TI si escribe en sistemas o usa datos de clientes.",
+    "linkedin": {
+      "texto": "Un empleado sin formación técnica arma en una tarde la aplicación que llevaba un año en el backlog de TI.\n\nEl riesgo no aparece ese día. Aparece cuando su autor cambia de puesto y nadie sabe arreglarla. Prohibirlo solo consigue que TI deje de enterarse.\n\nTres zonas para decidir qué se construye libre y qué pasa por TI.",
+      "hashtags": [
+        "IA",
+        "GobiernoDeIA",
+        "TI"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Sí, conviene permitirlo, pero no para todo ni con las mismas reglas. Lo que decide el permiso es lo que la aplicación toca: qué datos lee, en qué sistemas escribe y a quién llega lo que produce. Una herramienta personal que ordena datos propios se deja libre. Una que mueve datos de clientes o escribe en el ERP pasa por TI. Y toda aplicación que use más de una persona necesita un dueño con nombre antes de que su autor cambie de puesto."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por lo que ya está pasando. Una analista de compras describe en lenguaje natural la herramienta que necesita para comparar ofertas de proveedores y esa misma tarde tiene una aplicación que funciona. Un jefe de turno arma un formulario que registra incidencias y le envía un resumen al final del día. Nadie en TI lo pidió y nadie en TI lo sabe. A esto se le llama vibe coding: describir lo que se quiere y dejar que la IA escriba el código, sin leerlo. El término lo popularizó Andrej Karpathy a principios de 2025 y desde entonces dejó de ser cosa de programadores."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La reacción habitual de TI y de seguridad es una de dos: prohibir o mirar hacia otro lado. Las dos fallan por la misma razón. Tratan la pregunta como si fuera sobre la persona que construye, cuando el riesgo depende de lo que la aplicación toca y de lo que pasa con ella seis meses después. Mientras tanto, el área de negocio resolvió en una tarde algo que llevaba meses en el backlog, y no va a volver atrás."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Así que la pregunta útil pasa a ser otra: qué se permite, con qué datos y quién responde por cada aplicación cuando deja de ser de una sola persona."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Dejamos que empleados no técnicos creen sus propias aplicaciones con IA (vibe coding)?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sí, dentro de un perímetro que se define por lo que la aplicación toca. Prohibirlo no detiene la construcción: solo la saca de la vista, igual que pasó con el uso de IA sin permiso. Permitirlo sin reglas acumula aplicaciones que funcionan hasta el día en que su autor se va. El punto intermedio es una política corta con tres zonas y una regla de propiedad que se aplica a todas."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que una empresa ya tiene este tema abierto, aunque nadie lo haya planteado:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Alguien de negocio pidió a TI acceso a una base de datos o una clave de API «para algo que estoy probando».",
+          "Circulan por el chat interno enlaces a aplicaciones que nadie en TI reconoce.",
+          "Un proceso de equipo depende de una herramienta que solo sabe arreglar quien la hizo.",
+          "La plataforma de IA corporativa permite publicar aplicaciones y nadie revisó quién tiene ese permiso."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Prohibir",
+        "texto": "Prohibirlo no frena la construcción, solo la saca de la vista"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esto ya pasó antes, con otras herramientas. Primero fueron las hojas de cálculo con macros, después las bases de datos de escritorio, después las plataformas de bajo código. En cada ola el negocio construyó lo que TI no llegaba a entregar, y en cada ola quedaron herramientas críticas que nadie más sabía mantener. Casi cualquier área de finanzas conserva un libro de cálculo heredado del que depende el cierre del mes y que nadie se atreve a tocar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La diferencia ahora es la velocidad y el alcance. Una macro vivía dentro de un archivo. Una aplicación hecha con IA puede conectarse al correo, al CRM o a un servicio de pagos con unas pocas instrucciones, y publicarse para todo el equipo con un enlace. Por eso prohibirla tiene menos sentido que antes: quien la construye ya tiene en el navegador todo lo que necesita, y la hará desde su cuenta personal si la corporativa se lo niega. Lo único que consigue la prohibición es que TI deje de enterarse."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Qué se permite",
+        "texto": "El permiso depende de lo que la aplicación toca, no de quién la escribió"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una aplicación hecha por alguien de negocio no es más peligrosa por venir de negocio. Su riesgo depende de tres cosas: qué datos lee, en qué sistemas puede escribir y a quién llega lo que produce. Piensa en dos aplicaciones hechas la misma tarde. Una toma un archivo de ventas que su autor ya tenía y le arma un gráfico. La otra lee la base de clientes y envía correos con descuentos. Las dos son vibe coding, y solo una necesita que alguien de TI la mire antes de usarse."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la política se escribe por zonas y no por perfiles:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Zona libre",
+            "definicion": "Uso personal o de prueba, con datos que el autor ya puede ver, sin escribir en ningún sistema y sin que nada salga de la empresa. Se deja hacer sin pedir permiso, porque el daño máximo es una tarde perdida. La única condición es construir dentro de la plataforma corporativa y no en una cuenta personal."
+          },
+          {
+            "termino": "2. Zona registrada",
+            "definicion": "La usa más de una persona o un proceso de equipo depende de ella, con datos internos y solo lectura de sistemas. Se anota en un inventario sencillo: dueño, qué datos usa y quién la sustituye. Importa porque aquí empieza la dependencia, y la dependencia es lo que hay que poder ver."
+          },
+          {
+            "termino": "3. Zona con TI",
+            "definicion": "Escribe en sistemas de registro como el ERP, el CRM o los pagos, maneja datos personales o de clientes, o su resultado sale de la empresa. Pasa por una revisión de accesos y de seguridad antes de usarse, y TI decide si la adopta, la reconstruye o la retira. Importa porque un error aquí ya no se queda dentro del equipo."
+          }
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Quién la mantiene",
+        "texto": "El riesgo aparece cuando su autor cambia de puesto, no el día que la crea"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La mayoría de estas aplicaciones funcionan bien el primer día. El problema llega meses después, por razones que nada tienen que ver con la IA: el autor cambia de área, cambia el formato del archivo de origen, vence una clave de acceso o el proveedor modifica su API. Quien la construyó con vibe coding no sabe arreglarla, porque nunca leyó el código; sabía describir lo que quería, no cómo estaba hecho. Y quien hereda el proceso a menudo ni siquiera sabe que la aplicación existe hasta que deja de funcionar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Imagina un formulario de incidencias que un jefe de turno armó para su equipo y que terminó usando toda la planta. El jefe asciende y se va a otra sede. Tres meses después cambia el sistema de turnos, el formulario deja de registrar y nadie lo nota hasta la auditoría. El código estaba bien escrito. Lo que faltaba era alguien que supiera que existía y a quien llamar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La regla que lo resuelve es simple y vale para las tres zonas: toda aplicación que use más de una persona tiene un dueño con nombre en el área de negocio, y ese dueño se traspasa formalmente cuando el autor cambia de puesto, igual que se traspasa la cartera de un cliente. Y cuando una aplicación pasa a sostener un proceso del que depende un resultado del área, se gradúa: TI la adopta y la mantiene, o se reconstruye con su soporte."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El riesgo de una aplicación hecha por negocio se mide en lo que toca y en quién la arregla cuando su autor ya no está.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por preguntar antes de regular. Durante dos semanas, pide a cada área que liste las aplicaciones y automatizaciones hechas con IA que usa su equipo, quién las hizo y qué datos tocan, sin consecuencias por declararlas. Con esa lista se ve en qué zona cae cada una, y la política se escribe sobre lo que ya existe en lugar de sobre lo que se imagina."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué es el vibe coding y por qué le preocupa a TI?",
+            "respuesta": "Vibe coding es construir aplicaciones describiendo en lenguaje natural lo que se quiere y dejando que la IA escriba el código, sin que la persona lo lea. Le preocupa a TI porque permite que alguien sin formación técnica cree en una tarde una herramienta conectada a datos y sistemas de la empresa. El riesgo está en lo que esa herramienta puede tocar y en que nadie sepa mantenerla después."
+          },
+          {
+            "pregunta": "¿Conviene prohibir que los empleados creen aplicaciones con IA?",
+            "respuesta": "Una prohibición general suele ser contraproducente, porque la gente sigue construyendo desde cuentas personales y TI pierde la visibilidad. Funciona mejor una política por zonas según lo que la aplicación toca. Libre para uso personal con datos propios, registrada cuando la usa un equipo, y con revisión de TI cuando escribe en sistemas, usa datos de clientes o su resultado sale de la empresa."
+          },
+          {
+            "pregunta": "¿Quién mantiene una aplicación hecha por un empleado cuando ese empleado se va?",
+            "respuesta": "Desde que la usa más de una persona, la aplicación necesita un dueño con nombre en el área de negocio, que se traspasa formalmente cuando el autor cambia de puesto. Si pasa a sostener un proceso del que depende un resultado del área, TI la adopta o se reconstruye con su soporte. Sin esa regla, la aplicación funciona hasta que algo cambia y nadie sabe arreglarla."
+          },
+          {
+            "pregunta": "¿Qué aplicaciones hechas por negocio tienen que pasar siempre por TI?",
+            "respuesta": "Las que escriben en sistemas de registro como el ERP, el CRM o los pagos, las que manejan datos personales o de clientes y las que producen algo que sale de la empresa, como correos a clientes o documentos para terceros. En esos casos un error ya no se queda dentro del equipo. La revisión debe cubrir al menos los accesos, los datos que usa y quién responde si falla."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para quien dirige, la decisión de fondo es cuándo quiere enterarse de lo que construye su gente: mientras todavía es un experimento o cuando ya sostiene un proceso. ¿Cuántas de las aplicaciones que usa hoy tu empresa sabría nombrar tu área de TI?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Ordenemos qué puede construir tu gente con IA y quién responde por cada aplicación",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "should-non-technical-staff-build-apps-with-ai",
+    "titulo": "Should non-technical staff build apps with AI?",
+    "entradilla": "Yes, you should allow it, but not for everything and not under one set of rules. What decides the permission is what the app touches: which data it reads, which systems it writes to, and who receives what it produces. A personal tool that sorts the author's own data can be left alone. One that moves customer data or writes to the ERP goes through IT. And any app used by more than one person needs a named owner before its author changes jobs.",
+    "descripcion": "Yes, zoned by what the app touches: free with your own data, registered once a team uses it, IT-reviewed if it writes to systems or uses customer data.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Yes, you should allow it, but not for everything and not under one set of rules. What decides the permission is what the app touches: which data it reads, which systems it writes to, and who receives what it produces. A personal tool that sorts the author's own data can be left alone. One that moves customer data or writes to the ERP goes through IT. And any app used by more than one person needs a named owner before its author changes jobs."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with what is already happening. A procurement analyst describes, in plain language, the tool she needs to compare supplier bids, and by the end of the afternoon she has a working app. A shift supervisor puts together a form that logs incidents and sends him a summary at the end of each day. Nobody in IT asked for either, and nobody in IT knows. This is vibe coding: describing what you want and letting AI write the code, without reading it. Andrej Karpathy popularised the term in early 2025, and it stopped being a developer thing soon after."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "IT and security usually respond in one of two ways: ban it or look away. Both fail for the same reason. They treat the question as being about the person building, when the risk depends on what the app touches and what happens to it six months later. Meanwhile, the business has solved in an afternoon something that sat in the backlog for months, and it isn't going back."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "So the useful question becomes a different one: what is allowed, with which data, and who answers for each app once it stops belonging to one person."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Should we let non-technical employees build their own apps with AI (vibe coding)?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yes, inside a perimeter defined by what the app touches. Banning it doesn't stop the building; it just moves it out of sight, as happened with unsanctioned AI use. Allowing it with no rules piles up apps that work until the day their author leaves. The middle ground is a short policy with three zones and one ownership rule that applies to all of them."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs a company already has this issue open, even if nobody has raised it:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Someone in the business asked IT for database access or an API key \"for something I'm trying out\".",
+          "Links to apps nobody in IT recognises are circulating in team chat.",
+          "A team process depends on a tool only its maker knows how to fix.",
+          "The corporate AI platform lets people publish apps and nobody has checked who has that permission."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Banning it",
+        "texto": "A ban doesn't stop the building, it only hides it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "We've been here before, with other tools. First it was spreadsheets with macros, then desktop databases, then low-code platforms. Each wave let the business build what IT couldn't deliver in time, and each wave left behind critical tools nobody else could maintain. Almost every finance team still has an inherited workbook the month-end close depends on and nobody dares to touch."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What's different now is speed and reach. A macro lived inside a file. An app built with AI can connect to email, the CRM or a payments service with a few instructions, and be shared with the whole team through a link. That makes a ban even less useful than before: the person building already has everything they need in a browser tab, and will use a personal account if the corporate one says no. All a ban achieves is that IT stops hearing about it."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What's allowed",
+        "texto": "Permission depends on what the app touches, not who wrote it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "An app built by someone in the business isn't riskier because it came from the business. Its risk depends on three things: which data it reads, which systems it can write to, and who receives what it produces. Picture two apps built the same afternoon. One takes a sales file its author already had and turns it into a chart. The other reads the customer database and sends discount emails. Both are vibe coding, and only one needs someone from IT to look at it before it's used."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That's why the policy is written by zone, not by job title:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Free zone",
+            "definicion": "Personal or experimental use, with data the author can already see, writing to no system, and nothing leaving the company. People can go ahead without asking, because the worst case is a wasted afternoon. The one condition is building on the corporate platform rather than a personal account."
+          },
+          {
+            "termino": "2. Registered zone",
+            "definicion": "More than one person uses it or a team process depends on it, with internal data and read-only access to systems. It goes on a simple register: owner, what data it uses, and who covers for them. This matters because this is where dependency starts, and dependency is what you need to be able to see."
+          },
+          {
+            "termino": "3. IT zone",
+            "definicion": "It writes to systems of record such as the ERP, the CRM or payments, handles personal or customer data, or its output leaves the company. It gets an access and security review before use, and IT decides whether to adopt it, rebuild it or retire it. This matters because a mistake here no longer stays inside the team."
+          }
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Who maintains it",
+        "texto": "The risk shows up when the author moves on, not on the day it's built"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Most of these apps work fine on day one. The trouble comes months later, for reasons that have nothing to do with AI: the author moves to another team, the source file changes format, an access key expires or the vendor changes its API. Whoever built it by vibe coding can't fix it, because they never read the code; they knew how to describe what they wanted, not how it was put together. And whoever inherits the process often doesn't know the app exists until it stops working."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Imagine an incident form a shift supervisor built for his crew that ended up being used across the whole plant. He gets promoted and moves to another site. Three months later the shift system changes, the form quietly stops logging, and nobody notices until the audit. The code was fine. What was missing was someone who knew it existed and could be called."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The rule that fixes this is simple and applies across all three zones: any app used by more than one person has a named owner in the business, and ownership is formally handed over when the author changes jobs, the same way a client account is. And once an app is holding up a process a team's results depend on, it graduates: IT takes it on and maintains it, or it gets rebuilt with IT's support."
+      },
+      {
+        "tipo": "cita",
+        "texto": "The risk of an app built by the business is measured by what it touches and by who fixes it once its author is gone.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I'd start by asking before regulating. For two weeks, ask each department to list the AI-built apps and automations its team uses, who built them and what data they touch, with no penalty for declaring them. That list shows which zone each one falls into, and the policy gets written around what already exists rather than what you imagine."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What is vibe coding and why does it worry IT?",
+            "respuesta": "Vibe coding means building apps by describing in plain language what you want and letting AI write the code, without the person reading it. It worries IT because someone with no technical background can build, in an afternoon, a tool connected to company data and systems. The risk lies in what that tool can touch and in nobody knowing how to maintain it later."
+          },
+          {
+            "pregunta": "Should companies ban employees from building apps with AI?",
+            "respuesta": "A blanket ban usually backfires, because people keep building from personal accounts and IT loses visibility. A zoned policy based on what the app touches works better. Free for personal use with the author's own data, registered once a team relies on it, and reviewed by IT when it writes to systems, uses customer data or its output leaves the company."
+          },
+          {
+            "pregunta": "Who maintains an app an employee built after that employee leaves?",
+            "respuesta": "Once more than one person uses it, the app needs a named owner in the business, and ownership is formally handed over when the author changes jobs. If it ends up holding up a process a team's results depend on, IT adopts it or it gets rebuilt with IT's support. Without that rule, the app works until something changes and nobody can fix it."
+          },
+          {
+            "pregunta": "Which business-built apps must always go through IT?",
+            "respuesta": "Those that write to systems of record such as the ERP, the CRM or payments, those that handle personal or customer data, and those that produce something that leaves the company, such as customer emails or documents for third parties. In those cases a mistake no longer stays inside the team. The review should cover at least access rights, the data used and who answers if it fails."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For whoever runs the company, the real decision is when they want to find out what their people are building: while it's still an experiment, or once it's already holding up a process. How many of the apps your company uses today could your IT team name?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's sort out what your people can build with AI and who answers for each app",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
