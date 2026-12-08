@@ -12,3 +12,7 @@ contenido/revision/*.zip
 
 # Las capturas del recorrido del panel: se regeneran al ejecutarlo.
 capturas-panel/
+
+# Caché de Python que generan los scripts de las skills.
+__pycache__/
+*.pyc
