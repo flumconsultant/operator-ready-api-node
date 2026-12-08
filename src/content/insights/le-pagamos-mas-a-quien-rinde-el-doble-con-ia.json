@@ -1,0 +1,299 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-08",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "operating-model",
+  "formato": "perspective",
+  "es": {
+    "slug": "le-pagamos-mas-a-quien-rinde-el-doble-con-ia",
+    "titulo": "¿Le pagamos más a quien rinde el doble con IA?",
+    "entradilla": "Ninguna de las tres opciones vale para toda la empresa, y decidirlo caso a caso es la peor salida. Lo que funciona es una regla de reparto por tipo de puesto, escrita antes de que aparezca la ganancia. Donde el trabajo se mide por volumen, la ganancia se convierte en más capacidad y una parte vuelve al equipo. Donde la IA amplía lo que el puesto decide, sube el sueldo porque sube el puesto. Y trabajar menos horas solo tiene sentido donde la demanda es fija.",
+    "descripcion": "Depende del puesto: más volumen si se paga por resultado, más sueldo si crece su alcance, menos horas si la demanda es fija. Nunca caso a caso.",
+    "linkedin": {
+      "texto": "Cuando la IA reduce un trabajo a la mitad, la ganancia llega a una persona concreta.\n\nSi declararla trae más carga al mismo sueldo, deja de declararse. La productividad sigue ahí, pero desaparece de los indicadores.\n\nUna regla de reparto por tipo de puesto: qué parte se convierte en capacidad y qué parte vuelve a quien la produce.",
+      "hashtags": [
+        "IA",
+        "Talento",
+        "ModeloOperativo"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Ninguna de las tres opciones vale para toda la empresa, y decidirlo caso a caso es la peor salida. Lo que funciona es una regla de reparto por tipo de puesto, escrita antes de que aparezca la ganancia. Donde el trabajo se mide por volumen, la ganancia se convierte en más capacidad y una parte vuelve al equipo. Donde la IA amplía lo que el puesto decide, sube el sueldo porque sube el puesto. Y trabajar menos horas solo tiene sentido donde la demanda es fija."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por una escena que ya es habitual. Una analista de cuentas por pagar concilia en dos días lo que antes le llevaba cuatro. Un redactor técnico entrega en una mañana la documentación que antes le ocupaba la semana. La productividad que la dirección esperaba de la IA llegó, pero llegó a una persona concreta, y esa persona tiene ahora una pregunta muy práctica: qué pasa con la otra mitad de su tiempo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La empresa casi nunca tiene respuesta, y cuando no la hay se impone la más cómoda para el jefe directo: más trabajo, al mismo sueldo. Pero la ganancia solo existe para la empresa si el empleado la cuenta. Si contarla trae más carga, deja de contarla. Trabaja al ritmo de antes, entrega lo de antes y usa el resto del tiempo para otra cosa. La productividad sigue existiendo, solo que ya no aparece en ningún indicador."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la pregunta que importa es quién se queda con la ganancia y con qué regla, de forma que a la gente le convenga declararla."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "Si con IA un empleado hace lo mismo en la mitad de tiempo, ¿le pagamos más, le damos más trabajo o le dejamos trabajar menos?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Depende del puesto, y la empresa tiene que decidirlo por tipo de puesto, no por persona. La ganancia de productividad se reparte con una regla escrita y conocida antes de que aparezca. Esa regla dice qué parte se convierte en capacidad para la empresa y qué parte vuelve al empleado, en dinero, en tiempo o en crecimiento. Sin ella, cada jefe improvisa, y la gente aprende a esconder lo que la IA le ahorra."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que una empresa ya está repartiendo la ganancia sin regla:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Dos personas del mismo equipo usan las mismas herramientas y una entrega el doble que la otra, sin que nadie sepa explicar por qué.",
+          "Quien más automatizó su trabajo es quien más carga nueva recibió.",
+          "Los objetivos del año siguiente se suben con la productividad de este, sin que cambien el sueldo ni el puesto.",
+          "Alguien preguntó en su evaluación si usar IA cuenta a favor o en contra, y no hubo respuesta."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Caso a caso",
+        "texto": "Repartir caso a caso castiga a quien declara la ganancia"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en un equipo de atención al cliente de cinco personas. Una de ellas arma con IA un sistema de respuestas que le permite cerrar el doble de casos. Su jefe, con buena intención, le pasa la cola de un compañero que está de licencia. Al mes siguiente la cola sigue siendo suya. Nadie decidió que esa persona trabajaría el doble por el mismo sueldo. Simplemente ocurrió, y el resto del equipo tomó nota."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que el equipo aprende es que mostrar la mejora sale caro, y ese aprendizaje cuesta mucho deshacer, porque la siguiente mejora ya no llega a la vista de nadie. Por eso la regla tiene que existir antes que la ganancia. Si se escribe después, cada caso se negocia a la defensiva, y la empresa termina pagando una productividad que no ve ni puede escalar."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La regla de reparto",
+        "texto": "La respuesta correcta depende de lo que la empresa paga en cada puesto"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las tres opciones de la pregunta son correctas, cada una en un tipo de puesto distinto. Lo que decide cuál aplica es qué está pagando la empresa cuando paga ese puesto: volumen, criterio o disponibilidad."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Puestos de volumen: más capacidad",
+            "definicion": "Colas de casos, conciliaciones, facturas, solicitudes. Aquí la ganancia se convierte en capacidad: el equipo absorbe más volumen o crece menos cuando crece el negocio. Pero los objetivos se revisan junto con la parte variable, y una parte de la ganancia vuelve al equipo de forma visible, porque si no vuelve nada, la siguiente mejora no se declara."
+          },
+          {
+            "termino": "2. Puestos de criterio: más alcance y más sueldo",
+            "definicion": "Análisis, proyectos, relación con clientes. Aquí la IA no duplica lo producido, amplía lo que la persona puede decidir: más cuentas, problemas más complejos, menos dependencia de su jefe. El sueldo sube cuando sube el alcance, y eso se formaliza con un rediseño del puesto, no con un bono por usar la herramienta."
+          },
+          {
+            "termino": "3. Puestos de disponibilidad: menos horas",
+            "definicion": "Turnos, mostrador, guardias, donde se paga por estar y la demanda no depende del empleado. Solo aquí tiene sentido trabajar menos horas, y solo mientras la demanda no crezca. Cualquier cambio de jornada o de sueldo depende de la legislación laboral y de los contratos de cada país, así que se decide con el área legal antes de anunciarlo."
+          }
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Qué se paga",
+        "texto": "Una subida por usar la herramienta paga algo que pronto sabrá hacer todo el equipo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La tentación, cuando alguien rinde el doble, es premiarlo con una subida ligada a la IA. Funciona un trimestre. Lo que hoy es una habilidad escasa en el equipo, dentro de un año es lo normal, y una subida de sueldo no se retira. La empresa queda pagando un costo fijo por algo que ya no distingue a nadie."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con la hoja de cálculo pasó algo parecido. Durante unos años, quien sabía armar un modelo financiero era una rareza y se le pagaba como tal. Hoy es un requisito del puesto de analista. Lo que se siguió pagando más fue lo que el modelo permitía hacer: fijar precios, evaluar inversiones, defender una propuesta ante el comité. Con la IA conviene aplicar la misma lógica desde el principio. El sueldo sigue al puesto, y la IA justifica una subida cuando cambia lo que el puesto decide."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Eso no significa que el esfuerzo de quien adoptó primero quede sin reconocer. Se reconoce de forma puntual, con un bono por mejora de proceso o con prioridad en la formación, y la mejora se documenta para que el resto del equipo la use. Lo puntual premia el aporte. Lo permanente se reserva para el puesto."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La ganancia de la IA solo la declara quien la produce, y solo la declara si sabe de antemano qué parte le toca.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por los tres o cuatro puestos donde la IA ya se usa a diario. Para cada uno, escribe en una página qué paga la empresa en ese puesto (volumen, criterio o disponibilidad), qué parte de la ganancia se convierte en capacidad, qué parte vuelve a la persona y cómo se revisan los objetivos. Compártelo con los equipos antes del siguiente ciclo de evaluación, no después."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Hay que subir el sueldo a quien es más productivo gracias a la IA?",
+            "respuesta": "No por usar la herramienta, sí cuando cambia el puesto. Una subida ligada solo al uso de IA se convierte en un costo fijo por una habilidad que en poco tiempo tendrá todo el equipo. Lo que justifica una subida permanente es que la persona asuma más alcance: más cuentas, decisiones más complejas o la responsabilidad sobre un proceso. El aporte de quien adoptó primero se reconoce mejor con un bono puntual por mejora de proceso."
+          },
+          {
+            "pregunta": "¿Es justo darle más trabajo a quien termina antes gracias a la IA?",
+            "respuesta": "Es justo si la regla se conoce de antemano y una parte de la ganancia vuelve a la persona o al equipo. En puestos de volumen, como colas de casos o conciliaciones, lo normal es que la ganancia se convierta en más capacidad. Lo que no funciona es cargar más trabajo caso a caso sin revisar objetivos ni compensación, porque la gente aprende a esconder lo que la IA le ahorra."
+          },
+          {
+            "pregunta": "¿Se puede reducir la jornada a los empleados que trabajan más rápido con IA?",
+            "respuesta": "Tiene sentido en puestos donde se paga por disponibilidad y la demanda no crece, como turnos o atención en horario fijo. En puestos de volumen o de criterio suele funcionar mejor convertir la ganancia en capacidad o en alcance. Cualquier cambio de jornada o de sueldo depende de la legislación laboral y de los contratos de cada país, por lo que conviene revisarlo con el área legal antes de anunciarlo."
+          },
+          {
+            "pregunta": "¿Por qué los empleados esconden el tiempo que les ahorra la IA?",
+            "respuesta": "Porque declarar la ganancia suele traer más trabajo al mismo sueldo, y nadie tiene incentivo para eso. Cuando la empresa no tiene una regla sobre quién se queda la productividad, cada jefe la reparte a su manera y el equipo aprende que mostrar la mejora sale caro. La solución es escribir una regla de reparto por tipo de puesto y darla a conocer antes de que la ganancia aparezca."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para quien dirige, lo que está en juego es la visibilidad. Una empresa sin regla de reparto paga la productividad igual, solo que sin verla ni poder llevarla a otros equipos. ¿Sabe hoy tu empresa cuánto tiempo le ahorra la IA a cada equipo, o solo lo que esos equipos deciden contarle?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Definamos cómo se reparte en tu empresa lo que ahorra la IA",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "should-you-pay-more-when-ai-doubles-productivity",
+    "titulo": "Pay more or add work when AI halves the job?",
+    "entradilla": "None of the three options works across the whole company, and deciding case by case is the worst way out. What works is a sharing rule by type of role, written before the gain shows up. Where work is measured by volume, the gain becomes extra capacity and part of it goes back to the team. Where AI widens what the role decides, pay goes up because the role went up. And shorter hours only make sense where demand is fixed.",
+    "descripcion": "It depends on the role: more volume where you pay for throughput, more pay where scope grows, fewer hours where demand is fixed. Never case by case.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "None of the three options works across the whole company, and deciding case by case is the worst way out. What works is a sharing rule by type of role, written before the gain shows up. Where work is measured by volume, the gain becomes extra capacity and part of it goes back to the team. Where AI widens what the role decides, pay goes up because the role went up. And shorter hours only make sense where demand is fixed."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with a scene that is already common. An accounts payable analyst reconciles in two days what used to take four. A technical writer finishes in a morning the documentation that used to fill the week. The productivity leadership expected from AI has arrived, but it has arrived in one specific person, and that person now has a very practical question: what happens to the other half of their time?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The company rarely has an answer, and when there isn't one, the line manager's easiest option wins: more work, same pay. But the gain only exists for the company if the employee reports it. If reporting it brings more load, they stop reporting it. They work at the old pace, deliver the old volume and spend the rest of the time on something else. The productivity is still there. It just no longer shows up in any metric."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "So the question that matters is who keeps the gain, and under what rule, so that people actually want to declare it."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "If AI lets an employee do the same work in half the time, do we pay them more, give them more work or let them work less?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "It depends on the role, and the company has to decide it by type of role, not by person. The productivity gain is shared under a rule that is written down and known before the gain appears. That rule says how much becomes capacity for the company and how much goes back to the employee, as money, time or growth. Without it, every manager improvises, and people learn to hide what AI saves them."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs a company is already sharing the gain without a rule:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Two people on the same team use the same tools and one delivers twice as much as the other, and nobody can say why.",
+          "Whoever automated the most of their job got the most new work.",
+          "Next year's targets are raised on this year's productivity, with no change in pay or role.",
+          "Someone asked in their review whether using AI counts for or against them, and got no answer."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Case by case",
+        "texto": "Sharing case by case punishes whoever reports the gain"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a customer service team of five. One of them builds an AI-assisted response system that lets them close twice as many cases. Their manager, meaning well, hands them the queue of a colleague who is on leave. A month later the queue is still theirs. Nobody decided this person would do double the work for the same pay. It just happened, and the rest of the team took note."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What the team learns is that showing an improvement is expensive, and that lesson is hard to unlearn, because the next improvement never comes into view. That's why the rule has to exist before the gain does. Written afterwards, every case is negotiated defensively, and the company ends up paying for productivity it can neither see nor scale."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The sharing rule",
+        "texto": "The right answer depends on what the company is paying for in each role"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "All three options in the question are right, each for a different type of role. What decides which one applies is what the company is actually paying for in that role: volume, judgement or availability."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Volume roles: more capacity",
+            "definicion": "Case queues, reconciliations, invoices, requests. Here the gain becomes capacity: the team absorbs more volume, or grows more slowly as the business grows. But targets are revised together with variable pay, and part of the gain goes back to the team visibly, because if nothing comes back, the next improvement won't be reported."
+          },
+          {
+            "termino": "2. Judgement roles: more scope and more pay",
+            "definicion": "Analysis, projects, client relationships. Here AI doesn't double the output, it widens what the person can decide: more accounts, harder problems, less reliance on their manager. Pay rises when scope rises, and that is made formal through a redesign of the role, not a bonus for using the tool."
+          },
+          {
+            "termino": "3. Availability roles: fewer hours",
+            "definicion": "Shifts, front desk, on-call, where you pay for presence and demand doesn't depend on the employee. Only here do shorter hours make sense, and only while demand stays flat. Any change to hours or pay depends on each country's employment law and contracts, so it gets decided with legal before it is announced."
+          }
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What you pay for",
+        "texto": "A raise for using the tool pays for a skill the whole team will soon have"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "When someone doubles their output, the temptation is to reward them with a raise tied to AI. It works for a quarter. What is a scarce skill on the team today will be the norm within a year, and a pay rise doesn't get taken back. The company is left paying a fixed cost for something that no longer sets anyone apart."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Spreadsheets went the same way. For a few years, someone who could build a financial model was rare and paid accordingly. Today it's a basic requirement for an analyst. What kept earning more was what the model made possible: setting prices, assessing investments, making the case to the committee. With AI, it pays to apply the same logic from the start. Pay follows the role, and AI justifies a raise when it changes what the role decides."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That doesn't mean early adopters go unrecognised. Their effort is rewarded once, with a process improvement bonus or first call on training, and the improvement is written up so the rest of the team can use it. One-off rewards recognise the contribution. Permanent ones are kept for the role."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Only the person who produces an AI gain can report it, and they only will if they know in advance what share is theirs.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I'd start with the three or four roles where AI is already used every day. For each one, write a single page: what the company pays for in that role (volume, judgement or availability), how much of the gain becomes capacity, how much goes back to the person, and how targets get revised. Share it with the teams before the next review cycle, not after."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Should you give a raise to employees who are more productive thanks to AI?",
+            "respuesta": "Not for using the tool, but yes when the role changes. A raise tied only to AI use becomes a fixed cost for a skill the whole team will have before long. What justifies a permanent raise is the person taking on more scope: more accounts, harder decisions or ownership of a process. The contribution of early adopters is better recognised with a one-off process improvement bonus."
+          },
+          {
+            "pregunta": "Is it fair to give more work to someone who finishes faster because of AI?",
+            "respuesta": "It's fair if the rule is known in advance and part of the gain goes back to the person or the team. In volume roles, such as case queues or reconciliations, the gain normally becomes extra capacity. What doesn't work is piling on work case by case without revisiting targets or pay, because people learn to hide what AI saves them."
+          },
+          {
+            "pregunta": "Can you cut hours for employees who work faster with AI?",
+            "respuesta": "It makes sense in roles paid for availability where demand isn't growing, such as shifts or fixed-hours service desks. In volume or judgement roles it usually works better to turn the gain into capacity or scope. Any change to hours or pay depends on each country's employment law and contracts, so it should be checked with legal before it is announced."
+          },
+          {
+            "pregunta": "Why do employees hide the time AI saves them?",
+            "respuesta": "Because reporting the gain usually brings more work for the same pay, and nobody has an incentive for that. When the company has no rule on who keeps the productivity, each manager shares it out their own way and the team learns that showing an improvement is expensive. The fix is to write a sharing rule by type of role and make it known before the gain appears."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For whoever runs the company, what's at stake is visibility. A company with no sharing rule pays for the productivity anyway, it just can't see it or take it to other teams. Does your company know how much time AI saves each team today, or only what those teams choose to tell it?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's work out how your company shares what AI saves",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
