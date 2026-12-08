@@ -772,8 +772,9 @@ def detect_opportunities(workflows, wf_rows, node_rows, tool_rows, calls, prices
         # 1) Prompt caching (Anthropic, explícito)
         if r["provider"] == "anthropic" and p:
             prefix = int(r["min_in"] * 0.8)
-            cached_already = r["cache_read"] > 0 or str(r["prompt_caching"]) in ("5m", "1h")
-            if not cached_already and prefix >= p.get("min_cache", 1024) and r["calls"] >= 2:
+            configured = str(r["prompt_caching"]) in ("5m", "1h")
+            observed = r["cache_read"] > 0
+            if not observed and prefix >= p.get("min_cache", 1024) and r["calls"] >= 2:
                 # escrituras: una por ejecución (arranque en frío) salvo llamadas dentro de 5 min
                 writes = r["execs"]
                 reads = max(r["calls"] - writes, 0)
@@ -784,7 +785,17 @@ def detect_opportunities(workflows, wf_rows, node_rows, tool_rows, calls, prices
                         writes, reads = 1, r["calls"] - 1
                 saving = (reads * prefix * (pin - p.get("cache_lectura", pin * 0.1))
                           - writes * prefix * (p.get("cache_escritura", pin * 1.25) - pin)) / 1e6 * f
-                if saving > 0:
+                if saving > 0 and configured:
+                    add(categoria="Prompt caching sin verificar", prioridad="", workflow=wf, workflow_id=wid, nodo=node,
+                        hallazgo=(f"El nodo ya tiene Prompt Caching = '{r['prompt_caching']}', pero ninguna de las {r['calls']} llamadas "
+                                  f"de la muestra reporta tokens leídos de caché. n8n no siempre expone ese dato (y por el gateway de "
+                                  f"créditos puede no aplicarse el descuento), así que el costo se calculó a precio completo. "
+                                  f"Prefijo estable ≈{prefix:,} tokens."),
+                        recomendacion="Confirmar que el caché se aplica: revisar cache_read_input_tokens en la consola de Anthropic "
+                                      "(con credencial propia) o comparar el consumo de créditos de n8n antes y después.",
+                        cambio=f"Ya configurado en '{node}' → Options → Prompt Caching. Solo falta verificarlo; si no se aplica, usar una credencial propia de Anthropic.",
+                        ahorro_usd_mes=saving, esfuerzo="Bajo", riesgo="Ninguno", confianza="Baja")
+                elif saving > 0:
                     add(categoria="Prompt caching", prioridad="", workflow=wf, workflow_id=wid, nodo=node,
                         hallazgo=(f"Prefijo estable ≈{prefix:,} tokens (sistema + herramientas) repetido en {r['calls']} llamadas "
                                   f"({r['calls_per_exec']:.1f} por ejecución) sin caché. Mínimo cacheable del modelo: {p.get('min_cache')}."),
@@ -1319,6 +1330,8 @@ def calc_data(res, prices_doc, instancia, args):
             rec = {}
             if "Prompt caching" in cats:
                 rec["cache"] = "mensaje"
+            if "Prompt caching sin verificar" in cats:
+                rec["cache"] = "verificar"
             if "Prompt base largo" in cats:
                 rec["prompt"] = 30
             if any(c.startswith("Contexto creciente") for c in cats):
@@ -1335,7 +1348,7 @@ def calc_data(res, prices_doc, instancia, args):
             nodos.append(dict(
                 name=r["node"], kind=r["kind"], provider=r["provider"], model=r["model"], model_reported=r["model_reported"],
                 k=round(k, 4), B=round(B, 1), L=round(L, 1), O=round(r["avg_out"], 1), p95_out=r["p95_out"],
-                max_tokens=r["max_tokens"], cache="5m" if (r["prompt_caching"] or r["cache_read"]) else "no",
+                max_tokens=r["max_tokens"], cache="5m" if r["cache_read"] else "no", cache_cfg=r["prompt_caching"] or "",
                 alt=pr.get("alternativa") if pr.get("alternativa") in prices else None,
                 gateway=r["gateway"], final_out=round(statistics.mean(last.values()), 1) if last else 0, rec=rec,
                 llamadas=[dict(e=c["execution_id"], i=c["run_index"], inp=c["input"], out=c["output"], est=c["estimated"],

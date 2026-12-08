@@ -231,7 +231,9 @@ function buildLevers() {
       if (n.alt && n.alt !== r.model) { const pa = D.precios[n.alt] || {};
         out.push({id:`alt:${wi}:${ni}`, kind:'alt', wi, ni, def:false, val:n.alt, excl:r.model ? [`model:${wi}:${ni}`] : [],
           t:`Usar ${n.alt}${nodeTag(n)}, más barato`, d:`Cuesta ${nf(2).format(pa.entrada)} / ${nf(2).format(pa.salida)} USD por millón de tokens frente a ${nf(2).format(p.entrada)} / ${nf(2).format(p.salida)}. Puede responder peor: exige una prueba de calidad con 20 casos.`, n8n:`Nodo ${n.name} → Model = ${n.alt}`, tag:'riesgo de calidad'}); }
-      if (r.cache) out.push({id:`cache:${wi}:${ni}`, kind:'cache', wi, ni, def:true,
+      if (r.cache === 'verificar') out.push({id:`cache:${wi}:${ni}`, kind:'cache', wi, ni, def:true,
+        t:`Confirmar que el prompt caching se aplica${nodeTag(n)}`, d:`Ya está activado en el nodo (${n.cache_cfg}), pero n8n no muestra tokens leídos de caché en las ejecuciones, así que "Hoy" lo cuenta a precio completo. Si se aplica, la parte fija del prompt (unos ${tok(n.B * 0.8)} tokens) cuesta un 90% menos en las llamadas que la repiten. Confírmalo en la consola de Anthropic o comparando el consumo de créditos de n8n.`, n8n:`Ya configurado: Nodo ${n.name} → Options → Prompt Caching = ${n.cache_cfg}`, tag:'por verificar'});
+      else if (r.cache) out.push({id:`cache:${wi}:${ni}`, kind:'cache', wi, ni, def:true,
         t:`Activar prompt caching${nodeTag(n)}`, d:`La parte fija del prompt (unos ${tok(n.B * 0.8)} tokens) se repite en cada llamada; con caché, repetirla cuesta un 90% menos. No cambia las respuestas.`, n8n:`Nodo ${n.name} → Options → Prompt Caching = 5m`});
       if (r.prompt) out.push({id:`prompt:${wi}:${ni}`, kind:'prompt', wi, ni, def:true, val:r.prompt,
         t:`Acortar instrucciones y herramientas un ${r.prompt}%`, d:`Cada llamada arranca con ${tok(n.B)} tokens fijos. Condensar el System Message y las descripciones de herramientas los baja en todas las llamadas.`, n8n:`System Message del agente y descripciones de herramientas`, tag:'cambio de texto'});
@@ -241,7 +243,7 @@ function buildLevers() {
         t:`Respuestas más cortas, un ${r.out}% menos de salida`, d:`La salida es lo más caro por token. Un formato fijo o un límite de extensión en el prompt la acota.`, n8n:`Prompt del agente, u options.effort = low si usa razonamiento`, tag:'cambio de texto'});
     });
     const cacheIds = out.filter(l => l.kind === 'cache' && l.wi === wi).map(l => l.id);
-    if (w.prompt_dinamico && (cacheIds.length || llm.some(([n]) => n.cache === '5m'))) out.push({id:`stable:${wi}`, kind:'stable', wi, def:false, req:cacheIds,
+    if (w.prompt_dinamico && (cacheIds.length || llm.some(([n]) => n.cache === '5m' || n.cache_cfg))) out.push({id:`stable:${wi}`, kind:'stable', wi, def:false, req:cacheIds,
       t:`Quitar la hora del System Message${where}`, d:`Hoy el prompt incluye la fecha y hora al minuto, así que cambia en cada mensaje y el caché solo sirve dentro de un mismo mensaje. Con la fecha sola, o la hora al final del prompt, también sirve entre los mensajes de una conversación.`, n8n:`System Message: {{ $now }} con formato de día, o al final del texto`, tag:'cambio de texto'});
     if (w.ventana && w.ventana_rec != null && w.ventana_rec < w.ventana) out.push({id:`mem:${wi}`, kind:'mem', wi, def:true, val:w.ventana_rec,
       t:`Recordar ${w.ventana_rec} mensajes en vez de ${w.ventana}${where}`, d:`La memoria reenvía el historial en cada llamada. Solo se nota en conversaciones de varios mensajes.`, n8n:`Nodo de memoria → Context Window Length = ${w.ventana_rec}`});
@@ -432,6 +434,7 @@ function render() {
   if (A.comp.salida > 0 && big) { const pb = price(big.model); facts.push(`La salida es <b>${esc(pct(A.comp.salida / tot))}</b> del gasto: son pocos tokens, pero cada uno cuesta ${esc(nf(0).format(pb.pout / (pb.pin || 1)))} veces más que uno de entrada.`); }
   if (single) { const st = S.w[+S.scope], w = D.workflows[+S.scope];
     if (w.ventana) facts.push(+st.msgs > 1 ? `Con ${st.msgs} mensajes por conversación, el historial suma <b>${esc(pct(A.comp.hist / tot))}</b>: cada mensaje reenvía hasta ${st.win} mensajes previos.` : `El análisis supone 1 mensaje por conversación. Sube los mensajes en Supuestos: la memoria guarda ${st.win} mensajes y encarece las conversaciones largas.`);
+    if (w.nodos.some(n => n.cache_cfg && n.cache !== '5m')) facts.push('El prompt caching está activado, pero n8n no reporta tokens leídos de caché: aquí se cuenta a precio completo hasta confirmarlo.');
     const gw = w.nodos.some(n => n.gateway); if (gw) facts.push('Las llamadas pasan por los créditos de n8n: estas cifras son el costo equivalente de la API directa.'); }
   $('facts').innerHTML = facts.map(f => `<li>${f}</li>`).join('');
   $('comp').innerHTML = '<thead><tr><th>Al mes</th><th>Hoy</th><th>Con cambios</th></tr></thead><tbody>' +

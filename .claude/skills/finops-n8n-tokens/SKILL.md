@@ -3,7 +3,7 @@ name: finops-n8n-tokens
 description: "FinOps de IA para n8n. Pide el link de una instancia de n8n, se conecta por MCP (y por la API REST si hay API key), revisa los workflows que usan modelos de IA y sus ejecuciones, calcula tokens de entrada y salida y su costo en USD y PEN por workflow, nodo y modelo, proyecta el gasto mensual, detecta oportunidades de eficiencia de tokens (prompt caching, contexto que crece en bucles de agente, prompts largos, modelo sobredimensionado o sucesor más barato, salidas sin tope, Batch API, memoria y RAG, gasto en ejecuciones fallidas) y entrega todo en un Excel y en una página resumen (HTML) que muestra cuánto cuesta hoy, cuánto costaría con los cambios propuestos y el caso de valor a 12 meses, con detalle técnico editable. Luego propone los cambios concretos en los nodos y los aplica solo con aprobación. Úsala cuando pidan costos o consumo de tokens en n8n, FinOps de IA, auditar o reducir el gasto de IA de workflows, 'cuánto me cuesta este agente', 'optimizar tokens', o 'revisa mi n8n y dime dónde ahorrar'."
 argument-hint: "[link de la instancia n8n] [N ejecuciones]"
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # FinOps de tokens para n8n
@@ -75,7 +75,7 @@ python3 scripts/n8n_finops.py analyze --raw-dir <carpeta_trabajo>/raw \
 Lee `*_resumen.json` y responde en el idioma del usuario de forma breve:
 - **Cifras clave:** tokens de entrada y salida, costo de la muestra, proyección mensual en USD y PEN, y ahorro potencial en USD/mes y como % del gasto. El total de ahorro usa el **ahorro incremental**: las mejoras sobre un mismo nodo se combinan sin sumarse dos veces.
 - **Las 3 a 5 oportunidades principales:** workflow/nodo, hallazgo con números, cambio concreto y ahorro mensual.
-- **Advertencias:** muestra pequeña, volumen supuesto, precios sin verificar, facturación por créditos del gateway de n8n. En chats, si las pruebas fueron de un solo mensaje, avisa que la memoria encarece las conversaciones largas y sugiere probar 3 a 8 mensajes en la página resumen.
+- **Advertencias:** muestra pequeña, volumen supuesto, precios sin verificar, facturación por créditos del gateway de n8n. En chats, si las pruebas fueron de un solo mensaje, avisa que la memoria encarece las conversaciones largas y sugiere probar 3 a 8 mensajes en la página resumen. Si el nodo tiene prompt caching activado pero el análisis lo marca "sin verificar", dilo: el costo de hoy está a precio completo y el ahorro del caché depende de confirmarlo. Si alguna herramienta falló en la muestra (por ejemplo, un vector store con credencial inválida), avisa que el costo real será mayor cuando devuelva resultados.
 - **La página resumen, renderizada.** `analyze` genera `*_calculadora.html` (salvo con `--sin-calculadora`): una sola página sin dependencias que se lee de arriba abajo en tres bloques. Muéstrala para que el usuario la use en ese momento:
   - Si tienes una herramienta para publicar páginas o artifacts (por ejemplo `publish_files` del conector de artifacts de Claude), publica el archivo tal cual y da el link.
   - En claude.ai o Cowork sin esa herramienta, muéstralo como artifact HTML con el contenido del archivo.
@@ -103,6 +103,7 @@ No presentes los ahorros como garantizados: son estimaciones por regla (ver `ref
    - Si el workflow está en producción, sugiere probar antes en una copia.
 3. Si el cambio es de modelo (sucesor o alternativa barata), pide primero una prueba con casos reales.
 4. Al terminar, resume qué cambió y en qué nodos. Recomienda volver a correr el análisis en 1 o 2 semanas para medir el ahorro real.
+5. Si piden medir los cambios y no hay ejecuciones nuevas desde que se guardaron, ofrece (con AskUserQuestion) correr 3 a 5 pruebas con `execute_workflow` en modo `manual` y mensajes que no disparen acciones irreversibles. Cada ejecución por MCP abre una sesión de chat nueva, así que las pruebas son de un solo mensaje. Guarda el análisis aparte (`*_post-cambios.xlsx`) y compáralo con el anterior.
 
 ## Reglas
 
