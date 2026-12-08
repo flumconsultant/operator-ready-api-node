@@ -1,9 +1,9 @@
 ---
 name: finops-n8n-tokens
-description: "FinOps de IA para n8n. Pide el link de una instancia de n8n, se conecta por MCP (y por la API REST si hay API key), revisa los workflows que usan modelos de IA y sus ejecuciones, calcula tokens de entrada y salida y su costo en USD y PEN por workflow, nodo y modelo, proyecta el gasto mensual, detecta oportunidades de eficiencia de tokens (prompt caching, contexto que crece en bucles de agente, prompts largos, modelo sobredimensionado o sucesor más barato, salidas sin tope, Batch API, memoria y RAG, gasto en ejecuciones fallidas) y entrega todo en un Excel y en una calculadora interactiva (HTML) para simular tokens, volumen y modelos, ver de dónde viene cada costo y armar casos de valor. Luego propone los cambios concretos en los nodos y los aplica solo con aprobación. Úsala cuando pidan costos o consumo de tokens en n8n, FinOps de IA, auditar o reducir el gasto de IA de workflows, 'cuánto me cuesta este agente', 'optimizar tokens', o 'revisa mi n8n y dime dónde ahorrar'."
+description: "FinOps de IA para n8n. Pide el link de una instancia de n8n, se conecta por MCP (y por la API REST si hay API key), revisa los workflows que usan modelos de IA y sus ejecuciones, calcula tokens de entrada y salida y su costo en USD y PEN por workflow, nodo y modelo, proyecta el gasto mensual, detecta oportunidades de eficiencia de tokens (prompt caching, contexto que crece en bucles de agente, prompts largos, modelo sobredimensionado o sucesor más barato, salidas sin tope, Batch API, memoria y RAG, gasto en ejecuciones fallidas) y entrega todo en un Excel y en una página resumen (HTML) que muestra cuánto cuesta hoy, cuánto costaría con los cambios propuestos y el caso de valor a 12 meses, con detalle técnico editable. Luego propone los cambios concretos en los nodos y los aplica solo con aprobación. Úsala cuando pidan costos o consumo de tokens en n8n, FinOps de IA, auditar o reducir el gasto de IA de workflows, 'cuánto me cuesta este agente', 'optimizar tokens', o 'revisa mi n8n y dime dónde ahorrar'."
 argument-hint: "[link de la instancia n8n] [N ejecuciones]"
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # FinOps de tokens para n8n
@@ -15,7 +15,7 @@ Archivos de la skill:
 - `references/precios.json`: precios por modelo (USD/MTok) y tipo de cambio USD→PEN.
 - `references/modo-mcp.md`: cómo armar los datos solo con el MCP de n8n (formato `records.json`).
 - `references/oportunidades.md`: qué detecta cada regla, cómo se estima el ahorro y cómo aplicar cada cambio en n8n.
-- `assets/calculadora.html`: plantilla de la calculadora interactiva. `analyze` la llena con las métricas del análisis y la guarda como `*_calculadora.html`.
+- `assets/calculadora.html`: plantilla de la página resumen (hoy, con los cambios, caso de valor a 12 meses). `analyze` la llena con las métricas del análisis y la guarda como `*_calculadora.html`.
 
 Requisitos: Python 3.9+ con `openpyxl`. LibreOffice es opcional: si está instalado, el Excel se guarda con los valores ya calculados.
 
@@ -75,12 +75,19 @@ python3 scripts/n8n_finops.py analyze --raw-dir <carpeta_trabajo>/raw \
 Lee `*_resumen.json` y responde en el idioma del usuario de forma breve:
 - **Cifras clave:** tokens de entrada y salida, costo de la muestra, proyección mensual en USD y PEN, y ahorro potencial en USD/mes y como % del gasto. El total de ahorro usa el **ahorro incremental**: las mejoras sobre un mismo nodo se combinan sin sumarse dos veces.
 - **Las 3 a 5 oportunidades principales:** workflow/nodo, hallazgo con números, cambio concreto y ahorro mensual.
-- **Advertencias:** muestra pequeña, volumen supuesto, precios sin verificar, facturación por créditos del gateway de n8n. En chats, si las pruebas fueron de un solo mensaje, avisa que la memoria encarece las conversaciones largas y sugiere probar 3 a 8 mensajes en la calculadora.
-- **La calculadora, renderizada.** `analyze` genera `*_calculadora.html` (salvo con `--sin-calculadora`): una sola página sin dependencias que abre con el escenario actual y uno propuesto con las recomendaciones aplicadas. Muéstrala para que el usuario la use en ese momento:
+- **Advertencias:** muestra pequeña, volumen supuesto, precios sin verificar, facturación por créditos del gateway de n8n. En chats, si las pruebas fueron de un solo mensaje, avisa que la memoria encarece las conversaciones largas y sugiere probar 3 a 8 mensajes en la página resumen.
+- **La página resumen, renderizada.** `analyze` genera `*_calculadora.html` (salvo con `--sin-calculadora`): una sola página sin dependencias que se lee de arriba abajo en tres bloques. Muéstrala para que el usuario la use en ese momento:
   - Si tienes una herramienta para publicar páginas o artifacts (por ejemplo `publish_files` del conector de artifacts de Claude), publica el archivo tal cual y da el link.
   - En claude.ai o Cowork sin esa herramienta, muéstralo como artifact HTML con el contenido del archivo.
   - Si no, entrégalo como archivo para abrir en el navegador.
-  En la calculadora el usuario cambia conversaciones al mes, mensajes por conversación, llamadas, tokens fijos, del bucle y de salida, historial y ventana de memoria, modelo, prompt caching y precios. Ve el costo por componente, por nodo, por mensaje de la conversación y por cada llamada de la muestra, y arma el caso de valor (horas × tarifa, ahorro, recupero y ROI) que puede copiar como texto o CSV. Con 1 mensaje por conversación y sin cambios, coincide con el Excel.
+
+  Qué contiene:
+  1. **Titular y Supuestos.** "<workflow> cuesta USD X al mes y puede bajar a USD Y", con el ahorro a 12 meses y el recupero. El usuario solo ajusta conversaciones al mes, mensajes por conversación y tipo de cambio. Debajo, Hoy / Con los cambios / Ahorro en 12 meses y dos barras apiladas por componente (prompt fijo, herramientas, salida, caché).
+  2. **Hoy: de dónde viene el costo.** Frases cortas con los números que explican el gasto (llamadas por mensaje, tokens por llamada, peso del prompt fijo y de la salida, memoria, créditos de n8n) y una tabla por componente, hoy frente a con cambios.
+  3. **Con los cambios propuestos.** Un interruptor por cambio (modelo sucesor, modelo más barato, prompt caching, prompt estable, prompt más corto, tope de salida, memoria), cada uno con lo que hay que tocar en n8n y su ahorro incremental, sin contarlo dos veces. Los riesgosos (modelo más barato) arrancan apagados.
+  4. **Caso de valor a 12 meses.** Gasto a 12 meses hoy y con cambios, ahorro en USD y PEN, inversión (horas × costo por hora), ROI, recupero, gráfico de ahorro acumulado frente a la inversión, tabla mes a mes con crecimiento mensual opcional y botón para copiar el caso como texto.
+  5. **Detalle técnico (plegado).** Tokens por nodo (llamadas, fijo, bucle, salida, modelo), historial y ventana de memoria, costo por nodo, llamadas de la muestra y precios, todo editable. Con 1 mensaje por conversación y sin cambios, "Hoy" coincide con el Excel.
+
 - **El Excel**, entregado como archivo. Sus pestañas son Resumen, Oportunidades, Por workflow, Por nodo y modelo, Detalle llamadas, Herramientas, Precios y Metodología. Los costos son fórmulas que dependen de Precios, así que cambiar un precio o el tipo de cambio recalcula todo.
 
 No presentes los ahorros como garantizados: son estimaciones por regla (ver `references/oportunidades.md`).

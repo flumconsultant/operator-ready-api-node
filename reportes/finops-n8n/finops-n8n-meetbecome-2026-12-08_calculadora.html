@@ -3,504 +3,508 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calculadora FinOps n8n</title>
-<meta name="claude:search" content="Calculadora interactiva del costo en tokens de los workflows de IA de n8n. Se ajustan volumen, mensajes por conversación, tokens por llamada, modelo y prompt caching, y se compara el escenario actual con uno propuesto. Muestra de dónde viene el costo por componente, nodo, mensaje y llamada, y arma un caso de valor con inversión, ahorro y recupero. Estilo de horario suizo: blanco, negro y rojo.">
+<title>Caso de valor FinOps n8n</title>
+<meta name="claude:search" content="Resumen interactivo del costo de IA de un workflow de n8n: cuánto cuesta hoy y de dónde viene, qué cambios lo bajan con el ahorro de cada uno, y el caso de valor proyectado a 12 meses con inversión, recupero y ROI. Se ajustan conversaciones al mes, mensajes por conversación y tipo de cambio, y se prenden o apagan los cambios. Estilo suizo sobrio en blanco, negro y azul cobalto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <style>
-/* VOICE work: a money tool for building value cases, exact and dense
-   IDEA a Swiss railway timetable: strict left edge, big hanging numerals, thick top rule
-   PICTURE the live monthly cost drawn large, today vs proposed, split into its components
-   COLOUR white ground, black ink, signal red for the proposal and savings, one grey ramp
-   TYPE Archivo expanded 800 for titles and figures, Archivo for text
-   LAYOUT laptop: controls left, result right; phone: title, result, controls */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#5c5c5c,#a6a6a6);--line:light-dark(#dcdcdc,#2c2c2c);--panel:light-dark(#f4f4f4,#181818);--red:light-dark(#e4002b,#ff3d5e);--c-fijo:light-dark(#111,#f2f2f2);--c-bucle:light-dark(#585858,#b8b8b8);--c-hist:light-dark(#9b9b9b,#7e7e7e);--c-salida:light-dark(#cfcfcf,#4b4b4b);--c-cw:var(--red);--c-cr:light-dark(#f6a5b5,#7d1b2e)}
+/* VOICE work: a one-page business case for an AI cost decision, calm and exact
+   IDEA a consultant's one-page savings memo: today, the changes, the 12-month case
+   PICTURE two large stacked bars, today vs with the changes, split by where the money goes
+   COLOUR white ground, near-black ink, grey ramp for today, cobalt for the proposal and savings
+   TYPE IBM Plex Sans 700 for titles and figures, Plex Sans for text, tabular figures
+   LAYOUT laptop: title + assumptions on top, picture below, then three sections; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0f14);--ink:light-dark(#0f1115,#eef0f4);--mute:light-dark(#5b616e,#a5abb8);--line:light-dark(#e3e5ea,#272b34);--panel:light-dark(#f5f6f8,#161a22);--acc:light-dark(#1240e0,#7d9bff);--acc-soft:light-dark(#e9eeff,#18214a);--c-fijo:light-dark(#0f1115,#eef0f4);--c-bucle:light-dark(#5b616e,#a5abb8);--c-hist:light-dark(#9ba1ac,#6c7281);--c-salida:light-dark(#cfd3da,#444a57);--c-cw:var(--acc);--c-cr:light-dark(#9fb2f6,#3b4d9c)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-.band{padding-block:clamp(24px,3.5vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.top{border-top:10px solid var(--ink);padding-bottom:8px}
-.lede{margin:0 0 10px;color:var(--mute);font-size:15px}
-h1,h2,.big{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
-h1{font-size:clamp(30px,4.2vw,48px);margin:0;max-width:24ch}
-h2{font-size:clamp(24px,2.6vw,32px);margin:0 0 6px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+.top{border-top:8px solid var(--ink);padding-bottom:0}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(20px,4vw,56px);align-items:start}
+.ctx{margin:0 0 10px;color:var(--mute);font-size:14px}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:700;text-wrap:balance;max-width:22ch}
+.dek{font-size:18px;margin:14px 0 0;max-width:46ch}
+.dek b{color:var(--acc)}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.1;letter-spacing:-.01em;margin:0 0 6px;font-weight:700}
 h3{font-size:17px;margin:22px 0 8px}
-p{max-width:70ch}
-.first{display:grid;gap:clamp(20px,3vw,44px);grid-template-columns:minmax(0,330px) minmax(0,1fr);grid-template-areas:"ctl res";padding-top:18px}
-.ctl{grid-area:ctl}
-.res{grid-area:res}
-.panel{background:var(--panel);padding:18px;border-top:3px solid var(--ink)}
-label.f{display:block;font-size:14px;color:var(--mute);margin:0 0 12px}
-label.f span{display:block;margin-bottom:4px}
+.lede{color:var(--mute);margin:0 0 16px;max-width:68ch}
+.asm{background:var(--panel);padding:16px 18px;border-top:3px solid var(--ink)}
+.asm p{margin:0 0 10px;font-weight:600;font-size:15px}
+.f{display:block;font-size:14px;color:var(--mute);margin:0 0 12px}
+.f span{display:block;margin-bottom:4px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 input,select,button{font:inherit;font-size:16px;color:var(--ink)}
-input[type=number],select{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--mute);background:var(--bg);border-radius:0}
-input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:1px}
-.btn{min-height:44px;padding:8px 14px;border:2px solid var(--ink);background:var(--bg);cursor:pointer;font-weight:600}
+input[type=number],select{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--mute);background:var(--bg);border-radius:4px;font-variant-numeric:tabular-nums}
+input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible,.lever input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{min-height:44px;padding:8px 16px;border:1.5px solid var(--ink);background:var(--bg);border-radius:4px;cursor:pointer;font-weight:600}
 .btn:hover{background:var(--ink);color:var(--bg)}
-.btn.red{border-color:var(--red);color:var(--red)}
-.btn.red:hover{background:var(--red);color:#fff}
-.row{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{min-width:44px;min-height:44px;border:1px solid var(--mute);background:var(--bg);cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));border-top:3px solid var(--ink)}
-.kpi{padding:12px 14px 14px 0}
-.kpi+.kpi{padding-left:14px;border-left:1px solid var(--line)}
-.kpi .l{font-size:14px;color:var(--mute)}
-.big{font-size:clamp(26px,3.1vw,44px);white-space:nowrap;margin:2px 0}
-.kpi.b .big,.kpi.s .big{color:var(--red)}
-.kpi .sub{font-size:14px;color:var(--mute)}
-.bars{margin-top:18px}
-.bar{display:grid;grid-template-columns:88px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:8px 0}
-.track{height:34px;display:flex;background:var(--panel)}
+.pic{padding-top:clamp(20px,3vw,36px)}
+.vs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vs>div{padding:14px 16px 14px 0}
+.vs>div+div{padding-left:16px;border-left:1px solid var(--line)}
+.vs .l{font-size:14px;color:var(--mute)}
+.fig{font-size:clamp(28px,3.6vw,44px);font-weight:700;letter-spacing:-.02em;line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.vs .s{font-size:14px;color:var(--mute)}
+.acc{color:var(--acc)}
+.bars{margin:22px 0 6px}
+.bar{display:grid;grid-template-columns:120px minmax(0,1fr) 104px;gap:12px;align-items:center;margin:10px 0}
+.bar>span{font-weight:600}
+.track{height:44px;display:flex;background:var(--panel);border-radius:3px;overflow:hidden}
 .track i{display:block;height:100%;transition:width .35s ease}
 .bar b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.comp{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
-.comp td,.comp th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.comp td:first-child,.comp th:first-child{text-align:left;white-space:normal}
-.comp th{font-weight:600;color:var(--mute)}
-.sw{display:inline-block;width:12px;height:12px;margin-right:8px;vertical-align:-1px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--mute);margin:8px 0 0;padding:0;list-style:none}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.sec{border-top:3px solid var(--ink)}
+.today{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:8px}
+.facts{margin:0;padding:0;list-style:none}
+.facts li{padding:12px 0;border-bottom:1px solid var(--line)}
+.facts li:first-child{padding-top:0}
+.facts b{font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+th{color:var(--mute);font-weight:500;font-size:14px}
+td:first-child,th:first-child{text-align:left}
+.num{white-space:nowrap}
 .scroll{overflow-x:auto}
-table.t{width:100%;border-collapse:collapse;font-size:14px}
-.t th,.t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
-.t th{color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink)}
-.t td:first-child,.t th:first-child{text-align:left}
-.t .num{white-space:nowrap;font-variant-numeric:tabular-nums}
-.ptable td{width:38%}
-.ptable td:first-child{width:24%;color:var(--mute)}
-.ptable td.chg{box-shadow:inset 4px 0 0 var(--red)}
-.ptable input,.ptable select{min-width:7em}
-.hint{display:block;font-size:13px;color:var(--mute);margin-top:3px;white-space:nowrap}
-.pct{display:flex;align-items:center;gap:6px}
-.pct input{max-width:6.5em}
-.wfblock{border-top:3px solid var(--ink);padding-top:6px;margin-top:26px}
-.wfvars{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;margin:10px 0 6px}
-.src{font-size:14px;color:var(--mute);margin:4px 0}
-.node{margin-top:14px}
-.node h4{margin:0 0 4px;font-size:16px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
-.fig{position:relative;min-height:300px}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-svg text{font:13px Archivo,system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
-.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:8px 0 0}
-.value{background:var(--ink);color:var(--bg)}
-.value .panel{background:color-mix(in srgb,var(--bg) 8%,var(--ink));border-top-color:var(--red)}
-.value label.f,.value .lede{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
-.value input{background:var(--ink);color:var(--bg);border-color:color-mix(in srgb,var(--bg) 55%,var(--ink))}
-.value svg text{fill:color-mix(in srgb,var(--bg) 75%,var(--ink));stroke:var(--ink)}
-.vgrid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,3vw,44px);margin-top:14px}
-.vk{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:8px 18px;margin-bottom:10px}
-.vk .big{font-size:clamp(22px,2.2vw,30px)}
-.vk .l{font-size:14px;color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
-.value .btn{background:var(--ink);color:var(--bg);border-color:var(--bg)}
-.value .btn:hover{background:var(--bg);color:var(--ink)}
-.opp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:12px 0;border-bottom:1px solid var(--line)}
-.opp b{font-size:16px}
-.opp .m{font-size:14px;color:var(--mute)}
-.opp .a{text-align:right;white-space:nowrap;font-weight:700;color:var(--red)}
-.tag{display:inline-block;font-size:13px;border:1px solid var(--mute);padding:0 6px;margin-left:8px;color:var(--mute)}
-#copybox{display:none;margin-top:12px}
-#copybox textarea{width:100%;min-height:180px;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink)}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;transform:translateY(110%);transition:transform .25s ease;z-index:5}
+.levers{list-style:none;margin:8px 0 0;padding:0}
+.lever{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 16px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.lever input{appearance:none;width:46px;height:28px;border-radius:14px;background:var(--c-salida);position:relative;margin:2px 0 0;cursor:pointer;transition:background .2s}
+.lever input::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:var(--bg);transition:transform .2s}
+.lever input:checked{background:var(--acc)}
+.lever input:checked::after{transform:translateX(18px)}
+.lever .t{font-weight:600}
+.lever .d{color:var(--mute);font-size:15px;margin-top:2px}
+.lever .n8n{font-size:14px;color:var(--mute);margin-top:4px}
+.lever .n8n code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+.lever .a{text-align:right;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.lever .a small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.lever.off .a{color:var(--mute);font-weight:500}
+.lever.on .a{color:var(--acc)}
+.tag{display:inline-block;font-size:13px;font-weight:500;border:1px solid var(--mute);color:var(--mute);border-radius:3px;padding:0 6px;margin-left:8px;vertical-align:1px}
+.total{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:16px 0 0;font-size:18px}
+.total b{font-variant-numeric:tabular-nums}
+.value{background:var(--acc-soft)}
+.vk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 18px;border-top:1px solid color-mix(in srgb,var(--acc) 30%,transparent);padding-top:14px}
+.vk .l{font-size:14px;color:var(--mute)}
+.vk .fig{font-size:clamp(22px,2.6vw,32px);white-space:normal;overflow-wrap:anywhere}
+.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(20px,4vw,48px);margin-top:20px}
+.chart{position:relative;min-height:280px}
+.chart>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "IBM Plex Sans",system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--acc-soft);stroke-width:4px}
+.inv{background:var(--bg);padding:16px 18px;border-radius:4px}
+.inv .btn{width:100%;margin-top:4px}
+#copymsg{font-size:14px;color:var(--mute);margin:8px 0 0;min-height:1.5em}
+#copyta{display:none;width:100%;min-height:150px;margin-top:8px;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink)}
+details{border-top:1px solid var(--line);margin-top:18px}
+summary{cursor:pointer;padding:14px 0;font-weight:600;min-height:44px}
+details .in{padding-bottom:12px}
+.pt input,.pt select{min-width:6.5em}
+.foot{font-size:14px;color:var(--mute)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--ink);color:var(--bg);padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;transform:translateY(110%);transition:transform .25s ease}
 .sticky.on{transform:none}
-.sticky b{white-space:nowrap}
-.sticky .r{color:color-mix(in srgb,var(--red) 70%,#fff)}
-footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
-@media (prefers-reduced-motion:reduce){.track i,.sticky{transition:none}}
-@media (max-width:900px){.first{grid-template-columns:minmax(0,1fr);grid-template-areas:"res" "ctl"}.two,.vgrid{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.kpis{grid-template-columns:minmax(0,1fr)}.kpi+.kpi{padding-left:0;border-left:0;border-top:1px solid var(--line)}.bar{grid-template-columns:70px minmax(0,1fr) 80px}table{font-size:13px}.ptable td,.ptable td:first-child{width:auto}.opp{grid-template-columns:minmax(0,1fr)}.opp .a{text-align:left}}
+.sticky b{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.track i,.sticky,.lever input,.lever input::after{transition:none}}
+@media (max-width:900px){.head,.today,.vgrid{grid-template-columns:minmax(0,1fr)}.vk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.vs{grid-template-columns:minmax(0,1fr)}.vs>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.bar{grid-template-columns:84px minmax(0,1fr) 84px}.lever{grid-template-columns:auto minmax(0,1fr)}.lever .a{grid-column:2;text-align:left}table{font-size:13px}th,td{padding:6px 4px}}
 </style>
 </head>
 <body>
-<header class="band top"><div class="wrap">
-  <p class="lede" id="meta">Cargando datos del análisis…</p>
-  <h1 id="h1">Calculadora FinOps de tokens</h1>
+<header class="band top"><div class="wrap head">
+  <div>
+    <p class="ctx" id="ctx">Cargando el análisis…</p>
+    <h1 id="h1">Costo de IA del workflow</h1>
+    <p class="dek" id="dek"></p>
+  </div>
+  <form class="asm" id="asm" onsubmit="return false">
+    <p>Supuestos</p>
+    <label class="f" id="scope-wrap"><span>Workflow</span><select id="scope"></select></label>
+    <div id="volctl"></div>
+    <label class="f" style="margin:0"><span>Tipo de cambio USD a PEN</span><input type="number" step="0.01" min="0" id="i-tc" data-k="g|tc"></label>
+  </form>
 </div></header>
 
-<section class="band" style="padding-top:0"><div class="wrap first">
-  <div class="ctl"><div class="panel">
-    <label class="f"><span>Workflow</span><select id="scope"></select></label>
-    <div id="volctl"></div>
-    <label class="f"><span>Tipo de cambio USD → PEN</span><input type="number" step="0.01" min="0" id="i-g-tc" data-k="g|tc"></label>
-    <div class="row">
-      <button class="btn red" id="b-rec" type="button">Aplicar recomendaciones</button>
-      <button class="btn" id="b-same" type="button">Propuesto igual al actual</button>
-      <button class="btn" id="b-reset" type="button">Restablecer todo</button>
-    </div>
-  </div></div>
-  <div class="res" id="res">
-    <div class="kpis">
-      <div class="kpi"><div class="l">Actual, al mes</div><div class="big" id="k-a">–</div><div class="sub" id="k-a2"></div></div>
-      <div class="kpi b"><div class="l">Propuesto, al mes</div><div class="big" id="k-b">–</div><div class="sub" id="k-b2"></div></div>
-      <div class="kpi s"><div class="l">Ahorro, al mes</div><div class="big" id="k-s">–</div><div class="sub" id="k-s2"></div></div>
-    </div>
-    <div class="bars" id="bars"></div>
-    <table class="comp" id="comp"></table>
+<section class="band pic" id="pic" aria-label="Resumen"><div class="wrap">
+  <div class="vs">
+    <div><div class="l">Hoy</div><div class="fig" id="v-a">–</div><div class="s" id="v-a2"></div></div>
+    <div><div class="l">Con los cambios</div><div class="fig acc" id="v-b">–</div><div class="s" id="v-b2"></div></div>
+    <div><div class="l">Ahorro en 12 meses</div><div class="fig acc" id="v-s">–</div><div class="s" id="v-s2"></div></div>
+  </div>
+  <div class="bars" id="bars"></div>
+  <ul class="legend" id="legend"></ul>
+</div></section>
+
+<section class="band" id="hoy"><div class="wrap sec">
+  <h2 style="margin-top:18px">Hoy: de dónde viene el costo</h2>
+  <div class="today">
+    <ul class="facts" id="facts"></ul>
+    <div class="scroll"><table id="comp"></table></div>
   </div>
 </div></section>
 
-<section class="band" id="tokens"><div class="wrap">
-  <h2>Tokens y supuestos por nodo</h2>
-  <p class="lede">La columna Actual parte de la muestra de ejecuciones; cámbiala para simular otro uso. La columna Propuesto aplica las palancas sobre el actual: modelo, caché y porcentaje de reducción de tokens. Las celdas con borde rojo difieren del actual.</p>
-  <div id="params"></div>
-</div></section>
-
-<section class="band"><div class="wrap">
-  <h2 id="h-desg">De dónde viene el costo</h2>
-  <h3>Por nodo y modelo, al mes</h3>
-  <div class="scroll"><table class="t" id="tbl"></table></div>
-  <div class="two">
-    <div>
-      <h3 id="h-msg">Costo de cada mensaje de una conversación</h3>
-      <div class="fig" id="fig-msg"><svg role="img" aria-label="Costo por número de mensaje"></svg></div>
-      <div class="legend"><span><i class="sw" style="background:var(--ink)"></i>Actual</span><span><i class="sw" style="background:var(--red)"></i>Propuesto</span></div>
-      <p class="lede" id="msg-note"></p>
-    </div>
-    <div>
-      <h3 id="h-calls">Cada llamada de la muestra, a precios actuales</h3>
-      <div class="fig" id="fig-calls"><svg role="img" aria-label="Costo de cada llamada de la muestra"></svg></div>
-      <div class="legend"><span><i class="sw" style="background:var(--c-fijo)"></i>Prompt fijo</span><span><i class="sw" style="background:var(--c-bucle)"></i>Contexto añadido en el bucle</span><span><i class="sw" style="background:var(--c-salida);outline:1px solid var(--mute)"></i>Salida</span></div>
-      <p class="lede" id="calls-note"></p>
-    </div>
-  </div>
+<section class="band" id="cambios" style="padding-top:0"><div class="wrap sec">
+  <h2 style="margin-top:18px">Con los cambios propuestos</h2>
+  <p class="lede">Prende o apaga cada cambio para ver cuánto aporta. El ahorro de cada uno se calcula sobre los demás que estén prendidos, sin contarlo dos veces.</p>
+  <ul class="levers" id="levers"></ul>
+  <div class="total" id="ltotal"></div>
 </div></section>
 
 <section class="band value" id="caso"><div class="wrap">
-  <h2 id="h-val">Caso de valor</h2>
-  <p class="lede">Inversión para aplicar los cambios del escenario propuesto, frente al ahorro mensual que generan.</p>
+  <h2>Caso de valor a 12 meses</h2>
+  <p class="lede" id="vlede"></p>
+  <div class="vk" id="vk"></div>
   <div class="vgrid">
-    <div class="panel">
-      <label class="f"><span>Horas de implementación y prueba</span><input type="number" min="0" step="1" id="i-g-horas" data-k="g|horas"></label>
-      <label class="f"><span>Costo por hora (USD)</span><input type="number" min="0" step="1" id="i-g-tarifa" data-k="g|tarifa"></label>
-      <label class="f"><span>Horizonte (meses)</span><input type="number" min="1" max="60" step="1" id="i-g-meses" data-k="g|meses"></label>
-      <div class="row"><button class="btn" id="b-copy" type="button">Copiar caso de valor</button><button class="btn" id="b-csv" type="button">Copiar desglose CSV</button></div>
-      <div id="copybox"><p class="lede" id="copymsg"></p><textarea id="copyta" readonly></textarea></div>
-    </div>
     <div>
-      <div class="vk" id="vk"></div>
-      <div class="fig" id="fig-pay" style="min-height:260px"><svg role="img" aria-label="Ahorro acumulado frente a la inversión"></svg></div>
+      <div class="chart" id="ch-pay"><svg role="img" aria-label="Ahorro acumulado mes a mes frente a la inversión"></svg></div>
+      <details><summary>Ver mes a mes</summary><div class="in scroll"><table id="months"></table></div></details>
     </div>
+    <form class="inv" onsubmit="return false">
+      <label class="f"><span>Horas de implementación y prueba</span><input type="number" min="0" step="1" id="i-horas" data-k="g|horas"></label>
+      <label class="f"><span>Costo por hora (USD)</span><input type="number" min="0" step="1" id="i-tarifa" data-k="g|tarifa"></label>
+      <label class="f"><span>Crecimiento mensual del volumen (%)</span><input type="number" step="1" min="-50" max="100" id="i-crec" data-k="g|crec"></label>
+      <button class="btn" id="b-copy" type="button">Copiar caso de valor</button>
+      <p id="copymsg" role="status" aria-live="polite"></p>
+      <textarea id="copyta" readonly aria-label="Texto del caso de valor"></textarea>
+    </form>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2>Oportunidades detectadas en el análisis</h2>
-  <p class="lede">Ahorro estimado por regla en el Excel, con el volumen del análisis. El escenario propuesto simula las palancas de parámetros (caché, modelo, tokens y memoria); Batch API, errores y RAG quedan fuera de la simulación, por eso su total puede ser menor que el del Excel.</p>
-  <div id="opps"></div>
+  <details id="det"><summary>Detalle técnico: tokens por llamada, precios y llamadas de la muestra</summary><div class="in">
+    <p class="lede">Para simular otro uso, cambia los tokens del escenario de hoy. Los cambios propuestos se aplican encima.</p>
+    <div id="params"></div>
+    <h3>Costo por nodo, al mes</h3>
+    <div class="scroll"><table id="tbl"></table></div>
+    <h3 id="h-calls">Cada llamada de la muestra</h3>
+    <div class="chart" id="ch-calls" style="min-height:240px"><svg role="img" aria-label="Costo de cada llamada de la muestra"></svg></div>
+    <ul class="legend"><li><i class="sw" style="background:var(--c-fijo)"></i>Prompt fijo</li><li><i class="sw" style="background:var(--c-bucle)"></i>Contexto añadido en el bucle</li><li><i class="sw" style="background:var(--c-salida)"></i>Salida</li></ul>
+    <h3>Precios por millón de tokens (USD)</h3>
+    <div class="scroll"><table id="prices"></table></div>
+    <p style="margin-top:12px"><button class="btn" id="b-reset" type="button">Restablecer todo</button></p>
+  </div></details>
+  <p class="foot" id="foot"></p>
+  <p class="foot">Cómo se calcula: costo de un mensaje = llamadas × (prompt fijo + contexto del bucle + historial) × precio de entrada + llamadas × salida × precio de salida. Con prompt caching (Anthropic), la parte estable del prompt se escribe una vez por mensaje, o una vez por conversación si el prompt no cambia entre mensajes, y el resto de las llamadas la lee a precio de caché. Historial del mensaje n = mín(n − 1, ventana de memoria) × tokens por mensaje. Con 1 mensaje por conversación y sin cambios, la cifra de hoy coincide con el Excel. Los ahorros son estimaciones, no garantías.</p>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <h2>Precios por millón de tokens</h2>
-  <p class="lede">Editables. Anthropic: tarifa de la API directa. OpenAI y Google: referenciales, confírmalos. Si el nodo usa créditos de n8n, la factura real es en créditos.</p>
-  <div class="scroll"><table class="t" id="prices"></table></div>
-  <div class="row" style="margin-top:12px"><button class="btn" id="b-prices" type="button">Restablecer precios</button></div>
-</div></section>
+<div class="sticky" id="sticky" aria-hidden="true"><span>Hoy <b id="s-a"></b></span><span>Con los cambios <b id="s-b"></b></span><span>Ahorro en 12 meses <b id="s-s"></b></span></div>
 
-<footer class="band"><div class="wrap">
-  <p><b>Cómo se calcula.</b> Costo de un mensaje = suma por nodo de llamadas × (prompt fijo + contexto del bucle + historial) × precio de entrada + llamadas × salida × precio de salida. Con prompt caching (solo Anthropic), la parte estable del prompt fijo se escribe una vez por mensaje, o una vez por conversación si el prompt es estable entre mensajes, y el resto de las llamadas la leen a precio de caché; si queda por debajo del mínimo cacheable del modelo, no se cachea. Historial del mensaje n = mín(n − 1, ventana de memoria) × tokens por mensaje. Costo mensual = conversaciones × suma de sus mensajes. Con 1 mensaje por conversación y el escenario actual sin cambios, la cifra coincide con la proyección del Excel.</p>
-  <p id="foot-src"></p>
-</div></footer>
-
-<div class="sticky" id="sticky" aria-hidden="true"><span>Actual <b id="s-a"></b></span><span>Propuesto <b id="s-b"></b></span><span class="r">Ahorro <b id="s-s"></b></span></div>
-
-<script id="finops-data" type="application/json">{"instancia": "https://meetbecome.app.n8n.cloud", "generado": "2026-12-08 02:39 UTC", "tipo_cambio": 3.75, "muestra_n": 7, "en_uso": ["claude-haiku-5-5", "claude-sonnet-5", "claude-sonnet-5-5"], "precios": {"claude-fable-5-2": {"proveedor": "anthropic", "entrada": 8.0, "salida": 40.0, "cache_lectura": 0.2, "cache_escritura": 10.0, "min_cache": 512, "sucesor": null, "alternativa": "claude-opus-5-5", "verificado": true}, "claude-fable-5-1": {"proveedor": "anthropic", "entrada": 10.0, "salida": 50.0, "cache_lectura": 0.25, "cache_escritura": 12.5, "min_cache": 512, "sucesor": "claude-fable-5-2", "alternativa": "claude-opus-5-5", "verificado": true}, "claude-fable-5": {"proveedor": "anthropic", "entrada": 10.0, "salida": 50.0, "cache_lectura": 1.0, "cache_escritura": 12.5, "min_cache": 512, "sucesor": "claude-fable-5-2", "alternativa": "claude-opus-5-5", "verificado": true}, "claude-opus-5-5": {"proveedor": "anthropic", "entrada": 4.0, "salida": 20.0, "cache_lectura": 0.2, "cache_escritura": 5.0, "min_cache": 512, "sucesor": null, "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-opus-5": {"proveedor": "anthropic", "entrada": 5.0, "salida": 25.0, "cache_lectura": 0.5, "cache_escritura": 6.25, "min_cache": 512, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-opus-4-8": {"proveedor": "anthropic", "entrada": 5.0, "salida": 25.0, "cache_lectura": 0.5, "cache_escritura": 6.25, "min_cache": 1024, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-opus-4-7": {"proveedor": "anthropic", "entrada": 5.0, "salida": 25.0, "cache_lectura": 0.5, "cache_escritura": 6.25, "min_cache": 2048, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-opus-4-6": {"proveedor": "anthropic", "entrada": 5.0, "salida": 25.0, "cache_lectura": 0.5, "cache_escritura": 6.25, "min_cache": 4096, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-sonnet-5-5": {"proveedor": "anthropic", "entrada": 2.0, "salida": 10.0, "cache_lectura": 0.1, "cache_escritura": 2.5, "min_cache": 512, "sucesor": null, "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-sonnet-5": {"proveedor": "anthropic", "entrada": 2.0, "salida": 10.0, "cache_lectura": 0.2, "cache_escritura": 2.5, "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-sonnet-4-6": {"proveedor": "anthropic", "entrada": 3.0, "salida": 15.0, "cache_lectura": 0.3, "cache_escritura": 3.75, "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-sonnet-4-5": {"proveedor": "anthropic", "entrada": 3.0, "salida": 15.0, "cache_lectura": 0.3, "cache_escritura": 3.75, "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-sonnet-4": {"proveedor": "anthropic", "entrada": 3.0, "salida": 15.0, "cache_lectura": 0.3, "cache_escritura": 3.75, "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-haiku-5-5": {"proveedor": "anthropic", "entrada": 0.1, "salida": 0.5, "cache_lectura": 0.01, "cache_escritura": 0.125, "min_cache": 512, "sucesor": null, "alternativa": null, "verificado": true}, "claude-haiku-4-5": {"proveedor": "anthropic", "entrada": 1.0, "salida": 5.0, "cache_lectura": 0.1, "cache_escritura": 1.25, "min_cache": 4096, "sucesor": "claude-haiku-5-5", "alternativa": null, "verificado": true}, "claude-3-5-haiku": {"proveedor": "anthropic", "entrada": 0.8, "salida": 4.0, "cache_lectura": 0.08, "cache_escritura": 1.0, "min_cache": 2048, "sucesor": "claude-haiku-5-5", "alternativa": null, "verificado": true}, "gpt-5": {"proveedor": "openai", "entrada": 1.25, "salida": 10.0, "cache_lectura": 0.125, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-5-mini", "verificado": false}, "gpt-5-mini": {"proveedor": "openai", "entrada": 0.25, "salida": 2.0, "cache_lectura": 0.025, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-5-nano", "verificado": false}, "gpt-5-nano": {"proveedor": "openai", "entrada": 0.05, "salida": 0.4, "cache_lectura": 0.005, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gpt-4.1": {"proveedor": "openai", "entrada": 2.0, "salida": 8.0, "cache_lectura": 0.5, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-4.1-mini", "verificado": false}, "gpt-4.1-mini": {"proveedor": "openai", "entrada": 0.4, "salida": 1.6, "cache_lectura": 0.1, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-4.1-nano", "verificado": false}, "gpt-4.1-nano": {"proveedor": "openai", "entrada": 0.1, "salida": 0.4, "cache_lectura": 0.025, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gpt-4o": {"proveedor": "openai", "entrada": 2.5, "salida": 10.0, "cache_lectura": 1.25, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-4o-mini", "verificado": false}, "gpt-4o-mini": {"proveedor": "openai", "entrada": 0.15, "salida": 0.6, "cache_lectura": 0.075, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "o4-mini": {"proveedor": "openai", "entrada": 1.1, "salida": 4.4, "cache_lectura": 0.275, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "text-embedding-3-small": {"proveedor": "openai", "entrada": 0.02, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": null, "alternativa": null, "verificado": false}, "text-embedding-3-large": {"proveedor": "openai", "entrada": 0.13, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": null, "alternativa": null, "verificado": false}, "text-embedding-ada-002": {"proveedor": "openai", "entrada": 0.1, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": "text-embedding-3-small", "alternativa": null, "verificado": false}, "gemini-3-pro": {"proveedor": "google", "entrada": 2.0, "salida": 12.0, "cache_lectura": 0.2, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gemini-3-flash", "verificado": false}, "gemini-3-flash": {"proveedor": "google", "entrada": 0.5, "salida": 3.0, "cache_lectura": 0.05, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gemini-2.5-pro": {"proveedor": "google", "entrada": 1.25, "salida": 10.0, "cache_lectura": 0.125, "cache_escritura": null, "min_cache": 2048, "sucesor": null, "alternativa": "gemini-2.5-flash", "verificado": false}, "gemini-2.5-flash": {"proveedor": "google", "entrada": 0.3, "salida": 2.5, "cache_lectura": 0.03, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gemini-2.5-flash-lite", "verificado": false}, "gemini-2.5-flash-lite": {"proveedor": "google", "entrada": 0.1, "salida": 0.4, "cache_lectura": 0.01, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gemini-2.0-flash": {"proveedor": "google", "entrada": 0.1, "salida": 0.4, "cache_lectura": 0.025, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gemini-embedding-001": {"proveedor": "google", "entrada": 0.15, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": null, "alternativa": null, "verificado": false}, "text-embedding-004": {"proveedor": "google", "entrada": 0.0, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": null, "alternativa": null, "verificado": false}}, "workflows": [{"id": "qZBudF8qB1q3zQXM", "name": "Agente de Agendamiento de Citas Inmobiliarias", "trigger": "chat", "active": false, "muestra": 7, "muestra_ia": 5, "errores": 2, "mes": 300.0, "ai_mes": 300.0, "fuente": "indicado por el usuario (aplicado a las 5 de 7 ejecuciones de la muestra que llamaron al modelo)", "ventana": 20, "ventana_rec": 6, "hist": 205, "nodos": [{"name": "Claude", "kind": "llm", "provider": "anthropic", "model": "claude-sonnet-5", "model_reported": "claude-sonnet-5", "k": 2.4, "B": 4325.0, "L": 274.8, "O": 197.8, "p95_out": 415, "max_tokens": 2048, "cache": "no", "gateway": true, "final_out": 145, "rec": {"cache": "mensaje", "prompt": 30, "model": "claude-sonnet-5-5"}, "llamadas": [{"e": "1", "i": 0, "inp": 819, "out": 33, "est": true, "err": false}, {"e": "3", "i": 0, "inp": 4375, "out": 237, "est": false, "err": false}, {"e": "3", "i": 1, "inp": 4879, "out": 82, "est": false, "err": false}, {"e": "3", "i": 2, "inp": 5005, "out": 302, "est": false, "err": false}, {"e": "4", "i": 0, "inp": 4424, "out": 166, "est": false, "err": false}, {"e": "4", "i": 1, "inp": 4753, "out": 401, "est": false, "err": false}, {"e": "4", "i": 2, "inp": 5763, "out": 415, "est": false, "err": false}, {"e": "4", "i": 3, "inp": 6440, "out": 189, "est": false, "err": false}, {"e": "5", "i": 0, "inp": 4325, "out": 104, "est": false, "err": false}, {"e": "6", "i": 0, "inp": 4389, "out": 99, "est": false, "err": false}, {"e": "6", "i": 1, "inp": 4749, "out": 248, "est": false, "err": false}, {"e": "6", "i": 2, "inp": 5276, "out": 97, "est": false, "err": false}]}]}], "oportunidades": [{"id": "OP-01", "prioridad": "Media", "categoria": "Prompt caching", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "Prefijo estable ≈3,460 tokens (sistema + herramientas) repetido en 12 llamadas (2.4 por ejecución) sin caché. Mínimo cacheable del modelo: 1024.", "cambio": "Nodo 'Claude' → Options → Prompt Caching = '5m' (parámetro options.promptCaching). Si las ejecuciones se separan más de 5 min y menos de 1 h, evaluar '1h'.", "ahorro_incremental_usd_mes": 2.0968, "esfuerzo": "Bajo", "riesgo": "Bajo"}, {"id": "OP-02", "prioridad": "Media", "categoria": "Prompt base largo", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "La llamada más pequeña ya consume 4,325 tokens de entrada (prompt de sistema ≈975 tokens + definiciones de 7 herramientas + instrucciones y datos fijos del prompt). Se paga en cada una de las 12 llamadas de la muestra.", "cambio": "Editar el System Message del agente/cadena padre de 'Claude' y las descripciones de sus herramientas.", "ahorro_incremental_usd_mes": 1.3816, "esfuerzo": "Medio", "riesgo": "Medio"}, {"id": "OP-03", "prioridad": "Baja", "categoria": "Migrar a modelo sucesor", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "claude-sonnet-5-5 cuesta lo mismo que claude-sonnet-5 pero su lectura de caché es más barata (0.1 vs 0.2 USD/MTok).", "cambio": "Nodo 'Claude' → Model = 'claude-sonnet-5-5'.", "ahorro_incremental_usd_mes": 0.0, "esfuerzo": "Bajo", "riesgo": "Bajo"}, {"id": "OP-04", "prioridad": "Baja", "categoria": "Salida sin tope ajustado", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "max_tokens = 2048; p95 real de salida = 415 tokens.", "cambio": "Nodo 'Claude' → options.maxTokensToSample = 1024 (≈2× el p95; si usa razonamiento, verificar que no se corten respuestas).", "ahorro_incremental_usd_mes": 0.0, "esfuerzo": "Bajo", "riesgo": "Bajo"}, {"id": "OP-05", "prioridad": "Baja", "categoria": "Memoria con ventana grande", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Memoria de la Conversación", "hallazgo": "Context Window Length = 20 interacciones: todo ese historial se re-envía en cada llamada.", "cambio": "Nodo 'Memoria de la Conversación' → Context Window Length = 6.", "ahorro_incremental_usd_mes": 0, "esfuerzo": "Bajo", "riesgo": "Medio"}, {"id": "OP-06", "prioridad": "Info", "categoria": "Facturación vía créditos n8n", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "Las llamadas pasan por el gateway de IA de n8n (ai-assistant.n8n.io): se descuentan créditos de n8n, no de tu cuenta del proveedor.", "cambio": "Nodo 'Claude' → Credential: usar una credencial propia del proveedor.", "ahorro_incremental_usd_mes": 0.0, "esfuerzo": "Bajo", "riesgo": "Bajo"}]}</script>
+<script id="finops-data" type="application/json">{"instancia": "https://meetbecome.app.n8n.cloud", "generado": "2026-12-08 02:46 UTC", "tipo_cambio": 3.75, "muestra_n": 7, "en_uso": ["claude-haiku-5-5", "claude-sonnet-5", "claude-sonnet-5-5"], "precios": {"claude-fable-5-2": {"proveedor": "anthropic", "entrada": 8.0, "salida": 40.0, "cache_lectura": 0.2, "cache_escritura": 10.0, "min_cache": 512, "sucesor": null, "alternativa": "claude-opus-5-5", "verificado": true}, "claude-fable-5-1": {"proveedor": "anthropic", "entrada": 10.0, "salida": 50.0, "cache_lectura": 0.25, "cache_escritura": 12.5, "min_cache": 512, "sucesor": "claude-fable-5-2", "alternativa": "claude-opus-5-5", "verificado": true}, "claude-fable-5": {"proveedor": "anthropic", "entrada": 10.0, "salida": 50.0, "cache_lectura": 1.0, "cache_escritura": 12.5, "min_cache": 512, "sucesor": "claude-fable-5-2", "alternativa": "claude-opus-5-5", "verificado": true}, "claude-opus-5-5": {"proveedor": "anthropic", "entrada": 4.0, "salida": 20.0, "cache_lectura": 0.2, "cache_escritura": 5.0, "min_cache": 512, "sucesor": null, "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-opus-5": {"proveedor": "anthropic", "entrada": 5.0, "salida": 25.0, "cache_lectura": 0.5, "cache_escritura": 6.25, "min_cache": 512, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-opus-4-8": {"proveedor": "anthropic", "entrada": 5.0, "salida": 25.0, "cache_lectura": 0.5, "cache_escritura": 6.25, "min_cache": 1024, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-opus-4-7": {"proveedor": "anthropic", "entrada": 5.0, "salida": 25.0, "cache_lectura": 0.5, "cache_escritura": 6.25, "min_cache": 2048, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-opus-4-6": {"proveedor": "anthropic", "entrada": 5.0, "salida": 25.0, "cache_lectura": 0.5, "cache_escritura": 6.25, "min_cache": 4096, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true}, "claude-sonnet-5-5": {"proveedor": "anthropic", "entrada": 2.0, "salida": 10.0, "cache_lectura": 0.1, "cache_escritura": 2.5, "min_cache": 512, "sucesor": null, "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-sonnet-5": {"proveedor": "anthropic", "entrada": 2.0, "salida": 10.0, "cache_lectura": 0.2, "cache_escritura": 2.5, "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-sonnet-4-6": {"proveedor": "anthropic", "entrada": 3.0, "salida": 15.0, "cache_lectura": 0.3, "cache_escritura": 3.75, "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-sonnet-4-5": {"proveedor": "anthropic", "entrada": 3.0, "salida": 15.0, "cache_lectura": 0.3, "cache_escritura": 3.75, "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-sonnet-4": {"proveedor": "anthropic", "entrada": 3.0, "salida": 15.0, "cache_lectura": 0.3, "cache_escritura": 3.75, "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true}, "claude-haiku-5-5": {"proveedor": "anthropic", "entrada": 0.1, "salida": 0.5, "cache_lectura": 0.01, "cache_escritura": 0.125, "min_cache": 512, "sucesor": null, "alternativa": null, "verificado": true}, "claude-haiku-4-5": {"proveedor": "anthropic", "entrada": 1.0, "salida": 5.0, "cache_lectura": 0.1, "cache_escritura": 1.25, "min_cache": 4096, "sucesor": "claude-haiku-5-5", "alternativa": null, "verificado": true}, "claude-3-5-haiku": {"proveedor": "anthropic", "entrada": 0.8, "salida": 4.0, "cache_lectura": 0.08, "cache_escritura": 1.0, "min_cache": 2048, "sucesor": "claude-haiku-5-5", "alternativa": null, "verificado": true}, "gpt-5": {"proveedor": "openai", "entrada": 1.25, "salida": 10.0, "cache_lectura": 0.125, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-5-mini", "verificado": false}, "gpt-5-mini": {"proveedor": "openai", "entrada": 0.25, "salida": 2.0, "cache_lectura": 0.025, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-5-nano", "verificado": false}, "gpt-5-nano": {"proveedor": "openai", "entrada": 0.05, "salida": 0.4, "cache_lectura": 0.005, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gpt-4.1": {"proveedor": "openai", "entrada": 2.0, "salida": 8.0, "cache_lectura": 0.5, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-4.1-mini", "verificado": false}, "gpt-4.1-mini": {"proveedor": "openai", "entrada": 0.4, "salida": 1.6, "cache_lectura": 0.1, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-4.1-nano", "verificado": false}, "gpt-4.1-nano": {"proveedor": "openai", "entrada": 0.1, "salida": 0.4, "cache_lectura": 0.025, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gpt-4o": {"proveedor": "openai", "entrada": 2.5, "salida": 10.0, "cache_lectura": 1.25, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gpt-4o-mini", "verificado": false}, "gpt-4o-mini": {"proveedor": "openai", "entrada": 0.15, "salida": 0.6, "cache_lectura": 0.075, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "o4-mini": {"proveedor": "openai", "entrada": 1.1, "salida": 4.4, "cache_lectura": 0.275, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "text-embedding-3-small": {"proveedor": "openai", "entrada": 0.02, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": null, "alternativa": null, "verificado": false}, "text-embedding-3-large": {"proveedor": "openai", "entrada": 0.13, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": null, "alternativa": null, "verificado": false}, "text-embedding-ada-002": {"proveedor": "openai", "entrada": 0.1, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": "text-embedding-3-small", "alternativa": null, "verificado": false}, "gemini-3-pro": {"proveedor": "google", "entrada": 2.0, "salida": 12.0, "cache_lectura": 0.2, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gemini-3-flash", "verificado": false}, "gemini-3-flash": {"proveedor": "google", "entrada": 0.5, "salida": 3.0, "cache_lectura": 0.05, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gemini-2.5-pro": {"proveedor": "google", "entrada": 1.25, "salida": 10.0, "cache_lectura": 0.125, "cache_escritura": null, "min_cache": 2048, "sucesor": null, "alternativa": "gemini-2.5-flash", "verificado": false}, "gemini-2.5-flash": {"proveedor": "google", "entrada": 0.3, "salida": 2.5, "cache_lectura": 0.03, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": "gemini-2.5-flash-lite", "verificado": false}, "gemini-2.5-flash-lite": {"proveedor": "google", "entrada": 0.1, "salida": 0.4, "cache_lectura": 0.01, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gemini-2.0-flash": {"proveedor": "google", "entrada": 0.1, "salida": 0.4, "cache_lectura": 0.025, "cache_escritura": null, "min_cache": 1024, "sucesor": null, "alternativa": null, "verificado": false}, "gemini-embedding-001": {"proveedor": "google", "entrada": 0.15, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": null, "alternativa": null, "verificado": false}, "text-embedding-004": {"proveedor": "google", "entrada": 0.0, "salida": 0, "cache_lectura": null, "cache_escritura": null, "min_cache": null, "sucesor": null, "alternativa": null, "verificado": false}}, "workflows": [{"id": "qZBudF8qB1q3zQXM", "name": "Agente de Agendamiento de Citas Inmobiliarias", "trigger": "chat", "active": false, "muestra": 7, "muestra_ia": 5, "errores": 2, "mes": 300.0, "ai_mes": 300.0, "fuente": "indicado por el usuario (aplicado a las 5 de 7 ejecuciones de la muestra que llamaron al modelo)", "ventana": 20, "ventana_rec": 6, "prompt_dinamico": true, "hist": 205, "nodos": [{"name": "Claude", "kind": "llm", "provider": "anthropic", "model": "claude-sonnet-5", "model_reported": "claude-sonnet-5", "k": 2.4, "B": 4325.0, "L": 274.8, "O": 197.8, "p95_out": 415, "max_tokens": 2048, "cache": "no", "alt": "claude-haiku-5-5", "gateway": true, "final_out": 145, "rec": {"cache": "mensaje", "prompt": 30, "model": "claude-sonnet-5-5"}, "llamadas": [{"e": "1", "i": 0, "inp": 819, "out": 33, "est": true, "err": false}, {"e": "3", "i": 0, "inp": 4375, "out": 237, "est": false, "err": false}, {"e": "3", "i": 1, "inp": 4879, "out": 82, "est": false, "err": false}, {"e": "3", "i": 2, "inp": 5005, "out": 302, "est": false, "err": false}, {"e": "4", "i": 0, "inp": 4424, "out": 166, "est": false, "err": false}, {"e": "4", "i": 1, "inp": 4753, "out": 401, "est": false, "err": false}, {"e": "4", "i": 2, "inp": 5763, "out": 415, "est": false, "err": false}, {"e": "4", "i": 3, "inp": 6440, "out": 189, "est": false, "err": false}, {"e": "5", "i": 0, "inp": 4325, "out": 104, "est": false, "err": false}, {"e": "6", "i": 0, "inp": 4389, "out": 99, "est": false, "err": false}, {"e": "6", "i": 1, "inp": 4749, "out": 248, "est": false, "err": false}, {"e": "6", "i": 2, "inp": 5276, "out": 97, "est": false, "err": false}]}]}], "oportunidades": [{"id": "OP-01", "prioridad": "Media", "categoria": "Prompt caching", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "Prefijo estable ≈3,460 tokens (sistema + herramientas) repetido en 12 llamadas (2.4 por ejecución) sin caché. Mínimo cacheable del modelo: 1024.", "cambio": "Nodo 'Claude' → Options → Prompt Caching = '5m' (parámetro options.promptCaching). Si las ejecuciones se separan más de 5 min y menos de 1 h, evaluar '1h'.", "ahorro_incremental_usd_mes": 2.0968, "esfuerzo": "Bajo", "riesgo": "Bajo"}, {"id": "OP-02", "prioridad": "Media", "categoria": "Prompt base largo", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "La llamada más pequeña ya consume 4,325 tokens de entrada (prompt de sistema ≈975 tokens + definiciones de 7 herramientas + instrucciones y datos fijos del prompt). Se paga en cada una de las 12 llamadas de la muestra.", "cambio": "Editar el System Message del agente/cadena padre de 'Claude' y las descripciones de sus herramientas.", "ahorro_incremental_usd_mes": 1.3816, "esfuerzo": "Medio", "riesgo": "Medio"}, {"id": "OP-03", "prioridad": "Baja", "categoria": "Migrar a modelo sucesor", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "claude-sonnet-5-5 cuesta lo mismo que claude-sonnet-5 pero su lectura de caché es más barata (0.1 vs 0.2 USD/MTok).", "cambio": "Nodo 'Claude' → Model = 'claude-sonnet-5-5'.", "ahorro_incremental_usd_mes": 0.0, "esfuerzo": "Bajo", "riesgo": "Bajo"}, {"id": "OP-04", "prioridad": "Baja", "categoria": "Salida sin tope ajustado", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "max_tokens = 2048; p95 real de salida = 415 tokens.", "cambio": "Nodo 'Claude' → options.maxTokensToSample = 1024 (≈2× el p95; si usa razonamiento, verificar que no se corten respuestas).", "ahorro_incremental_usd_mes": 0.0, "esfuerzo": "Bajo", "riesgo": "Bajo"}, {"id": "OP-05", "prioridad": "Baja", "categoria": "Memoria con ventana grande", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Memoria de la Conversación", "hallazgo": "Context Window Length = 20 interacciones: todo ese historial se re-envía en cada llamada.", "cambio": "Nodo 'Memoria de la Conversación' → Context Window Length = 6.", "ahorro_incremental_usd_mes": 0, "esfuerzo": "Bajo", "riesgo": "Medio"}, {"id": "OP-06", "prioridad": "Info", "categoria": "Facturación vía créditos n8n", "workflow": "Agente de Agendamiento de Citas Inmobiliarias", "workflow_id": "qZBudF8qB1q3zQXM", "nodo": "Claude", "hallazgo": "Las llamadas pasan por el gateway de IA de n8n (ai-assistant.n8n.io): se descuentan créditos de n8n, no de tu cuenta del proveedor.", "cambio": "Nodo 'Claude' → Credential: usar una credencial propia del proveedor.", "ahorro_incremental_usd_mes": 0.0, "esfuerzo": "Bajo", "riesgo": "Bajo"}]}</script>
 <script>
 {
 const D = JSON.parse(document.getElementById('finops-data').textContent);
-const KEY = 'finops-calc:' + D.instancia + ':' + D.generado;
-const COMP = [['fijo','Prompt fijo (sistema, herramientas y mensaje)'],['bucle','Contexto del bucle (resultados de herramientas)'],['hist','Historial de memoria'],['salida','Salida (respuestas y llamadas a herramientas)'],['cw','Escritura de caché'],['cr','Lectura de caché']];
-const CACHE = [['no','Sin caché'],['mensaje','Dentro de cada mensaje'],['estable','Entre mensajes (prompt estable)']];
+const KEY = 'finops-calc3:' + D.instancia + ':' + D.generado;
+const COMP = [['fijo','Prompt fijo: instrucciones, herramientas y mensaje'],['bucle','Resultados de herramientas en el bucle'],['hist','Historial de la conversación'],['salida','Respuestas y llamadas a herramientas'],['cw','Escritura de caché'],['cr','Lectura de caché']];
+const SHORT = {fijo:'Prompt fijo', bucle:'Herramientas', hist:'Historial', salida:'Salida', cw:'Escritura de caché', cr:'Lectura de caché'};
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const NF = {};
-const nf = d => NF[d] || (NF[d] = new Intl.NumberFormat('es-PE', {minimumFractionDigits:d, maximumFractionDigits:d}));
+const NF = {}, nf = d => NF[d] || (NF[d] = new Intl.NumberFormat('es-PE', {minimumFractionDigits:d, maximumFractionDigits:d}));
 const dec = v => { const a = Math.abs(v); return a === 0 ? 2 : a < 0.1 ? 4 : a < 1000 ? 2 : 0; };
 const usd = v => 'USD ' + nf(dec(v)).format(v);
 const pen = v => 'S/ ' + nf(dec(v)).format(v);
 const tok = v => v >= 1e6 ? nf(2).format(v / 1e6) + ' M' : nf(0).format(v);
+const pct = v => nf(0).format(v * 100) + '%';
 const isChat = w => w.trigger === 'chat' || !!w.ventana;
+const clone = o => JSON.parse(JSON.stringify(o));
 let S;
 
 function fresh() {
-  const p = JSON.parse(JSON.stringify(D.precios));
-  return {v:2, tc:D.tipo_cambio, horas:8, tarifa:40, meses:12, scope: D.workflows.length > 1 ? '*' : '0', p,
-    w: D.workflows.map(w => ({vol: Math.round(w.ai_mes * 100) / 100, msgs: 1, hist: w.hist || 0, winA: w.ventana || 0, winB: w.ventana_rec ?? (w.ventana || 0),
-      n: w.nodos.map(n => { const c = n.cache === '5m' ? 'mensaje' : 'no'; const r = n.rec || {};
-        return {mA:n.model, mB:r.model || n.model, k:n.k, B:n.B, L:n.L, O:n.O, cA:c, cB:r.cache || c, share:80, rp:r.prompt || 0, rl:r.loop || 0, ro:r.out || 0}; })}))};
+  return {v:3, tc:D.tipo_cambio, horas:8, tarifa:40, crec:0, scope: D.workflows.length > 1 ? '*' : '0', p:clone(D.precios), lv:{},
+    w: D.workflows.map(w => ({vol: Math.round(w.ai_mes * 100) / 100, msgs:1, hist:w.hist || 0, win:w.ventana || 0,
+      n: w.nodos.map(n => ({m:n.model, k:n.k, B:n.B, L:n.L, O:n.O, c:n.cache === '5m' ? 'mensaje' : 'no', share:80}))}))};
 }
-function load() {
-  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 2 && s.w && s.w.length === D.workflows.length) return s; } catch (e) {}
-  return fresh();
-}
-let saveT;
-function save() { clearTimeout(saveT); saveT = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }, 300); }
+function load() { try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 3 && s.w && s.w.length === D.workflows.length) return s; } catch (e) {} return fresh(); }
+let saveT; const save = () => { clearTimeout(saveT); saveT = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }, 300); };
 
-function ref(path) {
-  const a = path.split('|');
-  if (a[0] === 'g') return [S, a[1]];
-  if (a[0] === 'w') return [S.w[+a[1]], a[2]];
-  if (a[0] === 'n') return [S.w[+a[1]].n[+a[2]], a[3]];
-  if (a[0] === 'p') return [S.p[a[1]], a[2]];
+/* ---------- cambios propuestos (palancas) ---------- */
+const ORDER = ['model', 'alt', 'cache', 'stable', 'prompt', 'loop', 'out', 'mem'];
+function buildLevers() {
+  const out = [], multi = D.workflows.length > 1;
+  D.workflows.forEach((w, wi) => {
+    const where = multi ? ` (${w.name})` : '';
+    const llm = w.nodos.map((n, ni) => [n, ni]).filter(([n]) => n.kind === 'llm');
+    const nodeTag = n => llm.length > 1 ? ` en ${n.name}` : '';
+    llm.forEach(([n, ni]) => {
+      const r = n.rec || {}, p = D.precios[n.model] || {};
+      if (r.model) out.push({id:`model:${wi}:${ni}`, kind:'model', wi, ni, def:true, val:r.model, excl:[`alt:${wi}:${ni}`],
+        t:`Pasar a ${r.model}${nodeTag(n)}`, d:`Mismo precio que ${n.model} y lectura de caché más barata. Conviene probarlo con algunos casos reales.`, n8n:`Nodo ${n.name} → Model = ${r.model}`, tag:'probar antes'});
+      if (n.alt && n.alt !== r.model) { const pa = D.precios[n.alt] || {};
+        out.push({id:`alt:${wi}:${ni}`, kind:'alt', wi, ni, def:false, val:n.alt, excl:r.model ? [`model:${wi}:${ni}`] : [],
+          t:`Usar ${n.alt}${nodeTag(n)}, más barato`, d:`Cuesta ${nf(2).format(pa.entrada)} / ${nf(2).format(pa.salida)} USD por millón de tokens frente a ${nf(2).format(p.entrada)} / ${nf(2).format(p.salida)}. Puede responder peor: exige una prueba de calidad con 20 casos.`, n8n:`Nodo ${n.name} → Model = ${n.alt}`, tag:'riesgo de calidad'}); }
+      if (r.cache) out.push({id:`cache:${wi}:${ni}`, kind:'cache', wi, ni, def:true,
+        t:`Activar prompt caching${nodeTag(n)}`, d:`La parte fija del prompt (unos ${tok(n.B * 0.8)} tokens) se repite en cada llamada; con caché, repetirla cuesta un 90% menos. No cambia las respuestas.`, n8n:`Nodo ${n.name} → Options → Prompt Caching = 5m`});
+      if (r.prompt) out.push({id:`prompt:${wi}:${ni}`, kind:'prompt', wi, ni, def:true, val:r.prompt,
+        t:`Acortar instrucciones y herramientas un ${r.prompt}%`, d:`Cada llamada arranca con ${tok(n.B)} tokens fijos. Condensar el System Message y las descripciones de herramientas los baja en todas las llamadas.`, n8n:`System Message del agente y descripciones de herramientas`, tag:'cambio de texto'});
+      if (r.loop) out.push({id:`loop:${wi}:${ni}`, kind:'loop', wi, ni, def:true, val:r.loop,
+        t:`Recortar lo que devuelven las herramientas un ${r.loop}%`, d:`El prompt crece dentro de cada mensaje con los resultados de herramientas. Devolver solo los campos necesarios lo frena.`, n8n:`Set / Edit Fields después de cada herramienta, o topK = 3-4`});
+      if (r.out) out.push({id:`out:${wi}:${ni}`, kind:'out', wi, ni, def:true, val:r.out,
+        t:`Respuestas más cortas, un ${r.out}% menos de salida`, d:`La salida es lo más caro por token. Un formato fijo o un límite de extensión en el prompt la acota.`, n8n:`Prompt del agente, u options.effort = low si usa razonamiento`, tag:'cambio de texto'});
+    });
+    const cacheIds = out.filter(l => l.kind === 'cache' && l.wi === wi).map(l => l.id);
+    if (w.prompt_dinamico && (cacheIds.length || llm.some(([n]) => n.cache === '5m'))) out.push({id:`stable:${wi}`, kind:'stable', wi, def:false, req:cacheIds,
+      t:`Quitar la hora del System Message${where}`, d:`Hoy el prompt incluye la fecha y hora al minuto, así que cambia en cada mensaje y el caché solo sirve dentro de un mismo mensaje. Con la fecha sola, o la hora al final del prompt, también sirve entre los mensajes de una conversación.`, n8n:`System Message: {{ $now }} con formato de día, o al final del texto`, tag:'cambio de texto'});
+    if (w.ventana && w.ventana_rec != null && w.ventana_rec < w.ventana) out.push({id:`mem:${wi}`, kind:'mem', wi, def:true, val:w.ventana_rec,
+      t:`Recordar ${w.ventana_rec} mensajes en vez de ${w.ventana}${where}`, d:`La memoria reenvía el historial en cada llamada. Solo se nota en conversaciones de varios mensajes.`, n8n:`Nodo de memoria → Context Window Length = ${w.ventana_rec}`});
+  });
+  return out.sort((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind));
 }
-const getv = path => { const [o, k] = ref(path); return o ? o[k] : ''; };
-const idOf = path => 'i-' + path.replace(/[^A-Za-z0-9_-]/g, '-');
-const num = (path, step, min, max) => `<input type="number" inputmode="decimal" id="${esc(idOf(path))}" data-k="${esc(path)}" step="${step}" min="${min ?? 0}"${max != null ? ` max="${max}"` : ''} value="${esc(getv(path))}">`;
-function modelOpts(cur) {
-  const keys = Object.keys(S.p).sort((a, b) => ((S.p[a].proveedor || '') + a).localeCompare((S.p[b].proveedor || '') + b));
-  if (cur && !S.p[cur]) keys.unshift(cur);
-  return keys.map(k => `<option value="${esc(k)}"${k === cur ? ' selected' : ''}>${esc(k)}${S.p[k] ? ` (${esc(S.p[k].entrada)} / ${esc(S.p[k].salida)})` : ' (sin precio)'}</option>`).join('');
+const LEVERS = buildLevers();
+const inScope = () => S.scope === '*' ? D.workflows.map((_, i) => i) : [+S.scope];
+const scoped = () => { const ids = new Set(inScope()); return LEVERS.filter(l => ids.has(l.wi)); };
+const isOn = l => S.lv[l.id] ?? l.def;
+const onSet = () => new Set(LEVERS.filter(isOn).map(l => l.id));
+function withLever(set, l) { const s = new Set(set); s.add(l.id); (l.excl || []).forEach(x => s.delete(x)); (l.req || []).forEach(x => s.add(x)); return s; }
+function withoutLever(set, l) { const s = new Set(set); s.delete(l.id); LEVERS.filter(x => (x.req || []).includes(l.id)).forEach(x => s.delete(x.id)); return s; }
+
+function plan(set) {
+  const P = S.w.map(st => ({win:st.win, n:st.n.map(ns => ({m:ns.m, c:ns.c, rp:0, rl:0, ro:0}))}));
+  if (!set) return P;
+  for (const l of LEVERS) {
+    if (!set.has(l.id)) continue;
+    const t = P[l.wi], nn = l.ni != null ? t.n[l.ni] : null;
+    if (l.kind === 'model' || l.kind === 'alt') nn.m = l.val;
+    else if (l.kind === 'cache') { if (nn.c === 'no') nn.c = 'mensaje'; }
+    else if (l.kind === 'stable') t.n.forEach(x => { if (x.c !== 'no') x.c = 'estable'; });
+    else if (l.kind === 'prompt') nn.rp = l.val;
+    else if (l.kind === 'loop') nn.rl = l.val;
+    else if (l.kind === 'out') nn.ro = l.val;
+    else if (l.kind === 'mem') t.win = l.val;
+  }
+  return P;
 }
-const sel = (path, opts) => `<select id="${esc(idOf(path))}" data-k="${esc(path)}">${opts}</select>`;
-const cacheSel = path => sel(path, CACHE.map(([v, l]) => `<option value="${v}"${getv(path) === v ? ' selected' : ''}>${l}</option>`).join(''));
 
-function price(m) { const p = S.p[m] || {}; const pin = +p.entrada || 0;
-  return {prov: p.proveedor, pin: pin / 1e6, pout: (+p.salida || 0) / 1e6, pr: (p.cache_lectura != null ? +p.cache_lectura : pin * 0.1) / 1e6, pw: (p.cache_escritura != null ? +p.cache_escritura : pin * 1.25) / 1e6, min: +p.min_cache || 1024}; }
-
-function calcWf(wi, sc) {
-  const w = D.workflows[wi], st = S.w[wi];
-  const M = Math.max(1, Math.round(+st.msgs || 1)), win = Math.max(0, +(sc === 'A' ? st.winA : st.winB) || 0), vol = Math.max(0, +st.vol || 0);
-  const r = {vol, M, conv:0, month:0, comp:{fijo:0, bucle:0, hist:0, salida:0, cw:0, cr:0}, perMsg:new Array(M).fill(0), nodes:[]};
+/* ---------- cálculo ---------- */
+function price(m) { const p = S.p[m] || {}, pin = +p.entrada || 0;
+  return {prov:p.proveedor, pin:pin / 1e6, pout:(+p.salida || 0) / 1e6, pr:(p.cache_lectura != null ? +p.cache_lectura : pin * 0.1) / 1e6, pw:(p.cache_escritura != null ? +p.cache_escritura : pin * 1.25) / 1e6, min:+p.min_cache || 1024}; }
+function calcWf(wi, P) {
+  const w = D.workflows[wi], st = S.w[wi], pw = P[wi];
+  const M = Math.max(1, Math.round(+st.msgs || 1)), win = Math.max(0, +pw.win || 0), vol = Math.max(0, +st.vol || 0);
+  const r = {vol, M, conv:0, month:0, comp:{fijo:0, bucle:0, hist:0, salida:0, cw:0, cr:0}, nodes:[]};
   w.nodos.forEach((n, ni) => {
-    const ns = st.n[ni], model = sc === 'A' ? ns.mA : ns.mB, p = price(model);
-    const red = f => sc === 'B' ? Math.max(0, 1 - (+ns[f] || 0) / 100) : 1;
-    const llm = n.kind === 'llm';
-    const k = Math.max(0, +ns.k || 0), B = Math.max(0, +ns.B || 0) * red('rp'), L = Math.max(0, +ns.L || 0) * red('rl'), O = llm ? Math.max(0, +ns.O || 0) * red('ro') : 0;
-    const mode = sc === 'A' ? ns.cA : ns.cB;
+    const ns = st.n[ni], pn = pw.n[ni], p = price(pn.m), llm = n.kind === 'llm';
+    const k = Math.max(0, +ns.k || 0), B = Math.max(0, +ns.B || 0) * (1 - pn.rp / 100), L = Math.max(0, +ns.L || 0) * (1 - pn.rl / 100), O = llm ? Math.max(0, +ns.O || 0) * (1 - pn.ro / 100) : 0;
     let pref = 0;
-    if (mode !== 'no' && llm && p.prov === 'anthropic') { pref = B * Math.min(100, Math.max(0, +ns.share || 0)) / 100; if (pref < p.min) pref = 0; }
-    const nc = {wi, name:n.name, model, calls:0, tin:0, tout:0, cost:0};
+    if (pn.c !== 'no' && llm && p.prov === 'anthropic') { pref = B * Math.min(100, Math.max(0, +ns.share || 0)) / 100; if (pref < p.min) pref = 0; }
+    const nc = {wi, name:n.name, model:pn.m, calls:0, tin:0, tout:0, cost:0};
     for (let t = 1; t <= M; t++) {
       const h = llm && w.ventana ? Math.min(t - 1, win) * Math.max(0, +st.hist || 0) : 0;
       let wr = 0, rd = 0;
-      if (pref) { wr = mode === 'estable' ? (t === 1 ? Math.min(1, k) : 0) : Math.min(1, k); rd = k - wr; }
+      if (pref) { wr = pn.c === 'estable' ? (t === 1 ? Math.min(1, k) : 0) : Math.min(1, k); rd = k - wr; }
       const c = {fijo:(k * B - (wr + rd) * pref) * p.pin, bucle:k * L * p.pin, hist:k * h * p.pin, salida:k * O * p.pout, cw:wr * pref * p.pw, cr:rd * pref * p.pr};
-      let s = 0;
-      for (const key in c) { r.comp[key] += c[key] * vol; s += c[key]; }
-      r.perMsg[t - 1] += s; nc.cost += s * vol; nc.calls += k * vol; nc.tin += k * (B + L + h) * vol; nc.tout += k * O * vol;
+      let s = 0; for (const key in c) { r.comp[key] += c[key] * vol; s += c[key]; }
+      r.conv += s; nc.cost += s * vol; nc.calls += k * vol; nc.tin += k * (B + L + h) * vol; nc.tout += k * O * vol;
     }
     r.nodes.push(nc);
   });
-  r.conv = r.perMsg.reduce((a, b) => a + b, 0);
   r.month = r.conv * vol;
   return r;
 }
-const inScope = () => S.scope === '*' ? D.workflows.map((_, i) => i) : [+S.scope];
-function calc(sc) {
-  const t = {month:0, conv:0, vol:0, comp:{fijo:0, bucle:0, hist:0, salida:0, cw:0, cr:0}, nodes:[], wf:[]};
-  for (const wi of inScope()) { const r = calcWf(wi, sc); t.wf.push(r); t.month += r.month; t.vol += r.vol; for (const k in t.comp) t.comp[k] += r.comp[k]; t.nodes.push(...r.nodes); }
-  t.conv = t.vol ? t.month / t.vol : 0;
+function calc(P) {
+  const t = {month:0, vol:0, comp:{fijo:0, bucle:0, hist:0, salida:0, cw:0, cr:0}, nodes:[]};
+  for (const wi of inScope()) { const r = calcWf(wi, P); t.month += r.month; t.vol += r.vol; for (const k in t.comp) t.comp[k] += r.comp[k]; t.nodes.push(...r.nodes); }
+  t.unit = t.vol ? t.month / t.vol : 0;
   return t;
 }
-function focusWf() { const ids = inScope(); if (ids.length === 1) return ids[0]; let best = ids[0], bv = -1; for (const i of ids) { const m = calcWf(i, 'A').month; if (m > bv) { bv = m; best = i; } } return best; }
+function project(A, B) {
+  const g = (+S.crec || 0) / 100, inv = Math.max(0, +S.horas || 0) * Math.max(0, +S.tarifa || 0), rows = [];
+  let ca = 0, cb = 0, cs = 0, pay = null;
+  for (let m = 1; m <= 12; m++) { const f = (1 + g) ** (m - 1), a = A.month * f, b = B.month * f, s = a - b;
+    if (pay === null && s > 0 && cs + s >= inv) pay = m - 1 + (inv - cs) / s;
+    ca += a; cb += b; cs += s; rows.push({m, a, b, s, cs}); }
+  return {rows, ca, cb, cs, inv, pay, roi: inv ? (cs - inv) / inv : null};
+}
+
+/* ---------- render ---------- */
+const $ = id => document.getElementById(id);
+const set = (id, t) => { $(id).textContent = t; };
+const getv = path => { const [o, k] = ref(path); return o ? o[k] : ''; };
+function ref(path) { const a = path.split('|');
+  if (a[0] === 'g') return [S, a[1]]; if (a[0] === 'w') return [S.w[+a[1]], a[2]]; if (a[0] === 'n') return [S.w[+a[1]].n[+a[2]], a[3]]; if (a[0] === 'p') return [S.p[a[1]], a[2]]; return [null]; }
+const idOf = path => 'i-' + path.replace(/[^A-Za-z0-9_-]/g, '-');
+const num = (path, step, min, max) => `<input type="number" inputmode="decimal" id="${esc(idOf(path))}" data-k="${esc(path)}" step="${step}" min="${min ?? 0}"${max != null ? ` max="${max}"` : ''} value="${esc(getv(path))}">`;
+const scopeName = () => S.scope === '*' ? 'La instancia' : D.workflows[+S.scope].name;
+const unitName = () => S.scope !== '*' && isChat(D.workflows[+S.scope]) ? 'conversación' : 'ejecución';
 
 function renderControls() {
-  document.getElementById('scope').innerHTML = (D.workflows.length > 1 ? `<option value="*">Todos los workflows (${D.workflows.length})</option>` : '') +
-    D.workflows.map((w, i) => `<option value="${i}">${esc(w.name)}</option>`).join('');
-  document.getElementById('scope').value = S.scope;
-  const vc = document.getElementById('volctl');
-  if (S.scope === '*') { vc.innerHTML = '<p class="lede">Ajusta el volumen de cada workflow en la sección de tokens.</p>'; }
-  else {
-    const i = +S.scope, w = D.workflows[i], chat = isChat(w);
-    vc.innerHTML = `<label class="f"><span>${chat ? 'Conversaciones al mes' : 'Ejecuciones al mes'}</span>${num(`w|${i}|vol`, 1, 0)}</label>` +
-      (chat ? `<label class="f"><span>Mensajes por conversación</span>${num(`w|${i}|msgs`, 1, 1, 200)}</label><div class="row chips" style="margin:-4px 0 14px">${[1, 3, 5, 8, 12].map(m => `<button type="button" data-msgs="${m}" aria-pressed="${+S.w[i].msgs === m}">${m}</button>`).join('')}</div>` : '');
-  }
-  document.getElementById('i-g-tc').value = S.tc;
-  for (const k of ['horas', 'tarifa', 'meses']) document.getElementById('i-g-' + k).value = S[k];
+  $('scope-wrap').style.display = D.workflows.length > 1 ? '' : 'none';
+  $('scope').innerHTML = (D.workflows.length > 1 ? `<option value="*">Todos los workflows (${D.workflows.length})</option>` : '') + D.workflows.map((w, i) => `<option value="${i}">${esc(w.name)}</option>`).join('');
+  $('scope').value = S.scope;
+  if (S.scope === '*') $('volctl').innerHTML = '<p class="f">El volumen de cada workflow se ajusta en el detalle técnico, al final.</p>';
+  else { const i = +S.scope, chat = isChat(D.workflows[i]);
+    $('volctl').innerHTML = `<div class="${chat ? 'pair' : ''}"><label class="f"><span>${chat ? 'Conversaciones al mes' : 'Ejecuciones al mes'}</span>${num(`w|${i}|vol`, 1, 0)}</label>` +
+      (chat ? `<label class="f"><span>Mensajes por conversación</span>${num(`w|${i}|msgs`, 1, 1, 200)}</label>` : '') + '</div>'; }
+  for (const k of ['tc', 'horas', 'tarifa', 'crec']) $('i-' + k).value = S[k];
 }
 function renderParams() {
-  document.getElementById('params').innerHTML = inScope().map(wi => {
+  $('params').innerHTML = inScope().map(wi => {
     const w = D.workflows[wi], chat = isChat(w);
     const vars = `<label class="f"><span>${chat ? 'Conversaciones al mes' : 'Ejecuciones al mes'}</span>${num(`w|${wi}|vol`, 1, 0)}</label>` +
       (chat ? `<label class="f"><span>Mensajes por conversación</span>${num(`w|${wi}|msgs`, 1, 1, 200)}</label>` : '') +
-      (w.ventana ? `<label class="f"><span>Historial por mensaje (tokens)</span>${num(`w|${wi}|hist`, 10, 0)}</label><label class="f"><span>Ventana de memoria actual</span>${num(`w|${wi}|winA`, 1, 0)}</label><label class="f"><span>Ventana propuesta</span>${num(`w|${wi}|winB`, 1, 0)}</label>` : '');
-    const nodes = w.nodos.map((n, ni) => {
-      const P = f => `n|${wi}|${ni}|${f}`, llm = n.kind === 'llm', anth = (S.p[S.w[wi].n[ni].mA] || {}).proveedor === 'anthropic' || n.provider === 'anthropic';
-      const meta = [llm ? 'modelo de lenguaje' : 'embeddings', n.max_tokens ? `max_tokens ${n.max_tokens}` : '', llm ? `p95 de salida ${tok(n.p95_out)}` : '', n.gateway ? 'vía créditos de n8n' : ''].filter(Boolean).join(', ');
-      const red = (f, base) => `<div class="pct">${num(P(f), 5, 0, 100)}<span>% menos</span></div><span class="hint" data-h="${esc(P(base))}"></span>`;
-      const rows = [
-        ['Modelo', sel(P('mA'), modelOpts(S.w[wi].n[ni].mA)), sel(P('mB'), modelOpts(S.w[wi].n[ni].mB)), 'mB'],
-        ['Llamadas por mensaje', num(P('k'), 0.1, 0), `<span class="hint" data-h="${esc(P('k'))}"></span>`, ''],
-        [llm ? 'Prompt fijo por llamada (tokens)' : 'Tokens por llamada', num(P('B'), 10, 0), red('rp', 'B'), 'rp']];
-      if (llm) rows.push(['Contexto del bucle por llamada', num(P('L'), 10, 0), red('rl', 'L'), 'rl'], ['Salida por llamada', num(P('O'), 10, 0), red('ro', 'O'), 'ro']);
-      if (llm && anth) rows.push(['Prompt caching', cacheSel(P('cA')), cacheSel(P('cB')), 'cB'], ['Parte estable del prompt fijo (%)', num(P('share'), 5, 0, 100), `<span class="hint" data-h="${esc(P('share'))}"></span>`, '']);
-      return `<div class="node"><h4>${esc(n.name)}</h4><p class="src">${esc(meta)}</p><div class="scroll"><table class="t ptable"><thead><tr><th>Parámetro</th><th>Actual</th><th>Propuesto</th></tr></thead><tbody>` +
-        rows.map(([l, a, b, f]) => `<tr><td>${l}</td><td>${a}</td><td${f ? ` data-c="${esc(P(f))}"` : ''}>${b}</td></tr>`).join('') + '</tbody></table></div></div>';
-    }).join('');
-    return `<div class="wfblock"><h3 style="margin-top:6px">${esc(w.name)}</h3><p class="src">Volumen del análisis: ${esc(w.fuente)}. Muestra: ${w.muestra} ejecuciones, ${w.muestra_ia} con llamadas al modelo${w.errores ? `, ${w.errores} con error` : ''}.</p><div class="wfvars">${vars}</div>${nodes}</div>`;
+      (w.ventana ? `<label class="f"><span>Tokens por mensaje del historial</span>${num(`w|${wi}|hist`, 10, 0)}</label><label class="f"><span>Ventana de memoria hoy</span>${num(`w|${wi}|win`, 1, 0)}</label>` : '');
+    const rows = w.nodos.map((n, ni) => { const P = f => `n|${wi}|${ni}|${f}`, llm = n.kind === 'llm';
+      const opts = Object.keys(S.p).sort().map(k => `<option value="${esc(k)}"${k === S.w[wi].n[ni].m ? ' selected' : ''}>${esc(k)}</option>`).join('');
+      return `<tr><td>${esc(n.name)}</td><td><select id="${esc(idOf(P('m')))}" data-k="${esc(P('m'))}" aria-label="Modelo de ${esc(n.name)}">${opts}</select></td><td>${num(P('k'), 0.1, 0)}</td><td>${num(P('B'), 10, 0)}</td><td>${llm ? num(P('L'), 10, 0) : '–'}</td><td>${llm ? num(P('O'), 10, 0) : '–'}</td></tr>`; }).join('');
+    return `<h3>${esc(w.name)}</h3><p class="lede" style="font-size:14px">Muestra: ${w.muestra} ejecuciones, ${w.muestra_ia} con llamadas al modelo. Volumen del análisis: ${esc(w.fuente)}.</p>
+      <div class="pair" style="grid-template-columns:repeat(auto-fit,minmax(11em,1fr))">${vars}</div>
+      <div class="scroll"><table class="pt"><thead><tr><th>Nodo</th><th>Modelo hoy</th><th>Llamadas por mensaje</th><th>Prompt fijo (tokens)</th><th>Bucle (tokens)</th><th>Salida (tokens)</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   }).join('');
 }
 function renderPrices() {
-  const used = new Set(D.en_uso);
-  S.w.forEach(w => w.n.forEach(n => { used.add(n.mA); used.add(n.mB); }));
-  const rows = [...used].filter(m => S.p[m]).sort();
-  document.getElementById('prices').innerHTML = '<thead><tr><th>Modelo</th><th>Proveedor</th><th>Entrada</th><th>Salida</th><th>Caché lectura</th><th>Caché escritura</th></tr></thead><tbody>' +
-    rows.map(m => `<tr><td>${esc(m)}${S.p[m].verificado ? '' : '<span class="tag">sin verificar</span>'}</td><td>${esc(S.p[m].proveedor || '')}</td>` +
+  const used = new Set(D.en_uso); S.w.forEach(w => w.n.forEach(n => used.add(n.m))); LEVERS.forEach(l => l.val && typeof l.val === 'string' && used.add(l.val));
+  $('prices').innerHTML = '<thead><tr><th>Modelo</th><th>Entrada</th><th>Salida</th><th>Caché lectura</th><th>Caché escritura</th></tr></thead><tbody>' +
+    [...used].filter(m => S.p[m]).sort().map(m => `<tr><td>${esc(m)}${S.p[m].verificado ? '' : '<span class="tag">sin verificar</span>'}</td>` +
       ['entrada', 'salida', 'cache_lectura', 'cache_escritura'].map(f => `<td>${S.p[m][f] == null ? '–' : num(`p|${m}|${f}`, 0.01, 0)}</td>`).join('') + '</tr>').join('') + '</tbody>';
 }
-function renderOpps() {
-  const ids = new Set(inScope().map(i => D.workflows[i].id));
-  const list = D.oportunidades.filter(o => ids.has(o.workflow_id));
-  document.getElementById('opps').innerHTML = list.length ? list.map(o => `<div class="opp"><div><b>${esc(o.categoria)}</b><span class="tag">${esc(o.prioridad)}</span><div class="m">${esc(o.workflow)}, nodo ${esc(o.nodo)}</div><div>${esc(o.hallazgo)}</div><div class="m">Cambio: ${esc(o.cambio)}</div></div><div class="a">${o.ahorro_incremental_usd_mes > 0 ? usd(o.ahorro_incremental_usd_mes) + '/mes' : 'sin ahorro directo'}</div></div>`).join('') : '<p class="lede">No se detectaron oportunidades en este alcance.</p>';
+function renderLevers() {
+  const ls = scoped();
+  $('levers').innerHTML = ls.length ? ls.map(l => `<li><label class="lever" data-l="${esc(l.id)}"><input type="checkbox" role="switch" data-lv="${esc(l.id)}"${isOn(l) ? ' checked' : ''}>` +
+    `<div><div class="t">${esc(l.t)}${l.tag ? `<span class="tag">${esc(l.tag)}</span>` : ''}</div><div class="d">${esc(l.d)}</div><div class="n8n">En n8n: <code>${esc(l.n8n)}</code></div></div><div class="a" data-a="${esc(l.id)}"></div></label></li>`).join('')
+    : '<li class="lede">El análisis no encontró cambios con ahorro para este alcance.</li>';
 }
 
+const charts = {};
+function chart(id, draw) { const el = $(id), s = el.querySelector('svg'); charts[id] = () => draw(s, el.clientWidth, el.clientHeight); const ro = new ResizeObserver(() => charts[id]()); ro.observe(el); }
 function niceMax(v) { if (!(v > 0)) return 1; const e = 10 ** Math.floor(Math.log10(v)), f = v / e; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * e; }
 const tickFmt = v => v === 0 ? '0' : '$' + nf(v < 0.01 ? 4 : v < 1 ? 3 : v < 100 ? 2 : 0).format(v);
-function axisY(W, H, m, max) { let s = ''; for (let i = 0; i <= 4; i++) { const v = max * i / 4, y = H - m.b - (H - m.t - m.b) * i / 4; s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${m.l - 6}" y="${y + 4}" text-anchor="end">${tickFmt(v)}</text>`; } return s; }
-const figs = {};
-function fig(id, draw) { const el = document.getElementById(id), s = el.querySelector('svg'); figs[id] = () => draw(s, el.clientWidth, el.clientHeight); const ro = new ResizeObserver(() => figs[id]()); ro.observe(el); }
+function axisY(W, H, m, max) { let s = ''; for (let i = 0; i <= 4; i++) { const v = max * i / 4, y = H - m.b - (H - m.t - m.b) * i / 4; s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${m.l - 8}" y="${y + 4}" text-anchor="end">${tickFmt(v)}</text>`; } return s; }
 
-let R = {A:null, B:null};
-fig('fig-msg', (s, W, H) => {
-  const wi = focusWf(), a = calcWf(wi, 'A').perMsg, b = calcWf(wi, 'B').perMsg, M = a.length;
-  const m = {l:70, r:10, t:14, b:30}, max = niceMax(Math.max(...a, ...b));
-  const gw = (W - m.l - m.r) / M, bw = Math.max(2, Math.min(28, gw * 0.36)), sy = v => (H - m.t - m.b) * v / max;
-  let g = axisY(W, H, m, max);
-  for (let i = 0; i < M; i++) {
-    const x = m.l + gw * i + gw / 2;
-    g += `<rect x="${x - bw - 1}" y="${H - m.b - sy(a[i])}" width="${bw}" height="${sy(a[i])}" fill="var(--ink)"/><rect x="${x + 1}" y="${H - m.b - sy(b[i])}" width="${bw}" height="${sy(b[i])}" fill="var(--red)"/>`;
-    if (M <= 12 || i % Math.ceil(M / 12) === 0) g += `<text x="${x}" y="${H - 10}" text-anchor="middle">${i + 1}</text>`;
-  }
+let PR = null;
+chart('ch-pay', (s, W, H) => {
+  if (!PR) return;
+  const m = {l:64, r:16, t:20, b:30}, max = niceMax(Math.max(PR.inv, PR.cs, 1e-6) * 1.08);
+  const sx = i => m.l + (W - m.l - m.r) * i / 12, sy = v => H - m.b - (H - m.t - m.b) * Math.max(0, v) / max;
+  let g = axisY(W, H, m, max), area = `M${sx(0)} ${sy(0)}`;
+  PR.rows.forEach(r => { area += ` L${sx(r.m)} ${sy(r.cs)}`; if (W >= 520 || r.m % 2 === 0) g += `<text x="${sx(r.m)}" y="${H - 8}" text-anchor="middle">${r.m}</text>`; });
+  g += `<text x="${m.l}" y="${H - 8}" text-anchor="middle">0</text>`;
+  g += `<path d="${area} L${sx(12)} ${sy(0)} Z" fill="var(--acc)" opacity=".16"/><path d="${area}" fill="none" stroke="var(--acc)" stroke-width="3"/>`;
+  if (PR.inv > 0) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${sy(PR.inv)}" y2="${sy(PR.inv)}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="6 5"/><text x="${m.l + 6}" y="${sy(PR.inv) - 8}">Inversión ${usd(PR.inv)}</text>`;
+  if (PR.pay !== null && PR.inv > 0) g += `<circle cx="${sx(PR.pay)}" cy="${sy(PR.inv)}" r="6" fill="var(--acc)"/>`;
+  g += `<text x="${W - m.r}" y="${Math.max(m.t + 12, sy(PR.cs) - 10)}" text-anchor="end" style="fill:var(--acc);font-weight:600">${usd(PR.cs)} ahorrados</text>`;
   s.innerHTML = g;
 });
-fig('fig-calls', (s, W, H) => {
-  const wi = focusWf(), w = D.workflows[wi], st = S.w[wi];
-  const calls = [];
-  w.nodos.forEach((n, ni) => { if (n.kind !== 'llm') return; const p = price(st.n[ni].mA), base = Math.min(+st.n[ni].B || n.B, Infinity);
+chart('ch-calls', (s, W, H) => {
+  const wi = inScope()[0], w = D.workflows[wi], st = S.w[wi], calls = [];
+  w.nodos.forEach((n, ni) => { if (n.kind !== 'llm') return; const p = price(st.n[ni].m), base = +st.n[ni].B || n.B;
     n.llamadas.forEach(c => { const b = Math.min(c.inp, base); calls.push({e:c.e, f:b * p.pin, x:Math.max(0, c.inp - b) * p.pin, o:c.out * p.pout}); }); });
-  const list = calls.slice(0, 60);
-  const m = {l:70, r:10, t:14, b:30};
+  const list = calls.slice(0, 60), m = {l:64, r:10, t:14, b:30};
+  set('h-calls', `Cada llamada de la muestra${D.workflows.length > 1 ? ` (${w.name})` : ''}, a precios de hoy`);
   if (!list.length) { s.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">Sin llamadas a modelos de lenguaje en la muestra</text>`; return; }
-  const max = niceMax(Math.max(...list.map(c => c.f + c.x + c.o)));
-  const groups = []; list.forEach((c, i) => { if (!i || c.e !== list[i - 1].e) groups.push(i); });
-  const gap = 8, slot = (W - m.l - m.r - gap * (groups.length - 1)) / list.length, bw = Math.max(2, Math.min(26, slot * 0.8)), sy = v => (H - m.t - m.b) * v / max;
-  let g = axisY(W, H, m, max), x = m.l, last = null, gi = 0;
+  const max = niceMax(Math.max(...list.map(c => c.f + c.x + c.o))), ng = new Set(list.map(c => c.e)).size, gap = 10;
+  const slot = (W - m.l - m.r - gap * (ng - 1)) / list.length, bw = Math.max(2, Math.min(26, slot * .78)), sy = v => (H - m.t - m.b) * v / max;
+  let g = axisY(W, H, m, max), x = m.l, last = null, start = m.l;
+  const label = (x0, x1, e) => { if (x1 - x0 >= 30) g += `<text x="${(x0 + x1) / 2}" y="${H - 8}" text-anchor="middle">${x1 - x0 >= 44 ? 'Ej. ' : ''}${esc(e)}</text>`; };
   list.forEach((c, i) => {
-    if (i && c.e !== last) x += gap;
-    if (c.e !== last) { const n = (groups[gi + 1] ?? list.length) - groups[gi]; if (slot * n >= 34 || W > 520) g += `<text x="${x + slot * n / 2}" y="${H - 10}" text-anchor="middle">${slot * n >= 40 ? 'Ej. ' : ''}${esc(c.e)}</text>`; gi++; }
+    if (i && c.e !== last) { label(start, x, last); x += gap; start = x; }
     let y = H - m.b;
     for (const [v, col] of [[c.f, 'var(--c-fijo)'], [c.x, 'var(--c-bucle)'], [c.o, 'var(--c-salida)']]) { const h = sy(v); y -= h; g += `<rect x="${x + (slot - bw) / 2}" y="${y}" width="${bw}" height="${h}" fill="${col}"/>`; }
     x += slot; last = c.e;
   });
-  s.innerHTML = g;
-  document.getElementById('calls-note').textContent = `${calls.length} llamadas de ${w.name} agrupadas por ejecución${calls.length > 60 ? '; se muestran las primeras 60' : ''}. El prompt fijo es el menor prompt medido; lo que pasa de ahí lo agregan los resultados de herramientas dentro de la ejecución.`;
-});
-fig('fig-pay', (s, W, H) => {
-  const inv = (+S.horas || 0) * (+S.tarifa || 0), sv = R.A && R.B ? R.A.month - R.B.month : 0, n = Math.max(1, Math.round(+S.meses || 12));
-  const m = {l:70, r:16, t:16, b:30}, max = niceMax(Math.max(inv, sv * n, 1e-9) * 1.05), sx = i => m.l + (W - m.l - m.r) * i / n, sy = v => H - m.b - (H - m.t - m.b) * v / max;
-  let g = axisY(W, H, m, max), d = '';
-  for (let i = 0; i <= n; i++) { d += (i ? 'L' : 'M') + sx(i) + ' ' + sy(sv * i); if (n <= 24 || i % Math.ceil(n / 12) === 0) g += `<text x="${sx(i)}" y="${H - 10}" text-anchor="middle">${i}</text>`; }
-  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${sy(inv)}" y2="${sy(inv)}" stroke="currentColor" stroke-dasharray="6 5" stroke-width="2"/><text x="${W - m.r}" y="${sy(inv) - 8}" text-anchor="end">Inversión ${usd(inv)}</text>`;
-  g += `<path d="${d}" fill="none" stroke="var(--red)" stroke-width="4"/>`;
-  if (sv > 0 && inv / sv <= n) { const pm = inv / sv; g += `<circle cx="${sx(pm)}" cy="${sy(inv)}" r="7" fill="var(--red)"/><text x="${Math.min(sx(pm) + 12, W - 150)}" y="${sy(inv) + 22}">Recupero: ${nf(1).format(pm)} meses</text>`; }
-  s.style.color = getComputedStyle(document.getElementById('caso')).color;
+  label(start, x, last);
   s.innerHTML = g;
 });
 
-const payTxt = m => !isFinite(m) ? 'sin ahorro' : m > 120 ? 'más de 10 años' : nf(1).format(m) + ' meses';
-function scopeName() { return S.scope === '*' ? 'La instancia' : D.workflows[+S.scope].name; }
-function changes() {
-  const out = [];
-  inScope().forEach(wi => { const w = D.workflows[wi], st = S.w[wi];
-    if (w.ventana && +st.winB !== +st.winA) out.push(`${w.name}: ventana de memoria ${st.winA} → ${st.winB}`);
-    w.nodos.forEach((n, ni) => { const ns = st.n[ni], p = `${w.name} / ${n.name}: `;
-      if (ns.mB !== ns.mA) out.push(p + `modelo ${ns.mA} → ${ns.mB}`);
-      if (ns.cB !== ns.cA) out.push(p + `prompt caching ${CACHE.find(c => c[0] === ns.cA)[1].toLowerCase()} → ${CACHE.find(c => c[0] === ns.cB)[1].toLowerCase()}`);
-      if (+ns.rp) out.push(p + `prompt fijo −${ns.rp}%`); if (+ns.rl) out.push(p + `contexto del bucle −${ns.rl}%`); if (+ns.ro) out.push(p + `salida −${ns.ro}%`); }); });
-  return out;
-}
-function renderResults() {
-  const A = calc('A'), B = calc('B'); R = {A, B};
-  const tc = +S.tc || 0, sv = A.month - B.month, pct = A.month ? sv / A.month : 0, single = S.scope !== '*';
-  const unit = single && isChat(D.workflows[+S.scope]) ? 'conversación' : 'ejecución';
-  document.getElementById('h1').textContent = `${scopeName()} cuesta ${usd(A.month)} al mes; con los cambios propuestos, ${usd(B.month)}`;
-  const set = (id, t) => { document.getElementById(id).textContent = t; };
-  set('k-a', usd(A.month)); set('k-b', usd(B.month)); set('k-s', usd(sv));
-  set('k-a2', `${pen(A.month * tc)} · ${usd(A.month * 12)} al año`);
-  set('k-b2', single ? `${pen(B.month * tc)} · ${usd(B.conv)} por ${unit}` : `${pen(B.month * tc)} · ${usd(B.month * 12)} al año`);
-  set('k-s2', `${nf(0).format(pct * 100)}% · ${pen(sv * tc)} · ${usd(sv * 12)} al año`);
-  set('s-a', usd(A.month)); set('s-b', usd(B.month)); set('s-s', `${usd(sv)} (${nf(0).format(pct * 100)}%)`);
+function render() {
+  const on = onSet(), A = calc(plan(null)), B = calc(plan(on)), tc = +S.tc || 0, sv = A.month - B.month;
+  PR = project(A, B);
+  const single = S.scope !== '*', unit = unitName();
+  /* encabezado */
+  const nOn = scoped().filter(isOn).length;
+  $('h1').textContent = sv > 0.0005 ? `${scopeName()} cuesta ${usd(A.month)} al mes y puede bajar a ${usd(B.month)}` : `${scopeName()} cuesta ${usd(A.month)} al mes`;
+  $('dek').innerHTML = sv > 0.0005
+    ? `Con ${nOn} ${nOn === 1 ? 'cambio' : 'cambios'} se ahorran <b>${esc(usd(PR.cs))}</b> en 12 meses (${esc(pen(PR.cs * tc))}), un ${esc(pct(sv / A.month))} del gasto.` + (PR.inv > 0 ? ` La inversión de ${esc(usd(PR.inv))} ${PR.pay !== null ? `se recupera en ${esc(nf(1).format(PR.pay))} meses.` : 'no se recupera en 12 meses.'}` : '')
+    : 'Prende algún cambio abajo para ver cuánto se puede ahorrar.';
+  /* cifras */
+  set('v-a', usd(A.month)); set('v-a2', `al mes · ${pen(A.month * tc)} · ${usd(A.unit)} por ${unit}`);
+  set('v-b', usd(B.month)); set('v-b2', `al mes · ${pen(B.month * tc)} · ${usd(B.unit)} por ${unit}`);
+  set('v-s', usd(PR.cs)); set('v-s2', `${pen(PR.cs * tc)} · ${pct(A.month ? sv / A.month : 0)} menos cada mes`);
+  set('s-a', usd(A.month)); set('s-b', usd(B.month)); set('s-s', usd(PR.cs));
   const mx = Math.max(A.month, B.month) || 1;
-  document.getElementById('bars').innerHTML = [['Actual', A], ['Propuesto', B]].map(([l, r]) => `<div class="bar"><span>${l}</span><div class="track" role="img" aria-label="${l}: ${usd(r.month)}">` +
+  $('bars').innerHTML = [['Hoy', A], ['Con los cambios', B]].map(([l, r]) => `<div class="bar"><span>${l}</span><div class="track" role="img" aria-label="${l}: ${usd(r.month)} al mes">` +
     COMP.map(([k]) => `<i style="width:${(r.comp[k] / mx * 100).toFixed(3)}%;background:var(--c-${k})"></i>`).join('') + `</div><b>${usd(r.month)}</b></div>`).join('');
-  document.getElementById('comp').innerHTML = '<thead><tr><th>Componente, al mes</th><th>Actual</th><th>Propuesto</th><th>Diferencia</th></tr></thead><tbody>' +
-    COMP.filter(([k]) => A.comp[k] > 1e-9 || B.comp[k] > 1e-9).map(([k, l]) => `<tr><td><i class="sw" style="background:var(--c-${k})"></i>${l}</td><td>${usd(A.comp[k])}</td><td>${usd(B.comp[k])}</td><td>${usd(B.comp[k] - A.comp[k])}</td></tr>`).join('') + '</tbody>';
+  $('legend').innerHTML = COMP.filter(([k]) => A.comp[k] > 1e-9 || B.comp[k] > 1e-9).map(([k]) => `<li><i class="sw" style="background:var(--c-${k})"></i>${SHORT[k]}</li>`).join('');
+  /* hoy */
+  const tot = A.month || 1, facts = [];
+  const top = COMP.map(([k, l]) => [k, l, A.comp[k]]).sort((a, b) => b[2] - a[2]);
+  const big = A.nodes.slice().sort((a, b) => b.cost - a.cost)[0];
+  if (big) { const wi = big.wi, ni = D.workflows[wi].nodos.findIndex(n => n.name === big.name), ns = S.w[wi].n[ni];
+    facts.push(`Cada ${unit === 'conversación' ? 'mensaje del cliente' : 'ejecución'} hace <b>${esc(nf(1).format(+ns.k))} llamadas</b> a ${esc(big.model)}. Cada llamada envía unos <b>${esc(tok(+ns.B + +ns.L))} tokens</b> y recibe unos <b>${esc(tok(+ns.O))}</b>.`); }
+  if (top[0] && top[0][2] > 0) facts.push(`El <b>${esc(pct(top[0][2] / tot))}</b> del costo es ${esc(top[0][1].charAt(0).toLowerCase() + top[0][1].slice(1))}${top[0][0] === 'fijo' ? ': se reenvía completo en cada llamada.' : '.'}`);
+  if (A.comp.salida > 0 && big) { const pb = price(big.model); facts.push(`La salida es <b>${esc(pct(A.comp.salida / tot))}</b> del gasto: son pocos tokens, pero cada uno cuesta ${esc(nf(0).format(pb.pout / (pb.pin || 1)))} veces más que uno de entrada.`); }
+  if (single) { const st = S.w[+S.scope], w = D.workflows[+S.scope];
+    if (w.ventana) facts.push(+st.msgs > 1 ? `Con ${st.msgs} mensajes por conversación, el historial suma <b>${esc(pct(A.comp.hist / tot))}</b>: cada mensaje reenvía hasta ${st.win} mensajes previos.` : `El análisis supone 1 mensaje por conversación. Sube los mensajes en Supuestos: la memoria guarda ${st.win} mensajes y encarece las conversaciones largas.`);
+    const gw = w.nodos.some(n => n.gateway); if (gw) facts.push('Las llamadas pasan por los créditos de n8n: estas cifras son el costo equivalente de la API directa.'); }
+  $('facts').innerHTML = facts.map(f => `<li>${f}</li>`).join('');
+  $('comp').innerHTML = '<thead><tr><th>Al mes</th><th>Hoy</th><th>Con cambios</th></tr></thead><tbody>' +
+    COMP.filter(([k]) => A.comp[k] > 1e-9 || B.comp[k] > 1e-9).map(([k, l]) => `<tr><td><i class="sw" style="background:var(--c-${k})"></i>${l}</td><td class="num">${usd(A.comp[k])}</td><td class="num">${usd(B.comp[k])}</td></tr>`).join('') +
+    `<tr><td><b>Total</b></td><td class="num"><b>${usd(A.month)}</b></td><td class="num"><b>${usd(B.month)}</b></td></tr></tbody>`;
+  /* palancas */
+  for (const l of scoped()) {
+    const el = document.querySelector(`[data-a="${CSS.escape(l.id)}"]`), row = document.querySelector(`[data-l="${CSS.escape(l.id)}"]`), cb = row && row.querySelector('input');
+    if (!el) continue;
+    const active = on.has(l.id);
+    const d = active ? calc(plan(withoutLever(on, l))).month - B.month : B.month - calc(plan(withLever(on, l))).month;
+    row.classList.toggle('on', active); row.classList.toggle('off', !active); if (cb) cb.checked = active;
+    el.innerHTML = Math.abs(d) < 0.005 ? `<span>${active ? 'sin efecto' : 'USD 0'}</span><small>${(l.kind === 'mem' || l.kind === 'stable') && +S.w[l.wi].msgs <= 1 ? 'se nota con más de 1 mensaje' : 'con estos supuestos'}</small>`
+      : `${d > 0 ? '−' : '+'}${esc(usd(Math.abs(d)))}<small>${active ? 'al mes' : 'al mes si lo prendes'}</small>`;
+  }
+  $('ltotal').innerHTML = `<span>Ahorro con los cambios prendidos</span><b class="acc">${esc(usd(sv))} al mes · ${esc(pct(A.month ? sv / A.month : 0))}</b>`;
+  /* caso de valor */
+  $('vlede').textContent = `${usd(A.month)} al mes hoy frente a ${usd(B.month)} con los cambios, ${(+S.crec || 0) ? `con el volumen creciendo ${S.crec}% al mes` : 'con el volumen constante'}. Ajusta la inversión y el crecimiento a la derecha.`;
+  const vk = [['Gasto en 12 meses hoy', usd(PR.ca), ''], ['Con los cambios', usd(PR.cb), 'acc'], ['Ahorro en 12 meses', usd(PR.cs), 'acc'],
+    ['Recupero de la inversión', PR.inv <= 0 ? 'inmediato' : PR.pay !== null ? nf(1).format(PR.pay) + ' meses' : 'más de 12 meses', ''],
+    ['Inversión', usd(PR.inv), ''], ['ROI a 12 meses', PR.roi === null ? '–' : pct(PR.roi), ''], ['Ahorro en soles', pen(PR.cs * tc), ''], [`Costo por ${unit}`, `${usd(A.unit)} → ${usd(B.unit)}`, '']];
+  $('vk').innerHTML = vk.map(([l, v, c]) => `<div><div class="l">${l}</div><div class="fig ${c}">${esc(v)}</div></div>`).join('');
+  $('months').innerHTML = '<thead><tr><th>Mes</th><th>Hoy</th><th>Con cambios</th><th>Ahorro</th><th>Acumulado</th></tr></thead><tbody>' +
+    PR.rows.map(r => `<tr><td>${r.m}</td><td class="num">${usd(r.a)}</td><td class="num">${usd(r.b)}</td><td class="num">${usd(r.s)}</td><td class="num">${usd(r.cs)}</td></tr>`).join('') + '</tbody>';
+  /* detalle */
   const multi = !single;
-  document.getElementById('tbl').innerHTML = `<thead><tr>${multi ? '<th>Workflow</th>' : ''}<th>Nodo</th><th>Modelo</th><th>Llamadas</th><th>Entrada (tok)</th><th>Salida (tok)</th><th>Actual</th><th>Propuesto</th><th>Ahorro</th></tr></thead><tbody>` +
-    A.nodes.map((a, i) => { const b = B.nodes[i]; return `<tr>${multi ? `<td>${esc(D.workflows[a.wi].name)}</td>` : ''}${multi ? `<td>${esc(a.name)}</td>` : `<td>${esc(a.name)}</td>`}<td>${esc(a.model)}${b.model !== a.model ? ` → ${esc(b.model)}` : ''}</td><td class="num">${tok(a.calls)}</td><td class="num">${tok(a.tin)}${Math.round(b.tin) !== Math.round(a.tin) ? ` → ${tok(b.tin)}` : ''}</td><td class="num">${tok(a.tout)}${Math.round(b.tout) !== Math.round(a.tout) ? ` → ${tok(b.tout)}` : ''}</td><td class="num">${usd(a.cost)}</td><td class="num">${usd(b.cost)}</td><td class="num">${usd(a.cost - b.cost)}</td></tr>`; }).join('') +
-    `<tr><td colspan="${multi ? 6 : 5}"><b>Total</b></td><td class="num"><b>${usd(A.month)}</b></td><td class="num"><b>${usd(B.month)}</b></td><td class="num"><b>${usd(sv)}</b></td></tr></tbody>`;
-  const fw = focusWf(), fwN = D.workflows[fw].name, M = Math.max(1, Math.round(+S.w[fw].msgs || 1));
-  set('h-msg', `Costo de cada mensaje de una conversación${multi ? ` (${fwN})` : ''}`);
-  set('h-calls', `Cada llamada de la muestra${multi ? ` (${fwN})` : ''}`);
-  set('msg-note', D.workflows[fw].ventana ? (M === 1 ? 'Con 1 mensaje por conversación no hay historial. Sube los mensajes para ver cómo la memoria encarece cada mensaje.' : `Cada mensaje re-envía hasta ${S.w[fw].winA} mensajes previos (actual) o ${S.w[fw].winB} (propuesto), de ${tok(+S.w[fw].hist || 0)} tokens cada uno.`) : 'Este workflow no tiene memoria: cada mensaje cuesta lo mismo.');
-  const inv = (+S.horas || 0) * (+S.tarifa || 0), n = Math.max(1, Math.round(+S.meses || 12)), pay = sv > 0 ? inv / sv : Infinity, roi = inv ? (sv * n - inv) / inv : 0;
-  document.getElementById('vk').innerHTML = [['Ahorro al mes', usd(sv)], [`Ahorro en ${n} meses`, usd(sv * n)], ['Inversión', usd(inv)], ['Recupero', payTxt(pay)], [`ROI a ${n} meses`, inv ? nf(0).format(roi * 100) + '%' : '–']]
-    .map(([l, v]) => `<div><div class="l">${l}</div><div class="big">${v}</div></div>`).join('');
-  document.querySelectorAll('[data-h]').forEach(el => { const [, wi, ni, f] = el.dataset.h.split('|'), ns = S.w[+wi].n[+ni];
-    const rmap = {B:'rp', L:'rl', O:'ro'}; el.textContent = rmap[f] ? `= ${tok((+ns[f] || 0) * Math.max(0, 1 - (+ns[rmap[f]] || 0) / 100))} tokens` : f === 'k' ? `igual: ${nf(2).format(+ns.k || 0)}` : `igual: ${ns[f]}%`; });
-  document.querySelectorAll('td[data-c]').forEach(td => { const [, wi, ni, f] = td.dataset.c.split('|'), ns = S.w[+wi].n[+ni];
-    td.classList.toggle('chg', f === 'mB' ? ns.mB !== ns.mA : f === 'cB' ? ns.cB !== ns.cA : +ns[f] > 0); });
-  document.querySelectorAll('[data-k$="|winB"]').forEach(el => { const wi = +el.dataset.k.split('|')[1]; el.style.boxShadow = +S.w[wi].winB !== +S.w[wi].winA ? 'inset 4px 0 0 var(--red)' : ''; });
-  document.querySelectorAll('[data-msgs]').forEach(b => b.setAttribute('aria-pressed', String(S.scope !== '*' && +S.w[+S.scope].msgs === +b.dataset.msgs)));
-  for (const k in figs) figs[k]();
+  $('tbl').innerHTML = `<thead><tr>${multi ? '<th>Workflow</th>' : ''}<th>Nodo</th><th>Modelo</th><th>Entrada (tok)</th><th>Salida (tok)</th><th>Hoy</th><th>Con cambios</th></tr></thead><tbody>` +
+    A.nodes.map((a, i) => { const b = B.nodes[i]; return `<tr>${multi ? `<td>${esc(D.workflows[a.wi].name)}</td>` : ''}<td>${esc(a.name)}</td><td>${esc(a.model)}${b.model !== a.model ? ` → ${esc(b.model)}` : ''}</td><td class="num">${tok(a.tin)}</td><td class="num">${tok(a.tout)}</td><td class="num">${usd(a.cost)}</td><td class="num">${usd(b.cost)}</td></tr>`; }).join('') + '</tbody>';
+  for (const k in charts) charts[k]();
   save();
 }
 
-function valueCase() {
-  const A = R.A, B = R.B, sv = A.month - B.month, tc = +S.tc || 0, inv = (+S.horas || 0) * (+S.tarifa || 0), n = Math.max(1, Math.round(+S.meses || 12));
-  const vols = inScope().map(i => { const w = D.workflows[i], st = S.w[i]; return `${w.name}: ${nf(0).format(+st.vol || 0)} ${isChat(w) ? `conversaciones/mes × ${st.msgs} mensajes` : 'ejecuciones/mes'}`; });
-  const ch = changes();
-  return [`Caso de valor FinOps: ${scopeName()}`, '', `Volumen: ${vols.join('; ')}`, `Costo actual: ${usd(A.month)}/mes (${pen(A.month * tc)}), ${usd(A.month * 12)} al año`,
-    `Costo propuesto: ${usd(B.month)}/mes (${pen(B.month * tc)})`, `Ahorro: ${usd(sv)}/mes (${nf(0).format(A.month ? sv / A.month * 100 : 0)}%), ${usd(sv * n)} en ${n} meses (${pen(sv * n * tc)})`,
-    `Inversión: ${S.horas} h × ${usd(+S.tarifa || 0)} = ${usd(inv)}`, `Recupero: ${payTxt(sv > 0 ? inv / sv : Infinity)}; ROI a ${n} meses: ${inv ? nf(0).format((sv * n - inv) / inv * 100) + '%' : '–'}`,
-    '', 'Cambios del escenario propuesto:', ...(ch.length ? ch.map(c => '- ' + c) : ['- ninguno']), '',
-    `Supuestos: precios por millón de tokens de la API directa; tipo de cambio ${tc}; tokens medidos en ${D.workflows.filter((_, i) => inScope().includes(i)).reduce((a, w) => a + w.muestra, 0)} ejecuciones de ${D.instancia} (${D.generado}). Los ahorros son estimaciones, no garantías.`].join('\n');
-}
-function csv() {
-  const q = v => /[",\n;]/.test(String(v)) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v);
-  const rows = [['workflow', 'nodo', 'modelo_actual', 'modelo_propuesto', 'llamadas_mes', 'tokens_entrada_actual', 'tokens_entrada_propuesto', 'tokens_salida_actual', 'tokens_salida_propuesto', 'usd_actual', 'usd_propuesto', 'ahorro_usd']];
-  R.A.nodes.forEach((a, i) => { const b = R.B.nodes[i]; rows.push([D.workflows[a.wi].name, a.name, a.model, b.model, a.calls.toFixed(1), Math.round(a.tin), Math.round(b.tin), Math.round(a.tout), Math.round(b.tout), a.cost.toFixed(4), b.cost.toFixed(4), (a.cost - b.cost).toFixed(4)]); });
-  rows.push([]); rows.push(['componente', 'usd_actual', 'usd_propuesto']);
-  COMP.forEach(([k, l]) => rows.push([l, R.A.comp[k].toFixed(4), R.B.comp[k].toFixed(4)]));
-  return rows.map(r => r.map(q).join(',')).join('\n');
-}
-function copy(text, what) {
-  const box = document.getElementById('copybox'), ta = document.getElementById('copyta'), msg = document.getElementById('copymsg');
-  ta.value = text; box.style.display = 'block';
-  const done = ok => { msg.textContent = ok ? `${what} copiado al portapapeles.` : `No se pudo copiar automáticamente: selecciona el texto y cópialo.`; if (!ok) ta.select(); };
-  try { navigator.clipboard.writeText(text).then(() => done(true), () => done(false)); } catch (e) { done(false); }
+function copyCase() {
+  const on = onSet(), A = calc(plan(null)), B = calc(plan(on)), P = project(A, B), tc = +S.tc || 0, sv = A.month - B.month;
+  const vols = inScope().map(i => { const w = D.workflows[i], st = S.w[i]; return isChat(w) ? `${nf(0).format(+st.vol)} conversaciones al mes de ${st.msgs} ${+st.msgs === 1 ? 'mensaje' : 'mensajes'}` : `${nf(0).format(+st.vol)} ejecuciones al mes`; }).join('; ');
+  const ch = scoped().filter(l => on.has(l.id)).map(l => `- ${l.t} (en n8n: ${l.n8n})`);
+  const txt = [`Caso de valor: ${scopeName()}`, '', `Hoy: ${usd(A.month)} al mes (${pen(A.month * tc)}), ${usd(P.ca)} en 12 meses.`, `Con los cambios: ${usd(B.month)} al mes (${pen(B.month * tc)}), ${usd(P.cb)} en 12 meses.`,
+    `Ahorro: ${usd(sv)} al mes (${pct(A.month ? sv / A.month : 0)}), ${usd(P.cs)} en 12 meses (${pen(P.cs * tc)}).`,
+    P.inv > 0 ? `Inversión: ${S.horas} h × ${usd(+S.tarifa || 0)} = ${usd(P.inv)}. Recupero: ${P.pay !== null ? nf(1).format(P.pay) + ' meses' : 'más de 12 meses'}. ROI a 12 meses: ${pct(P.roi)}.` : 'Inversión: sin costo de implementación.',
+    '', 'Cambios:', ...(ch.length ? ch : ['- ninguno']), '',
+    `Supuestos: ${vols}; crecimiento ${+S.crec || 0}% mensual; tipo de cambio ${tc}; precios de la API directa; tokens medidos en ${inScope().reduce((a, i) => a + D.workflows[i].muestra, 0)} ejecuciones de ${D.instancia} (${D.generado}). Ahorros estimados, no garantizados.`].join('\n');
+  const ta = $('copyta'); ta.value = txt;
+  const done = ok => { set('copymsg', ok ? 'Copiado. Pégalo en tu correo o presentación.' : 'No se pudo copiar solo: selecciona el texto de abajo.'); ta.style.display = ok ? 'none' : 'block'; if (!ok) ta.select(); };
+  try { navigator.clipboard.writeText(txt).then(() => done(true), () => done(false)); } catch (e) { done(false); }
 }
 
-function onInput(e) {
-  const el = e.target, path = el.dataset && el.dataset.k;
-  if (!path) return;
-  let v = el.value;
-  if (el.type === 'number') { if (v === '' || isNaN(+v)) return; v = +v; }
-  const [o, k] = ref(path); if (!o) return;
-  o[k] = v;
+/* ---------- eventos ---------- */
+document.addEventListener('input', e => {
+  const el = e.target, path = el.dataset && el.dataset.k; if (!path) return;
+  let v = el.value; if (el.type === 'number') { if (v === '' || isNaN(+v)) return; v = +v; }
+  const [o, k] = ref(path); if (!o) return; o[k] = v;
   document.querySelectorAll(`[data-k="${CSS.escape(path)}"]`).forEach(x => { if (x !== el) x.value = v; });
-  if (/\|m[AB]$/.test(path) && !el.closest('#prices')) renderPrices();
-  renderResults();
-}
-document.addEventListener('input', onInput);
-document.addEventListener('change', e => { if (e.target.tagName === 'SELECT' && e.target.dataset.k) onInput(e); });
-document.getElementById('scope').addEventListener('change', e => { S.scope = e.target.value; renderControls(); renderParams(); renderOpps(); renderResults(); });
-document.getElementById('volctl').addEventListener('click', e => { const b = e.target.closest('[data-msgs]'); if (!b || S.scope === '*') return; S.w[+S.scope].msgs = +b.dataset.msgs; renderControls(); renderParams(); renderResults(); });
-document.getElementById('b-rec').addEventListener('click', () => { inScope().forEach(wi => { const w = D.workflows[wi], st = S.w[wi]; st.winB = w.ventana_rec ?? st.winA;
-  w.nodos.forEach((n, ni) => { const ns = st.n[ni], r = n.rec || {}; ns.mB = r.model || ns.mA; ns.cB = r.cache || ns.cA; ns.rp = r.prompt || 0; ns.rl = r.loop || 0; ns.ro = r.out || 0; }); });
-  renderParams(); renderPrices(); renderResults(); });
-document.getElementById('b-same').addEventListener('click', () => { inScope().forEach(wi => { const st = S.w[wi]; st.winB = st.winA; st.n.forEach(ns => { ns.mB = ns.mA; ns.cB = ns.cA; ns.rp = ns.rl = ns.ro = 0; }); }); renderParams(); renderPrices(); renderResults(); });
-document.getElementById('b-reset').addEventListener('click', () => { S = fresh(); try { localStorage.removeItem(KEY); } catch (e) {} renderAll(); });
-document.getElementById('b-prices').addEventListener('click', () => { S.p = JSON.parse(JSON.stringify(D.precios)); renderParams(); renderPrices(); renderResults(); });
-document.getElementById('b-copy').addEventListener('click', () => copy(valueCase(), 'Caso de valor'));
-document.getElementById('b-csv').addEventListener('click', () => copy(csv(), 'Desglose CSV'));
-const io = new IntersectionObserver(es => { const st = document.getElementById('sticky'); for (const en of es) { st.classList.toggle('on', !en.isIntersecting); st.setAttribute('aria-hidden', String(en.isIntersecting)); } });
-io.observe(document.getElementById('res'));
+  if (/\|m$/.test(path)) renderPrices();
+  render();
+});
+document.addEventListener('change', e => {
+  const lv = e.target.dataset && e.target.dataset.lv;
+  if (lv) { const l = LEVERS.find(x => x.id === lv), now = e.target.checked; S.lv[lv] = now;
+    if (now) { (l.excl || []).forEach(x => { S.lv[x] = false; }); (l.req || []).forEach(x => { S.lv[x] = true; }); }
+    else LEVERS.filter(x => (x.req || []).includes(lv)).forEach(x => { S.lv[x.id] = false; });
+    render(); return; }
+  if (e.target.tagName === 'SELECT' && e.target.dataset.k) e.target.dispatchEvent(new Event('input', {bubbles:true}));
+});
+$('scope').addEventListener('change', e => { S.scope = e.target.value; renderControls(); renderParams(); renderLevers(); render(); });
+$('b-copy').addEventListener('click', copyCase);
+$('b-reset').addEventListener('click', () => { S = fresh(); try { localStorage.removeItem(KEY); } catch (e) {} renderAll(); });
+const io = new IntersectionObserver(es => { for (const en of es) { $('sticky').classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0); $('sticky').setAttribute('aria-hidden', String(en.isIntersecting)); } });
+io.observe($('pic'));
 
-function renderAll() { renderControls(); renderParams(); renderPrices(); renderOpps(); renderResults(); }
+function renderAll() { renderControls(); renderParams(); renderPrices(); renderLevers(); render(); }
 S = load();
-document.getElementById('meta').textContent = `Instancia ${D.instancia || 'n8n'}, análisis del ${D.generado} con ${D.workflows.reduce((a, w) => a + w.muestra, 0)} ejecuciones de muestra. Los cambios se guardan en este navegador.`;
-document.getElementById('foot-src').textContent = 'Volumen de partida: ' + D.workflows.map(w => `${w.name}: ${nf(0).format(w.ai_mes)} ejecuciones con IA al mes (${w.fuente})`).join('; ') + '.';
+set('ctx', `${D.instancia ? D.instancia.replace(/^https?:\/\//, '') : 'n8n'} · análisis del ${D.generado.slice(0, 10)} con ${D.workflows.reduce((a, w) => a + w.muestra, 0)} ejecuciones de muestra`);
+set('foot', 'Volumen de partida: ' + D.workflows.map(w => `${w.name}, ${nf(0).format(w.ai_mes)} ejecuciones con IA al mes (${w.fuente})`).join('; ') + '. Tus ajustes se guardan en este navegador.');
 renderAll();
 }
 </script>

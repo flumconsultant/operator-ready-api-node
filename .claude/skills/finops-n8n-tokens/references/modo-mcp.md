@@ -8,7 +8,7 @@ Este modo se usa cuando no hay API key de n8n. Cada ejecución que se lee pasa p
 2. Por cada workflow, llama a `get_workflow_details`. Se queda en la lista si tiene algún nodo cuyo `type` contenga `n8n-nodes-langchain`, o si es un nodo app de IA (`openAi`, `anthropic`, `googleGemini`, `mistralAi`, `perplexity`).
 3. Anota de cada nodo relevante:
    - **Modelos** (`lmChat*`, `embeddings*`, nodos app): `model` (el `value` si viene como `{__rl, value}`, o `modelName`), `maxTokens` (`options.maxTokensToSample`, `options.maxTokens` u `options.maxOutputTokens`) y `promptCaching` (`options.promptCaching`).
-   - **Agentes o cadenas** (`agent`, `chainLlm`...): largo del System Message en caracteres (`systemPromptChars`) y número de herramientas conectadas (`tools`).
+   - **Agentes o cadenas** (`agent`, `chainLlm`...): largo del System Message en caracteres (`systemPromptChars`) y número de herramientas conectadas (`tools`). Si el System Message usa `$now`, `$today` u otra fecha/hora que cambia en cada ejecución, marca `"promptDinamico": true`: rompe el prompt caching entre mensajes.
    - **Memoria** (`memoryBufferWindow`...): `contextWindowLength`.
    - **Vector store**: `topK` o `limit`.
    - **Disparador:** `schedule`, `chat`, `webhook` o el que corresponda.
@@ -39,7 +39,7 @@ Llama a `search_workflow_executions` con `workflowId` y `startedAfter` = hoy −
     {"id": "qZBu...", "name": "Agente de citas", "active": true, "trigger": "chat",
      "nodes": [
        {"name": "Claude", "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic", "model": "claude-sonnet-5", "maxTokens": 2048, "promptCaching": ""},
-       {"name": "Agente", "type": "@n8n/n8n-nodes-langchain.agent", "systemPromptChars": 3900, "tools": 7},
+       {"name": "Agente", "type": "@n8n/n8n-nodes-langchain.agent", "systemPromptChars": 3900, "tools": 7, "promptDinamico": true},
        {"name": "Memoria", "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow", "contextWindowLength": 10}
      ]}
   ],

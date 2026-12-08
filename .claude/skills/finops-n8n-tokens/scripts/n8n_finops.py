@@ -439,6 +439,8 @@ def load_records(path, prices):
                 p["_systemPromptChars"] = n["systemPromptChars"]
             if n.get("tools"):
                 p["_toolsConnected"] = n["tools"]
+            if n.get("promptDinamico"):
+                p["_dynamicPrompt"] = True
             nodes.append({"name": n["name"], "type": n.get("type", ""), "parameters": p})
         trig = w.get("trigger", "")
         if trig:
@@ -1291,6 +1293,14 @@ def calc_data(res, prices_doc, instancia, args):
         wid = w["workflow_id"]
         wf = next((x for x in [res.get("_wf_objs", {}).get(wid)] if x), None) or {}
         mem = [n for n in (wf.get("nodes") or []) if short_type(n.get("type", "")) in MEMORY_TYPES]
+        # ¿El prompt de sistema cambia en cada ejecución (fecha/hora con $now)? Rompe el caché entre mensajes.
+        dinamico = False
+        for n in wf.get("nodes") or []:
+            st = short_type(n.get("type", ""))
+            if st in ("agent", "chainLlm", "openAiAssistant") or (n.get("parameters") or {}).get("_dynamicPrompt"):
+                txt = json.dumps(n.get("parameters") or {}, ensure_ascii=False)
+                if "_dynamicPrompt" in txt or re.search(r"\$now|\$today|new Date\(", txt):
+                    dinamico = True
         ventana = None
         if mem:
             ventana = int((mem[0].get("parameters") or {}).get("contextWindowLength") or 5)
@@ -1326,6 +1336,7 @@ def calc_data(res, prices_doc, instancia, args):
                 name=r["node"], kind=r["kind"], provider=r["provider"], model=r["model"], model_reported=r["model_reported"],
                 k=round(k, 4), B=round(B, 1), L=round(L, 1), O=round(r["avg_out"], 1), p95_out=r["p95_out"],
                 max_tokens=r["max_tokens"], cache="5m" if (r["prompt_caching"] or r["cache_read"]) else "no",
+                alt=pr.get("alternativa") if pr.get("alternativa") in prices else None,
                 gateway=r["gateway"], final_out=round(statistics.mean(last.values()), 1) if last else 0, rec=rec,
                 llamadas=[dict(e=c["execution_id"], i=c["run_index"], inp=c["input"], out=c["output"], est=c["estimated"],
                                err=c.get("status") in ("error", "crashed")) for c in cs[:400]]))
@@ -1335,7 +1346,7 @@ def calc_data(res, prices_doc, instancia, args):
         wfs.append(dict(
             id=wid, name=w["name"], trigger=w["trigger"], active=w["active"], muestra=w["executions"], muestra_ia=n_ai,
             errores=w["errors"], mes=w["monthly_execs"], ai_mes=w["factor"] * n_ai, fuente=w["volume_source"],
-            ventana=ventana, ventana_rec=6 if mem_opp else ventana,
+            ventana=ventana, ventana_rec=6 if mem_opp else ventana, prompt_dinamico=dinamico,
             hist=round(final_out + 60) if ventana else 0, nodos=nodos))
     modelos = {k: {f: v.get(f) for f in ("proveedor", "entrada", "salida", "cache_lectura", "cache_escritura", "min_cache",
                                          "sucesor", "alternativa", "verificado")} for k, v in prices.items()}
