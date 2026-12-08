@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "unidad": "USD por millón de tokens (MTok)",
+    "actualizado": "2026-12-08",
+    "nota": "Anthropic: tarifas oficiales de la API directa (verificado=true). OpenAI y Google: referenciales (verificado=false); confírmalas en la web del proveedor antes de presentar cifras. Si el nodo usa créditos del gateway de n8n, la factura real es en créditos n8n; estos precios dan el costo equivalente en USD.",
+    "cache_escritura_5m": "1.25x el precio de entrada (Anthropic). La de 1 hora cuesta 2x.",
+    "alternativa": "Modelo más barato del mismo proveedor que puede servir para tareas simples (requiere prueba de calidad).",
+    "sucesor": "Modelo más nuevo de la misma gama con precio igual o menor (cambio de bajo riesgo)."
+  },
+  "tipo_cambio_usd_pen": 3.75,
+  "modelos": {
+    "claude-fable-5-2":   {"proveedor": "anthropic", "entrada": 8.0,  "salida": 40.0, "cache_lectura": 0.20, "cache_escritura": 10.0,  "min_cache": 512,  "alternativa": "claude-opus-5-5",   "verificado": true},
+    "claude-fable-5-1":   {"proveedor": "anthropic", "entrada": 10.0, "salida": 50.0, "cache_lectura": 0.25, "cache_escritura": 12.5,  "min_cache": 512,  "sucesor": "claude-fable-5-2", "alternativa": "claude-opus-5-5", "verificado": true},
+    "claude-fable-5":     {"proveedor": "anthropic", "entrada": 10.0, "salida": 50.0, "cache_lectura": 1.00, "cache_escritura": 12.5,  "min_cache": 512,  "sucesor": "claude-fable-5-2", "alternativa": "claude-opus-5-5", "verificado": true},
+    "claude-opus-5-5":    {"proveedor": "anthropic", "entrada": 4.0,  "salida": 20.0, "cache_lectura": 0.20, "cache_escritura": 5.0,   "min_cache": 512,  "alternativa": "claude-sonnet-5-5", "verificado": true},
+    "claude-opus-5":      {"proveedor": "anthropic", "entrada": 5.0,  "salida": 25.0, "cache_lectura": 0.50, "cache_escritura": 6.25,  "min_cache": 512,  "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true},
+    "claude-opus-4-8":    {"proveedor": "anthropic", "entrada": 5.0,  "salida": 25.0, "cache_lectura": 0.50, "cache_escritura": 6.25,  "min_cache": 1024, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true},
+    "claude-opus-4-7":    {"proveedor": "anthropic", "entrada": 5.0,  "salida": 25.0, "cache_lectura": 0.50, "cache_escritura": 6.25,  "min_cache": 2048, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true},
+    "claude-opus-4-6":    {"proveedor": "anthropic", "entrada": 5.0,  "salida": 25.0, "cache_lectura": 0.50, "cache_escritura": 6.25,  "min_cache": 4096, "sucesor": "claude-opus-5-5", "alternativa": "claude-sonnet-5-5", "verificado": true},
+    "claude-sonnet-5-5":  {"proveedor": "anthropic", "entrada": 2.0,  "salida": 10.0, "cache_lectura": 0.10, "cache_escritura": 2.5,   "min_cache": 512,  "alternativa": "claude-haiku-5-5", "verificado": true},
+    "claude-sonnet-5":    {"proveedor": "anthropic", "entrada": 2.0,  "salida": 10.0, "cache_lectura": 0.20, "cache_escritura": 2.5,   "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true},
+    "claude-sonnet-4-6":  {"proveedor": "anthropic", "entrada": 3.0,  "salida": 15.0, "cache_lectura": 0.30, "cache_escritura": 3.75,  "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true},
+    "claude-sonnet-4-5":  {"proveedor": "anthropic", "entrada": 3.0,  "salida": 15.0, "cache_lectura": 0.30, "cache_escritura": 3.75,  "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true},
+    "claude-sonnet-4":    {"proveedor": "anthropic", "entrada": 3.0,  "salida": 15.0, "cache_lectura": 0.30, "cache_escritura": 3.75,  "min_cache": 1024, "sucesor": "claude-sonnet-5-5", "alternativa": "claude-haiku-5-5", "verificado": true},
+    "claude-haiku-5-5":   {"proveedor": "anthropic", "entrada": 0.10, "salida": 0.50, "cache_lectura": 0.01, "cache_escritura": 0.125, "min_cache": 512,  "notas": "Prompts de más de 100K tokens: 0.50/2.50", "verificado": true},
+    "claude-haiku-4-5":   {"proveedor": "anthropic", "entrada": 1.0,  "salida": 5.0,  "cache_lectura": 0.10, "cache_escritura": 1.25,  "min_cache": 4096, "sucesor": "claude-haiku-5-5", "verificado": true},
+    "claude-3-5-haiku":   {"proveedor": "anthropic", "entrada": 0.80, "salida": 4.0,  "cache_lectura": 0.08, "cache_escritura": 1.0,   "min_cache": 2048, "sucesor": "claude-haiku-5-5", "verificado": true},
+
+    "gpt-5":              {"proveedor": "openai", "entrada": 1.25, "salida": 10.0, "cache_lectura": 0.125, "min_cache": 1024, "alternativa": "gpt-5-mini", "verificado": false, "notas": "Caché automático de OpenAI (sin cambios en el nodo)"},
+    "gpt-5-mini":         {"proveedor": "openai", "entrada": 0.25, "salida": 2.0,  "cache_lectura": 0.025, "min_cache": 1024, "alternativa": "gpt-5-nano", "verificado": false},
+    "gpt-5-nano":         {"proveedor": "openai", "entrada": 0.05, "salida": 0.40, "cache_lectura": 0.005, "min_cache": 1024, "verificado": false},
+    "gpt-4.1":            {"proveedor": "openai", "entrada": 2.0,  "salida": 8.0,  "cache_lectura": 0.50,  "min_cache": 1024, "alternativa": "gpt-4.1-mini", "verificado": false},
+    "gpt-4.1-mini":       {"proveedor": "openai", "entrada": 0.40, "salida": 1.60, "cache_lectura": 0.10,  "min_cache": 1024, "alternativa": "gpt-4.1-nano", "verificado": false},
+    "gpt-4.1-nano":       {"proveedor": "openai", "entrada": 0.10, "salida": 0.40, "cache_lectura": 0.025, "min_cache": 1024, "verificado": false},
+    "gpt-4o":             {"proveedor": "openai", "entrada": 2.50, "salida": 10.0, "cache_lectura": 1.25,  "min_cache": 1024, "alternativa": "gpt-4o-mini", "verificado": false},
+    "gpt-4o-mini":        {"proveedor": "openai", "entrada": 0.15, "salida": 0.60, "cache_lectura": 0.075, "min_cache": 1024, "verificado": false},
+    "o4-mini":            {"proveedor": "openai", "entrada": 1.10, "salida": 4.40, "cache_lectura": 0.275, "min_cache": 1024, "verificado": false},
+    "text-embedding-3-small": {"proveedor": "openai", "entrada": 0.02, "salida": 0, "verificado": false},
+    "text-embedding-3-large": {"proveedor": "openai", "entrada": 0.13, "salida": 0, "verificado": false},
+    "text-embedding-ada-002": {"proveedor": "openai", "entrada": 0.10, "salida": 0, "sucesor": "text-embedding-3-small", "verificado": false},
+
+    "gemini-3-pro":       {"proveedor": "google", "entrada": 2.0,  "salida": 12.0, "cache_lectura": 0.20,  "min_cache": 1024, "alternativa": "gemini-3-flash", "verificado": false, "notas": "Hasta 200K tokens de prompt"},
+    "gemini-3-flash":     {"proveedor": "google", "entrada": 0.50, "salida": 3.0,  "cache_lectura": 0.05,  "min_cache": 1024, "verificado": false},
+    "gemini-2.5-pro":     {"proveedor": "google", "entrada": 1.25, "salida": 10.0, "cache_lectura": 0.125, "min_cache": 2048, "alternativa": "gemini-2.5-flash", "verificado": false},
+    "gemini-2.5-flash":   {"proveedor": "google", "entrada": 0.30, "salida": 2.50, "cache_lectura": 0.03,  "min_cache": 1024, "alternativa": "gemini-2.5-flash-lite", "verificado": false},
+    "gemini-2.5-flash-lite": {"proveedor": "google", "entrada": 0.10, "salida": 0.40, "cache_lectura": 0.01, "min_cache": 1024, "verificado": false},
+    "gemini-2.0-flash":   {"proveedor": "google", "entrada": 0.10, "salida": 0.40, "cache_lectura": 0.025, "min_cache": 1024, "verificado": false},
+    "gemini-embedding-001": {"proveedor": "google", "entrada": 0.15, "salida": 0, "verificado": false},
+    "text-embedding-004": {"proveedor": "google", "entrada": 0.0,  "salida": 0, "verificado": false, "notas": "Gratuito en la API de Gemini (con límites)"}
+  }
+}
