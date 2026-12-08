@@ -1,7 +1,6 @@
 {
   "_": "Artículos atrasados que no salieron en LinkedIn porque el permiso caducó (23-oct a 19-nov de 2026). El workflow los publica en este orden, dos por día laborable, y los va quitando de aquí.",
   "cola": [
-    "por-que-tu-equipo-sigue-a-la-ia-aunque-no-confie-en-ella",
     "de-donde-saldran-los-senior-si-la-ia-hace-el-trabajo-junior",
     "que-hacer-cuando-falla-un-agente-de-ia-en-produccion"
   ]
