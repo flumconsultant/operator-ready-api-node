@@ -1,9 +1,9 @@
 ---
 name: finops-n8n-tokens
-description: "FinOps de IA para n8n. Pide el link de una instancia de n8n, se conecta por MCP (y por la API REST si hay API key), revisa los workflows que usan modelos de IA y sus ejecuciones, calcula tokens de entrada y salida y su costo en USD y PEN por workflow, nodo y modelo, proyecta el gasto mensual, detecta oportunidades de eficiencia de tokens (prompt caching, contexto que crece en bucles de agente, prompts largos, modelo sobredimensionado o sucesor más barato, salidas sin tope, Batch API, memoria y RAG, gasto en ejecuciones fallidas) y entrega todo en un Excel. Luego propone los cambios concretos en los nodos y los aplica solo con aprobación. Úsala cuando pidan costos o consumo de tokens en n8n, FinOps de IA, auditar o reducir el gasto de IA de workflows, 'cuánto me cuesta este agente', 'optimizar tokens', o 'revisa mi n8n y dime dónde ahorrar'."
+description: "FinOps de IA para n8n. Pide el link de una instancia de n8n, se conecta por MCP (y por la API REST si hay API key), revisa los workflows que usan modelos de IA y sus ejecuciones, calcula tokens de entrada y salida y su costo en USD y PEN por workflow, nodo y modelo, proyecta el gasto mensual, detecta oportunidades de eficiencia de tokens (prompt caching, contexto que crece en bucles de agente, prompts largos, modelo sobredimensionado o sucesor más barato, salidas sin tope, Batch API, memoria y RAG, gasto en ejecuciones fallidas) y entrega todo en un Excel y en una calculadora interactiva (HTML) para simular tokens, volumen y modelos, ver de dónde viene cada costo y armar casos de valor. Luego propone los cambios concretos en los nodos y los aplica solo con aprobación. Úsala cuando pidan costos o consumo de tokens en n8n, FinOps de IA, auditar o reducir el gasto de IA de workflows, 'cuánto me cuesta este agente', 'optimizar tokens', o 'revisa mi n8n y dime dónde ahorrar'."
 argument-hint: "[link de la instancia n8n] [N ejecuciones]"
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # FinOps de tokens para n8n
@@ -15,6 +15,7 @@ Archivos de la skill:
 - `references/precios.json`: precios por modelo (USD/MTok) y tipo de cambio USD→PEN.
 - `references/modo-mcp.md`: cómo armar los datos solo con el MCP de n8n (formato `records.json`).
 - `references/oportunidades.md`: qué detecta cada regla, cómo se estima el ahorro y cómo aplicar cada cambio en n8n.
+- `assets/calculadora.html`: plantilla de la calculadora interactiva. `analyze` la llena con las métricas del análisis y la guarda como `*_calculadora.html`.
 
 Requisitos: Python 3.9+ con `openpyxl`. LibreOffice es opcional: si está instalado, el Excel se guarda con los valores ya calculados.
 
@@ -64,7 +65,7 @@ python3 scripts/n8n_finops.py analyze --raw-dir <carpeta_trabajo>/raw \
 # modo MCP: --records <carpeta_trabajo>/records.json --instancia "<LINK>"
 ```
 
-3. Si la salida dice `AVISO volumen mensual desconocido`, pregunta al usuario cuántas ejecuciones al mes espera de esos workflows y vuelve a correr con `--ejecuciones-mes <WFID>=<n>`, o `--ejecuciones-mes <n>` para todos. Es habitual en workflows nuevos o en pruebas manuales. El volumen sale, en este orden, de:
+3. Si la salida dice `AVISO volumen mensual desconocido`, pregunta al usuario cuántas veces al mes se usará la IA de esos workflows (en un chat, conversaciones al mes; el script lo aplica a las ejecuciones de la muestra que llamaron al modelo) y vuelve a correr con `--ejecuciones-mes <WFID>=<n>`, o `--ejecuciones-mes <n>` para todos. Es habitual en workflows nuevos o en pruebas manuales. El volumen sale, en este orden, de:
    - el conteo real si hay 20 ejecuciones o más,
    - la regla del Schedule Trigger,
    - el ritmo de la muestra.
@@ -74,7 +75,12 @@ python3 scripts/n8n_finops.py analyze --raw-dir <carpeta_trabajo>/raw \
 Lee `*_resumen.json` y responde en el idioma del usuario de forma breve:
 - **Cifras clave:** tokens de entrada y salida, costo de la muestra, proyección mensual en USD y PEN, y ahorro potencial en USD/mes y como % del gasto. El total de ahorro usa el **ahorro incremental**: las mejoras sobre un mismo nodo se combinan sin sumarse dos veces.
 - **Las 3 a 5 oportunidades principales:** workflow/nodo, hallazgo con números, cambio concreto y ahorro mensual.
-- **Advertencias:** muestra pequeña, volumen supuesto, precios sin verificar, facturación por créditos del gateway de n8n.
+- **Advertencias:** muestra pequeña, volumen supuesto, precios sin verificar, facturación por créditos del gateway de n8n. En chats, si las pruebas fueron de un solo mensaje, avisa que la memoria encarece las conversaciones largas y sugiere probar 3 a 8 mensajes en la calculadora.
+- **La calculadora, renderizada.** `analyze` genera `*_calculadora.html` (salvo con `--sin-calculadora`): una sola página sin dependencias que abre con el escenario actual y uno propuesto con las recomendaciones aplicadas. Muéstrala para que el usuario la use en ese momento:
+  - Si tienes una herramienta para publicar páginas o artifacts (por ejemplo `publish_files` del conector de artifacts de Claude), publica el archivo tal cual y da el link.
+  - En claude.ai o Cowork sin esa herramienta, muéstralo como artifact HTML con el contenido del archivo.
+  - Si no, entrégalo como archivo para abrir en el navegador.
+  En la calculadora el usuario cambia conversaciones al mes, mensajes por conversación, llamadas, tokens fijos, del bucle y de salida, historial y ventana de memoria, modelo, prompt caching y precios. Ve el costo por componente, por nodo, por mensaje de la conversación y por cada llamada de la muestra, y arma el caso de valor (horas × tarifa, ahorro, recupero y ROI) que puede copiar como texto o CSV. Con 1 mensaje por conversación y sin cambios, coincide con el Excel.
 - **El Excel**, entregado como archivo. Sus pestañas son Resumen, Oportunidades, Por workflow, Por nodo y modelo, Detalle llamadas, Herramientas, Precios y Metodología. Los costos son fórmulas que dependen de Precios, así que cambiar un precio o el tipo de cambio recalcula todo.
 
 No presentes los ahorros como garantizados: son estimaciones por regla (ver `references/oportunidades.md`).

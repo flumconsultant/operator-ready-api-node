@@ -673,13 +673,20 @@ def analyze(workflows, executions, calls, tools, volumen, prices, args):
                 monthly, src = n / span * 30, f"ritmo de la muestra ({span:.1f} días)"
             else:
                 monthly, src = n, "DESCONOCIDO: muestra < 1 día, se asume = muestra"
-        factor = monthly / n if n else 0
+        # Con volumen indicado por el usuario (mensajes o ejecuciones que usan IA), el factor se aplica a las
+        # ejecuciones de la muestra que llamaron al modelo; si no, a todas (las fallidas antes de la IA también cuentan).
+        n_ai = len({c["execution_id"] for c in calls_by_wf[wid]})
+        base = n
+        if src == "indicado por el usuario" and 0 < n_ai < n:
+            base = n_ai
+            src += f" (aplicado a las {n_ai} de {n} ejecuciones de la muestra que llamaron al modelo)"
+        factor = monthly / base if base else 0
         wf_rows.append(dict(workflow_id=wid, name=w.get("name", wid), active=w.get("active", False),
                             trigger=workflow_trigger(w), executions=n, errors=errs,
                             llm_calls=sum(1 for c in calls_by_wf[wid] if c["kind"] == "llm"),
                             emb_calls=sum(1 for c in calls_by_wf[wid] if c["kind"] == "embedding"),
                             input=sum(c["input"] for c in calls_by_wf[wid]), output=sum(c["output"] for c in calls_by_wf[wid]),
-                            cost=cost, monthly_execs=monthly, volume_source=src, factor=factor,
+                            cost=cost, monthly_execs=monthly, volume_source=src, factor=factor, factor_base=base, ai_execs=n_ai,
                             monthly_cost=cost * factor))
 
     factor_by_wf = {r["workflow_id"]: r["factor"] for r in wf_rows}
@@ -727,7 +734,7 @@ def analyze(workflows, executions, calls, tools, volumen, prices, args):
 
     opps = detect_opportunities(workflows, wf_rows, node_rows, tool_rows, calls, prices, args)
     return dict(workflows=wf_rows, nodes=node_rows, tools=tool_rows, calls=calls, opportunities=opps,
-                executions=executions, generated=now)
+                executions=executions, generated=now, _wf_objs=workflows)
 
 
 # ----------------------------------------------------------------------------
@@ -1120,7 +1127,7 @@ def build_excel(res, prices_doc, instancia, path, args):
         vals = [r["name"], r["workflow_id"], "Sí" if r["active"] else "No", r["trigger"], r["executions"], r["errors"],
                 f"=IFERROR(F{i}/E{i},0)", r["llm_calls"], r["emb_calls"],
                 f"=SUMIFS({D('M')},{D('B')},B{i})", f"=SUMIFS({D('N')},{D('B')},B{i})",
-                f"=IFERROR(J{i}/K{i},0)", f"=SUMIFS({D('T')},{D('B')},B{i})", f"=IFERROR(M{i}/E{i},0)",
+                f"=IFERROR(J{i}/K{i},0)", f"=SUMIFS({D('T')},{D('B')},B{i})", f"=IFERROR(M{i}/{r['factor_base'] or 1},0)",
                 r["monthly_execs"], r["volume_source"], f"=N{i}*O{i}", f"=Q{i}*{TC}",
                 f"=SUMIFS(Oportunidades!$K$2:$K${last_op},Oportunidades!$E$2:$E${last_op},B{i})", f"=IFERROR(S{i}/Q{i},0)"]
         for j, v in enumerate(vals, 1):
@@ -1269,6 +1276,85 @@ def build_excel(res, prices_doc, instancia, path, args):
     wb.save(path)
 
 
+CALC_TEMPLATE = os.path.join(HERE, "..", "assets", "calculadora.html")
+
+
+def calc_data(res, prices_doc, instancia, args):
+    """Datos para la calculadora HTML: solo métricas (sin prompts ni datos de clientes)."""
+    prices = prices_doc["modelos"]
+    opps_by = defaultdict(list)
+    for o in res["opportunities"]:
+        opps_by[(o["workflow_id"], o["nodo"])].append(o["categoria"])
+    used = set()
+    wfs = []
+    for w in sorted(res["workflows"], key=lambda r: -r["monthly_cost"]):
+        wid = w["workflow_id"]
+        wf = next((x for x in [res.get("_wf_objs", {}).get(wid)] if x), None) or {}
+        mem = [n for n in (wf.get("nodes") or []) if short_type(n.get("type", "")) in MEMORY_TYPES]
+        ventana = None
+        if mem:
+            ventana = int((mem[0].get("parameters") or {}).get("contextWindowLength") or 5)
+        n_ai = w.get("ai_execs") or 0
+        nodos = []
+        for r in [x for x in res["nodes"] if x["workflow_id"] == wid]:
+            cs = r["calls_list"]
+            k = len(cs) / n_ai if n_ai else 0
+            avg_in = r["tot_in"] / len(cs) if cs else 0
+            B = float(r["min_in"])
+            L = avg_in - B
+            if L < 0:
+                B, L = avg_in, 0.0
+            cats = opps_by.get((wid, r["node"]), [])
+            pr = prices.get(r["model"]) or {}
+            rec = {}
+            if "Prompt caching" in cats:
+                rec["cache"] = "mensaje"
+            if "Prompt base largo" in cats:
+                rec["prompt"] = 30
+            if any(c.startswith("Contexto creciente") for c in cats):
+                rec["loop"] = 40
+            if "Salida extensa" in cats:
+                rec["out"] = 25
+            if "Migrar a modelo sucesor" in cats and pr.get("sucesor"):
+                rec["model"] = pr["sucesor"]
+            used.update(m for m in (r["model"], pr.get("sucesor"), pr.get("alternativa")) if m)
+            # salida de la última llamada de cada ejecución (respuesta final): base del historial de memoria
+            last = {}
+            for c in cs:
+                last[c["execution_id"]] = c["output"]
+            nodos.append(dict(
+                name=r["node"], kind=r["kind"], provider=r["provider"], model=r["model"], model_reported=r["model_reported"],
+                k=round(k, 4), B=round(B, 1), L=round(L, 1), O=round(r["avg_out"], 1), p95_out=r["p95_out"],
+                max_tokens=r["max_tokens"], cache="5m" if (r["prompt_caching"] or r["cache_read"]) else "no",
+                gateway=r["gateway"], final_out=round(statistics.mean(last.values()), 1) if last else 0, rec=rec,
+                llamadas=[dict(e=c["execution_id"], i=c["run_index"], inp=c["input"], out=c["output"], est=c["estimated"],
+                               err=c.get("status") in ("error", "crashed")) for c in cs[:400]]))
+        llm = [n for n in nodos if n["kind"] == "llm"]
+        final_out = max((n["final_out"] for n in llm), default=0)
+        mem_opp = any(o["categoria"] == "Memoria con ventana grande" and o["workflow_id"] == wid for o in res["opportunities"])
+        wfs.append(dict(
+            id=wid, name=w["name"], trigger=w["trigger"], active=w["active"], muestra=w["executions"], muestra_ia=n_ai,
+            errores=w["errors"], mes=w["monthly_execs"], ai_mes=w["factor"] * n_ai, fuente=w["volume_source"],
+            ventana=ventana, ventana_rec=6 if mem_opp else ventana,
+            hist=round(final_out + 60) if ventana else 0, nodos=nodos))
+    modelos = {k: {f: v.get(f) for f in ("proveedor", "entrada", "salida", "cache_lectura", "cache_escritura", "min_cache",
+                                         "sucesor", "alternativa", "verificado")} for k, v in prices.items()}
+    return dict(
+        instancia=instancia, generado=res["generated"].strftime("%Y-%m-%d %H:%M UTC"), tipo_cambio=prices_doc.get("tipo_cambio_usd_pen", 3.75),
+        muestra_n=args.n, en_uso=sorted(used), precios=modelos, workflows=wfs,
+        oportunidades=[{k: o.get(k) for k in ("id", "prioridad", "categoria", "workflow", "workflow_id", "nodo", "hallazgo",
+                                               "cambio", "ahorro_incremental_usd_mes", "esfuerzo", "riesgo")}
+                       for o in res["opportunities"]])
+
+
+def build_calculator(data, path):
+    tpl = open(CALC_TEMPLATE, encoding="utf-8").read()
+    payload = json.dumps(data, ensure_ascii=False, default=str).replace("</", "<\\/").replace("<!--", "<\\u0021--")
+    assert "__FINOPS_DATA__" in tpl
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(tpl.replace("__FINOPS_DATA__", payload))
+
+
 def recalc_with_libreoffice(path):
     """Guarda valores calculados en el archivo (útil para vistas previas que no calculan fórmulas)."""
     soffice = shutil.which("soffice") or shutil.which("libreoffice")
@@ -1330,10 +1416,17 @@ def cmd_analyze(a):
                                           "esfuerzo", "riesgo", "confianza")}
                        for o in res["opportunities"]],
     )
+    calc_path = None
+    if not a.sin_calculadora:
+        calc_path = os.path.splitext(a.out)[0] + "_calculadora.html"
+        build_calculator(calc_data(res, prices_doc, instancia, a), calc_path)
+        summary["archivo_calculadora"] = os.path.abspath(calc_path)
     sp = os.path.splitext(a.out)[0] + "_resumen.json"
     json.dump(summary, open(sp, "w"), ensure_ascii=False, indent=2, default=str)
     print(f"Excel: {os.path.abspath(a.out)}{' (valores recalculados)' if recalculated else ''}")
     print(f"Resumen JSON: {os.path.abspath(sp)}")
+    if calc_path:
+        print(f"Calculadora: {os.path.abspath(calc_path)}")
     print(f"Ejecuciones {summary['ejecuciones']} · llamadas {summary['llamadas']} · entrada {summary['tokens_entrada']:,} tok · salida {summary['tokens_salida']:,} tok")
     print(f"Proyección mensual: USD {total_month:,.2f} (PEN {total_month*tc:,.2f}) · ahorro potencial: USD {total_save:,.2f}/mes "
           f"({(total_save/total_month if total_month else 0):.0%}) · {len(res['opportunities'])} oportunidades")
@@ -1374,6 +1467,7 @@ def main():
     z.add_argument("--umbral-alta", type=float, default=10.0, help="USD/mes para prioridad Alta")
     z.add_argument("--umbral-media", type=float, default=1.0, help="USD/mes para prioridad Media")
     z.add_argument("--sin-recalculo", action="store_true", help="No usar LibreOffice para guardar valores")
+    z.add_argument("--sin-calculadora", action="store_true", help="No generar la calculadora HTML interactiva")
     z.set_defaults(func=cmd_analyze)
     a = ap.parse_args()
     a.func(a)
