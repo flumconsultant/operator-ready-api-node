@@ -697,12 +697,15 @@ def analyze(workflows, executions, calls, tools, volumen, prices, args):
         execs = len({c["execution_id"] for c in cs})
         ins = [c["input"] for c in cs]
         outs = [c["output"] for c in cs]
+        # La estimación de n8n (tokenUsageEstimate) no cuenta las herramientas y suele quedar muy por debajo:
+        # para el prompt base (mínimo de entrada) se usan solo las llamadas con uso real reportado, si las hay.
+        ins_base = [c["input"] for c in cs if not c.get("estimated")] or ins
         node_rows.append(dict(
             workflow_id=wid, workflow=name_by_wf.get(wid, wid), node=node, node_type=cs[0]["node_type"],
             kind=cs[0]["kind"], provider=cs[0]["provider"], model=cs[0]["model_key"] or normalize_model(cs[0]["model"]),
             model_reported=cs[0]["model"], calls=len(cs), execs=execs, calls_per_exec=len(cs) / execs if execs else 0,
             avg_in=statistics.mean(ins) if ins else 0, avg_out=statistics.mean(outs) if outs else 0,
-            p95_out=p95(outs), max_in=max(ins) if ins else 0, min_in=min(ins) if ins else 0,
+            p95_out=p95(outs), max_in=max(ins) if ins else 0, min_in=min(ins_base) if ins_base else 0,
             tot_in=sum(ins), tot_out=sum(outs), cache_read=sum(c["cache_read"] for c in cs),
             max_tokens=next((c["max_tokens"] for c in cs if c.get("max_tokens")), None) or opts.get("maxTokensToSample") or opts.get("maxTokens") or opts.get("maxOutputTokens"),
             prompt_caching=opts.get("promptCaching") or "", cost_in=sum(c["cost_in"] for c in cs),
