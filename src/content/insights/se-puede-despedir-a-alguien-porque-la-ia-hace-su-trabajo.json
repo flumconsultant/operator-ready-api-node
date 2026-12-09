@@ -1,0 +1,317 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-09",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "operating-model",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "se-puede-despedir-a-alguien-porque-la-ia-hace-su-trabajo",
+    "titulo": "¿Se puede despedir porque la IA hace el trabajo?",
+    "entradilla": "Se puede, pero la IA nunca es la causa que se demuestra. Lo que sostiene un despido es que el proceso cambió y el puesto dejó de tener contenido, y eso se prueba con el rediseño del proceso, no con la factura de una licencia. Cuando la empresa solo puede mostrar que compró una herramienta, lo que tiene es un despido difícil de defender, ante un juez y ante el equipo que se queda.",
+    "descripcion": "Sí, si se demuestra que el proceso se rediseñó y las tareas del puesto desaparecieron. Comprar una herramienta de IA no prueba nada por sí solo.",
+    "linkedin": {
+      "texto": "Comprar una licencia de IA no elimina un puesto.\n\nLo elimina un proceso rediseñado, con las tareas que desaparecieron escritas y medidas. Sin ese rediseño, la empresa solo puede demostrar que compró una herramienta.\n\nY el equipo que se queda toma nota de cómo se decidió.",
+      "hashtags": [
+        "IA",
+        "ModeloOperativo",
+        "Talento"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Se puede, pero la IA nunca es la causa que se demuestra. Lo que sostiene un despido es que el proceso cambió y el puesto dejó de tener contenido, y eso se prueba con el rediseño del proceso, no con la factura de una licencia. Cuando la empresa solo puede mostrar que compró una herramienta, lo que tiene es un despido difícil de defender, ante un juez y ante el equipo que se queda."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante décadas, la tecnología ha sido una razón aceptada para reorganizar plantillas. Llegó el ERP y desaparecieron puestos de digitación. Llegó la banca en línea y se cerraron ventanillas. Por eso la legislación laboral de muchos países contempla despidos por causas técnicas, organizativas o tecnológicas, con nombres y requisitos distintos en cada uno."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La IA llega a ese marco con una diferencia que importa. Un ERP reemplazaba un proceso entero y quedaba a la vista. La IA entra tarea por tarea, muchas veces a prueba, con licencias que se contratan en un mes y se cancelan en otro. Es fácil que una dirección concluya que el trabajo de una persona ya lo hace la IA cuando lo único que cambió es la herramienta disponible."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Y en ese hueco está el riesgo. Quien tiene que valorar el despido, sea un juez, una autoridad laboral o un representante de los trabajadores, no pregunta si la empresa usa IA. Pregunta qué cambió en el trabajo y si ese cambio justifica que el puesto desaparezca."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Se puede despedir a alguien porque ahora su trabajo lo hace la IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sí, cuando la empresa puede demostrar que rediseñó el proceso y que las tareas que justificaban el puesto ya no existen o ya no las hace una persona. La causa que se acredita es organizativa o técnica, y la IA es solo el medio. Lo que convierte esa causa en algo demostrable es un rastro concreto: el proceso antes y después, las tareas que salieron del puesto, el volumen que ahora resuelve el sistema y quién supervisa lo que queda. Las condiciones exactas, la indemnización y el procedimiento dependen de cada país y de cada contrato, así que la decisión se toma con el área legal antes de comunicarla."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que una empresa se está preparando para un despido que le va a costar defender:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "La justificación interna es «ya tenemos la herramienta», sin un documento que describa el proceso nuevo.",
+          "La IA sigue en piloto o con un contrato que puede cancelarse en unos meses.",
+          "Las tareas del puesto se van a repartir entre el resto del equipo en lugar de desaparecer.",
+          "Nadie ha medido cuánto volumen resuelve el sistema sin que una persona lo corrija."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La causa",
+        "texto": "Lo que elimina un puesto es el rediseño del proceso, no la compra de la herramienta"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en un equipo de cuentas por pagar de seis personas. La empresa contrata un sistema que lee facturas, las cruza con órdenes de compra y propone el asiento. Si eso es todo lo que cambia, las seis personas siguen haciendo lo mismo con una herramienta mejor: revisan cada propuesta, corrigen las excepciones y responden a los proveedores. El puesto no se ha vaciado, solo se ha vuelto más rápido."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El puesto empieza a vaciarse cuando alguien decide que las facturas que cuadran con la orden de compra se contabilizan sin revisión, que las excepciones van a una cola atendida por dos personas y que el contacto con proveedores pasa a un portal. Esa es una decisión de proceso, con fecha y con responsable, y es la que se puede mostrar. Sin ella, decir que la IA hace el trabajo de cuatro personas es una opinión."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El trabajo que queda",
+        "texto": "Si el trabajo se reparte entre los que quedan, el puesto no ha desaparecido"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un patrón frecuente es despedir a una persona y repartir sus tareas entre tres compañeros, confiando en que la IA les dé el tiempo. Desde dentro parece eficiencia. Desde fuera se lee de otra manera: el trabajo sigue existiendo, solo que ahora lo hacen otros. Si las tareas se trasladaron y no se eliminaron, la empresa ha concentrado la carga en lugar de demostrar que el puesto sobraba."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso conviene medir antes de decidir. Cuántos casos resuelve el sistema sin corrección humana, cuántos se escalan, cuánto tiempo de supervisión exige lo que queda. Con esos números se sabe si sobra un puesto, si sobra medio o si lo que sobra es carga que hoy se hace mal. Y esos mismos números son los que la empresa tendrá que enseñar si el despido se discute."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Un despido por IA se defiende con el proceso que cambió, no con la herramienta que se compró.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Lo que mira el equipo",
+        "texto": "El equipo que se queda juzga el despido por cómo se decidió"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay un tribunal que no aparece en ninguna ley: las personas que siguen en la empresa. Si ven que un compañero sale porque «ahora lo hace la IA», sin rediseño visible y sin que nadie haya mirado si podía ocupar otro puesto, sacan una conclusión rápida. Cada mejora que logren con IA puede acabar en su propia salida. A partir de ahí, las mejoras dejan de declararse y la productividad que la empresa buscaba se queda escondida."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Muchas legislaciones exigen además valorar alternativas antes de despedir, como la recolocación o la formación para otro puesto. Aunque la ley no lo pida, revisarlo tiene sentido operativo: el rediseño casi siempre crea trabajo nuevo, como supervisar excepciones, mantener reglas o atender los casos difíciles. Quien conoce el proceso antiguo suele ser el candidato natural para ese trabajo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Antes de decidir",
+        "texto": "Qué tiene que estar escrito antes de plantear un despido por IA"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. El proceso antes y después",
+            "definicion": "Un documento que describa qué pasos hacía una persona, cuáles hace ahora el sistema y cuáles siguen en manos de alguien. Es la base de la causa y lo primero que se va a pedir."
+          },
+          {
+            "termino": "2. El volumen medido en producción",
+            "definicion": "Cuántos casos resuelve el sistema sin corrección, durante un periodo suficiente y fuera de piloto. Sin esa medición, la reducción de carga es una estimación."
+          },
+          {
+            "termino": "3. El destino de cada tarea",
+            "definicion": "Para cada tarea del puesto: si desapareció, si la hace el sistema o si pasó a otra persona. Las que pasaron a otra persona no cuentan como eliminadas."
+          },
+          {
+            "termino": "4. Las alternativas revisadas",
+            "definicion": "Qué puestos nuevos crea el rediseño y si la persona afectada podía ocuparlos con formación razonable. Se revisa con el área legal y de personas antes de comunicar nada."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por separar dos decisiones que suelen tomarse juntas. Primero, el rediseño del proceso, con su documento, su medición en producción y su responsable. Después, y solo con eso en la mano, la conversación sobre la plantilla. Si el rediseño todavía no existe, la pregunta sobre despedir llega antes de tiempo."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es legal despedir a un empleado porque su trabajo lo hace ahora la IA?",
+            "respuesta": "En muchos países puede ser legal como despido por causas técnicas, organizativas o tecnológicas, pero la causa que se tiene que demostrar es el cambio en el trabajo, no la compra de la herramienta. La empresa debe poder mostrar qué proceso se rediseñó y qué tareas del puesto dejaron de existir. Los requisitos, el procedimiento y la indemnización varían según el país y el contrato, así que conviene revisarlo con un abogado laboralista antes de decidir."
+          },
+          {
+            "pregunta": "¿Qué pruebas necesita una empresa para justificar un despido por automatización con IA?",
+            "respuesta": "Lo que sostiene la causa es documentación del proceso: cómo funcionaba antes, cómo funciona ahora, qué tareas asumió el sistema y cuánto volumen resuelve sin corrección humana en producción. También ayuda mostrar qué pasó con cada tarea del puesto y qué alternativas se revisaron. La factura de una licencia o un piloto en marcha no bastan por sí solos."
+          },
+          {
+            "pregunta": "¿Se puede despedir a alguien y repartir su trabajo entre el resto con ayuda de la IA?",
+            "respuesta": "Es arriesgado, porque si las tareas se trasladan a otros compañeros el trabajo sigue existiendo y es difícil sostener que el puesto sobraba. Además concentra carga en el equipo que se queda. Antes de decidir conviene medir cuánto trabajo elimina realmente el sistema y cuánto solo se mueve de una persona a otra."
+          },
+          {
+            "pregunta": "¿Qué alternativas hay al despido cuando la IA asume parte de un puesto?",
+            "respuesta": "Las más comunes son rediseñar el puesto para que asuma otras tareas, recolocar a la persona en el trabajo nuevo que crea el rediseño, como supervisar excepciones o mantener reglas, o formarla para otro rol. Algunas legislaciones exigen valorar estas opciones antes de despedir. Aunque no lo exijan, quien conoce el proceso antiguo suele ser el mejor candidato para supervisar el nuevo."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para quien dirige, la consecuencia es de orden. Una empresa que decide la plantilla antes de rediseñar el proceso está apostando a que la herramienta hará el trabajo, y lo descubre cuando ya no puede dar marcha atrás. ¿Tiene tu empresa escrito el proceso nuevo de las áreas donde ya se habla de reducir puestos?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Rediseñemos el proceso antes de decidir sobre la plantilla",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-you-fire-someone-because-ai-does-their-job",
+    "titulo": "Can you fire someone because AI now does their job?",
+    "entradilla": "You can, but AI is never the cause you have to prove. What holds up a dismissal is that the process changed and the role no longer has work in it, and you prove that with a redesigned process, not a software invoice. If all the company can show is that it bought a tool, it has a dismissal that is hard to defend, in front of a judge and in front of the team that stays.",
+    "descripcion": "Yes, if you can show the process was redesigned and the role's tasks are gone. Buying an AI tool proves nothing on its own.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "You can, but AI is never the cause you have to prove. What holds up a dismissal is that the process changed and the role no longer has work in it, and you prove that with a redesigned process, not a software invoice. If all the company can show is that it bought a tool, it has a dismissal that is hard to defend, in front of a judge and in front of the team that stays."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For decades, technology has been an accepted reason to reorganise a workforce. ERP arrived and data entry roles went. Online banking arrived and branch counters closed. That's why employment law in many countries allows for dismissals on technical, organisational or technological grounds, under different names and with different requirements in each."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "AI enters that framework with one difference that matters. An ERP replaced a whole process, in plain sight. AI comes in task by task, often on trial, with subscriptions signed one month and cancelled the next. It's easy for leadership to conclude that AI now does someone's job when the only thing that changed is which tool is available."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That gap is where the risk sits. Whoever has to assess the dismissal, whether a judge, a labour authority or employee representatives, doesn't ask whether the company uses AI. They ask what changed in the work and whether that change means the role is gone."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Can you dismiss someone because AI now does their job?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yes, when the company can show it redesigned the process and that the tasks justifying the role no longer exist or are no longer done by a person. The ground you prove is organisational or technical, and AI is only the means. What makes that ground provable is a concrete trail: the process before and after, the tasks that left the role, the volume the system now handles and who oversees what remains. The exact conditions, severance and procedure depend on each country and each contract, so the decision is taken with legal before it is communicated."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs a company is heading for a dismissal it will struggle to defend:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "The internal rationale is \"we have the tool now\", with no document describing the new process.",
+          "The AI is still in pilot, or on a contract that can be cancelled within months.",
+          "The role's tasks will be spread across the rest of the team rather than disappearing.",
+          "Nobody has measured how much volume the system handles without a person correcting it."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The ground",
+        "texto": "A role is removed by redesigning the process, not by buying the tool"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture an accounts payable team of six. The company brings in a system that reads invoices, matches them to purchase orders and proposes the journal entry. If that's all that changes, all six keep doing the same job with a better tool: they review every proposal, fix the exceptions and deal with suppliers. The role hasn't been emptied, it has just got faster."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The role starts to empty when someone decides that invoices matching the purchase order get posted without review, that exceptions go to a queue handled by two people, and that supplier contact moves to a portal. That is a process decision, with a date and an owner, and it's the thing you can show. Without it, saying AI does the work of four people is an opinion."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The work that remains",
+        "texto": "If the work is spread across those who stay, the role hasn't gone"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A common pattern is to let one person go and split their tasks across three colleagues, trusting AI to free up the time. From the inside it looks like efficiency. From the outside it reads differently: the work still exists, other people just do it now. If the tasks were moved rather than removed, the company has concentrated the load instead of showing the role was surplus."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That's why you measure before you decide. How many cases the system resolves without human correction, how many get escalated, how much oversight the remaining work needs. Those numbers tell you whether a whole role is surplus, half a role, or just work that is being done badly today. And they are the same numbers the company will have to produce if the dismissal is challenged."
+      },
+      {
+        "tipo": "cita",
+        "texto": "A dismissal attributed to AI is defended with the process that changed, not the tool that was bought.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What the team sees",
+        "texto": "The team that stays judges the dismissal by how it was decided"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "There's a tribunal no law mentions: the people still at the company. If they see a colleague leave because \"AI does it now\", with no visible redesign and no one checking whether they could fill another role, they draw a quick conclusion. Any gain they make with AI could end in their own exit. From then on, improvements stop being reported, and the productivity the company was after stays hidden."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Many legal systems also require alternatives to be considered before a dismissal, such as redeployment or retraining for another role. Even where the law doesn't ask for it, it makes operational sense: redesign almost always creates new work, such as handling exceptions, maintaining rules or taking the hard cases. Whoever knows the old process is usually the natural candidate for it."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Before deciding",
+        "texto": "What needs to be on paper before raising an AI-driven dismissal"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. The process before and after",
+            "definicion": "A document describing which steps a person used to do, which the system does now and which still sit with someone. It's the basis of the ground for dismissal and the first thing anyone will ask for."
+          },
+          {
+            "termino": "2. Volume measured in production",
+            "definicion": "How many cases the system resolves without correction, over a meaningful period and outside a pilot. Without that, the reduction in workload is an estimate."
+          },
+          {
+            "termino": "3. Where each task went",
+            "definicion": "For every task in the role: whether it disappeared, whether the system does it, or whether it moved to someone else. Tasks that moved to someone else don't count as removed."
+          },
+          {
+            "termino": "4. The alternatives reviewed",
+            "definicion": "Which new roles the redesign creates and whether the affected person could fill them with reasonable training. Review it with legal and HR before anything is communicated."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I'd start by separating two decisions that usually get taken together. First the process redesign, with its document, its measurement in production and its owner. Then, and only with that in hand, the conversation about headcount. If the redesign doesn't exist yet, the question about dismissals has arrived too early."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is it legal to fire an employee because AI now does their job?",
+            "respuesta": "In many countries it can be lawful as a dismissal on technical, organisational or technological grounds, but what has to be proved is the change in the work, not the purchase of a tool. The company needs to show which process was redesigned and which of the role's tasks no longer exist. Requirements, procedure and severance vary by country and contract, so check with an employment lawyer before deciding."
+          },
+          {
+            "pregunta": "What evidence does a company need to justify a dismissal due to AI automation?",
+            "respuesta": "The ground rests on process documentation: how it worked before, how it works now, which tasks the system took over and how much volume it resolves without human correction in production. It also helps to show what happened to each of the role's tasks and which alternatives were considered. A software invoice or a running pilot is not enough on its own."
+          },
+          {
+            "pregunta": "Can you let someone go and split their work across the team with AI's help?",
+            "respuesta": "It's risky, because if the tasks move to colleagues the work still exists and it's hard to argue the role was surplus. It also concentrates load on the team that stays. Before deciding, measure how much work the system actually removes and how much simply moves from one person to another."
+          },
+          {
+            "pregunta": "What are the alternatives to dismissal when AI takes over part of a role?",
+            "respuesta": "The most common are redesigning the role to take on other tasks, redeploying the person into the new work the redesign creates, such as handling exceptions or maintaining rules, or retraining them for another role. Some legal systems require these options to be considered before a dismissal. Even where they don't, the person who knows the old process is often the best one to oversee the new one."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For whoever runs the company, the consequence is about sequence. A company that decides headcount before redesigning the process is betting the tool will do the work, and finds out once there's no way back. Has your company written down the new process in the areas where cutting roles is already being discussed?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's redesign the process before deciding on headcount",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
