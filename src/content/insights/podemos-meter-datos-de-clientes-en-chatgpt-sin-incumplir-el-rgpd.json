@@ -1,0 +1,307 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-10",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "podemos-meter-datos-de-clientes-en-chatgpt-sin-incumplir-el-rgpd",
+    "titulo": "¿Podemos meter datos de clientes en ChatGPT?",
+    "entradilla": "Se puede, pero la respuesta no depende de ChatGPT. Depende de tres cosas que decide la empresa: desde qué cuenta se usa, para qué se recogió el dato y quién fijó de antemano qué datos pueden ir a qué herramienta. Cuando esa decisión la toma cada empleado en el momento de pegar el texto, el problema con el RGPD ya existe aunque nadie lo haya notado.",
+    "descripcion": "Sí, con una cuenta empresarial con contrato de encargado, una finalidad compatible y una regla previa sobre qué datos van a cada herramienta.",
+    "linkedin": {
+      "texto": "El riesgo con el RGPD no está en ChatGPT. Está en el momento de copiar y pegar.\n\nEl mismo dato de un cliente puede ir a la misma herramienta de forma legal o ilegal, según la cuenta, la finalidad y quién lo decidió. En la mayoría de las empresas lo decide quien tiene el texto delante.\n\nTres decisiones que deben estar tomadas antes de que alguien pegue nada.",
+      "hashtags": [
+        "IA",
+        "ProteccionDeDatos",
+        "RGPD"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Se puede, pero la respuesta no depende de ChatGPT. Depende de tres cosas que decide la empresa: desde qué cuenta se usa, para qué se recogió el dato y quién fijó de antemano qué datos pueden ir a qué herramienta. Cuando esa decisión la toma cada empleado en el momento de pegar el texto, el problema con el RGPD ya existe aunque nadie lo haya notado."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Desde que el RGPD empezó a aplicarse en 2018, casi todas las empresas ordenaron sus datos de clientes de la misma manera. Se firmaron contratos con el proveedor del CRM, con el del correo y con el de la nómina. Cada sistema que tocaba datos personales pasaba por compras, por legal y, si había, por el delegado de protección de datos. El dato salía de la empresa por puertas que alguien había revisado."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La IA generativa cambió la puerta. Un analista de atención al cliente que quiere responder mejor una queja copia el hilo de correos, con nombre, número de pedido y dirección, y lo pega en un asistente abierto en otra pestaña. No hubo compra, ni contrato, ni revisión. El dato salió en un copiar y pegar, y la empresa no tiene registro de que ocurrió."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la pregunta de si ChatGPT cumple el RGPD está mal planteada. Una herramienta no cumple ni incumple por sí sola. Quien trata los datos es la empresa, y lo que el reglamento le pide es que sepa qué datos envía, a quién, con qué contrato y para qué."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Podemos meter datos de clientes en ChatGPT sin incumplir el RGPD?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sí, cuando se cumplen tres condiciones a la vez. La primera, que se use una cuenta corporativa cuyo proveedor firme con la empresa un contrato de encargado del tratamiento y no use ese contenido para entrenar sus modelos. La segunda, que el uso encaje con la finalidad para la que se recogió el dato. La tercera, que exista una regla escrita, decidida antes, sobre qué tipos de datos pueden ir a cada herramienta. Si falla cualquiera de las tres, el envío es difícil de defender aunque la intención fuera buena. Los detalles dependen del país y del tipo de dato, así que la regla se cierra con el área legal o el delegado de protección de datos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que hoy esa decisión la está tomando cada persona por su cuenta:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "La política de IA dice «no introduzcas datos personales» y nadie sabe qué hacer con un correo que lleva el nombre del cliente.",
+          "Parte del equipo usa cuentas personales gratuitas porque la licencia corporativa no llega a todos.",
+          "El delegado de protección de datos no figura entre quienes aprobaron las herramientas de IA en uso.",
+          "Nadie puede decir qué asistentes de IA tienen contrato de encargado firmado y cuáles no."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La cuenta",
+        "texto": "El mismo ChatGPT es defendible o no según la cuenta desde la que se usa"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El artículo 28 del RGPD exige que, cuando un tercero trata datos personales por encargo de la empresa, exista un contrato que fije qué puede hacer con ellos. Los planes empresariales y la API de los grandes proveedores, OpenAI incluido, ofrecen ese acuerdo de tratamiento y no usan por defecto el contenido para entrenar. Una cuenta personal funciona con otras condiciones, que el empleado acepta a título individual y que la empresa no ha firmado."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es que la diferencia no se ve en pantalla. El analista que pega la queja ve la misma interfaz en las dos cuentas. Para el reglamento, en una hay un encargado con contrato y en la otra hay un tercero sin contrato que recibe datos de clientes. A eso se suma la transferencia internacional: si el proveedor procesa los datos fuera de la Unión Europea, la empresa tiene que poder apoyarse en una base válida, como su adhesión al Marco de Privacidad de Datos UE-EE. UU. que la Comisión Europea adoptó en 2023 o unas cláusulas contractuales tipo. Esa comprobación se hace una vez, al contratar, y no la puede hacer cada empleado."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La finalidad",
+        "texto": "El dato llegó para un fin, y la herramienta no amplía ese fin"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tener el mejor contrato no resuelve la segunda pregunta. El RGPD obliga a usar los datos para la finalidad con la que se recogieron o para una compatible. Resumir la queja de un cliente para contestarle mejor es la misma finalidad con otra herramienta. Cargar el historial de compras de toda la cartera para que un modelo clasifique a los clientes según su probabilidad de irse es una finalidad nueva, que puede exigir otra base legal, más información al cliente y, si el tratamiento es de riesgo alto, una evaluación de impacto según el artículo 35."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por ejemplo, una aseguradora puede usar un asistente para redactar la respuesta a un siniestro con los datos del expediente. Si en ese expediente hay un informe médico, ya no se trata de un dato de contacto sino de un dato de salud, una de las categorías especiales del artículo 9, con reglas más estrictas. La herramienta es la misma y la conversación con el cliente también. Lo que cambia es el tipo de dato, y con él lo que la empresa necesita tener resuelto antes."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El RGPD no pregunta qué herramienta usaste. Pregunta quién decidió que ese dato podía ir ahí.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La regla",
+        "texto": "La decisión se toma antes de que alguien pegue el texto, no en el momento"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las políticas que prohíben meter datos personales en la IA fallan por una razón práctica: casi todo el trabajo con clientes lleva datos personales. Una regla imposible de cumplir se incumple en silencio, y el uso se va a cuentas personales donde la empresa no ve nada. Lo que funciona es convertir la pregunta en una tabla corta que cualquiera pueda aplicar sin consultar, con un dueño que la mantenga."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Datos que pueden ir a cualquier herramienta aprobada",
+            "definicion": "Información sin datos personales o ya anonimizada de verdad. Conviene recordar que un dato seudonimizado, por ejemplo con el nombre cambiado por un código, sigue siendo personal para el RGPD."
+          },
+          {
+            "termino": "2. Datos de clientes, solo en cuentas corporativas con contrato",
+            "definicion": "Nombres, contactos, pedidos e historial, siempre para la misma finalidad con la que se recogieron. Nunca en cuentas personales, aunque el plan gratuito sea más cómodo."
+          },
+          {
+            "termino": "3. Datos sensibles, solo en herramientas evaluadas para ese uso",
+            "definicion": "Salud, datos financieros detallados o de menores. Requieren una evaluación previa y, muchas veces, una herramienta configurada específicamente, no el asistente general."
+          },
+          {
+            "termino": "4. Un dueño con nombre",
+            "definicion": "El delegado de protección de datos o quien haga esa función aprueba cada herramienta nueva y actualiza la tabla. Si no hay dueño, la tabla envejece en un trimestre."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Si la empresa opera solo en Latinoamérica, el RGPD puede no aplicarle, salvo que ofrezca bienes o servicios a personas en la Unión Europea. Aun así, las leyes de protección de datos de países como Brasil, Colombia o Perú se apoyan en principios parecidos de finalidad, consentimiento y control de las transferencias. La tabla sirve igual; cambian las referencias legales."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por un inventario de una semana: qué asistentes de IA usa la gente con datos de clientes, desde qué cuentas y para qué tareas. Con eso se sabe si el problema es de licencias, de contratos o de finalidad, y la tabla se escribe sobre lo que ya ocurre, no sobre lo que la política supone."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es legal usar ChatGPT con datos personales de clientes en una empresa?",
+            "respuesta": "Puede serlo si se usa una cuenta corporativa cuyo proveedor firme un contrato de encargado del tratamiento con la empresa, si el uso encaja con la finalidad para la que se recogieron los datos y si hay una base válida para la transferencia internacional. Con una cuenta personal gratuita es muy difícil de justificar, porque la empresa no tiene contrato con el proveedor. La decisión final conviene revisarla con el delegado de protección de datos."
+          },
+          {
+            "pregunta": "¿Qué diferencia hay entre usar ChatGPT con una cuenta personal y con un plan empresarial según el RGPD?",
+            "respuesta": "Con un plan empresarial o la API, el proveedor actúa como encargado del tratamiento bajo un contrato firmado con la empresa y, por defecto, no usa el contenido para entrenar sus modelos. Con una cuenta personal, las condiciones las acepta el empleado a título individual y la empresa no tiene ese contrato. Para el RGPD, la primera situación es un encargo regulado y la segunda es una cesión de datos a un tercero sin garantías firmadas."
+          },
+          {
+            "pregunta": "¿Basta con quitar el nombre del cliente antes de pegar el texto en la IA?",
+            "respuesta": "Normalmente no. Cambiar el nombre por un código es seudonimizar, y el RGPD sigue considerando personal un dato seudonimizado si se puede volver a asociar a la persona. Además, un número de pedido, una dirección o el detalle de una queja pueden identificar al cliente sin su nombre. Solo los datos anonimizados de forma que no se pueda reidentificar a nadie quedan fuera del reglamento."
+          },
+          {
+            "pregunta": "¿Quién debe decidir qué datos se pueden usar con herramientas de IA en la empresa?",
+            "respuesta": "La empresa, no cada empleado. Lo práctico es que el delegado de protección de datos, o quien cumpla esa función, apruebe las herramientas y mantenga una tabla corta que diga qué tipos de datos pueden ir a cada una. Así la persona que trabaja con el cliente aplica una regla clara en lugar de decidir sobre la marcha si algo es legal."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Mientras esa tabla no exista, la empresa sí tiene una política de datos para la IA. La está escribiendo cada empleado, una pestaña a la vez. La pregunta para la dirección es si conoce esa política o si la descubrirá cuando un cliente pregunte dónde fueron sus datos."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Ordenemos qué datos pueden ir a cada herramienta de IA",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-we-put-customer-data-into-chatgpt-under-gdpr",
+    "titulo": "Can we put customer data into ChatGPT under GDPR?",
+    "entradilla": "You can, but the answer has little to do with ChatGPT. It turns on three things the company decides: which account the tool runs under, what purpose the data was collected for, and who set out in advance which data may go into which tool. When each employee makes that call at the moment of pasting, the GDPR problem already exists, whether or not anyone has noticed.",
+    "descripcion": "Yes, with a business account under a data processing agreement, a compatible purpose and a rule set in advance on which data goes into which tool.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "You can, but the answer has little to do with ChatGPT. It turns on three things the company decides: which account the tool runs under, what purpose the data was collected for, and who set out in advance which data may go into which tool. When each employee makes that call at the moment of pasting, the GDPR problem already exists, whether or not anyone has noticed."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "When GDPR came into force in 2018, most companies tidied up their customer data the same way. They signed agreements with the CRM vendor, the email provider and the payroll provider. Any system that touched personal data went through procurement, legal and, where there was one, the data protection officer. Data left the company through doors someone had checked."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Generative AI moved the door. A customer service analyst who wants to write a better reply to a complaint copies the email thread, with name, order number and address, and pastes it into an assistant open in another tab. No purchase, no contract, no review. The data left in a copy and paste, and the company has no record that it happened."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That is why asking whether ChatGPT is GDPR compliant misses the point. A tool is neither compliant nor non-compliant on its own. The company is the one processing the data, and what the regulation asks is that it knows which data it sends, to whom, under what contract and for what purpose."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Can we put customer data into ChatGPT without breaching GDPR?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yes, when three conditions hold at once. First, the tool runs under a business account whose provider signs a data processing agreement with the company and does not train its models on that content. Second, the use fits the purpose the data was collected for. Third, there is a written rule, agreed beforehand, on which types of data may go into each tool. If any one of the three is missing, the transfer is hard to defend, however good the intention. The details vary by country and by type of data, so the rule gets signed off with legal or the data protection officer."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs that each person is currently making that decision alone:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "The AI policy says \"do not enter personal data\" and nobody knows what to do with an email that carries the customer's name.",
+          "Part of the team uses free personal accounts because the corporate licence does not cover everyone.",
+          "The data protection officer is not among the people who approved the AI tools in use.",
+          "Nobody can say which AI assistants have a signed data processing agreement and which do not."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The account",
+        "texto": "The same ChatGPT is defensible or not depending on the account"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Article 28 of GDPR requires a contract whenever a third party processes personal data on the company's behalf, setting out what it may do with that data. The business plans and APIs of the major providers, OpenAI included, offer that agreement and do not train on customer content by default. A personal account runs on different terms, accepted by the employee as an individual and never signed by the company."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The catch is that the difference is invisible on screen. The analyst pasting the complaint sees the same interface either way. In the regulation's eyes, one is a processor under contract and the other is a third party with no contract receiving customer data. Then there is the international transfer: if the provider processes data outside the European Union, the company needs a valid basis for it, such as the provider's certification under the EU-US Data Privacy Framework adopted by the European Commission in 2023, or standard contractual clauses. That check happens once, at contract stage. It cannot be left to each employee."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The purpose",
+        "texto": "Data arrives for a purpose, and a new tool does not widen it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The best contract does not settle the second question. GDPR requires data to be used for the purpose it was collected for, or a compatible one. Summarising a customer's complaint to answer it better is the same purpose with a different tool. Loading the purchase history of the whole customer base so a model can rank customers by their likelihood to leave is a new purpose. It may need a different legal basis, more information for the customer and, if the processing is high risk, a data protection impact assessment under Article 35."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Take an insurer using an assistant to draft the reply on a claim from the case file. If that file holds a medical report, the assistant is no longer handling contact details but health data, one of the special categories in Article 9, with stricter rules. Same tool, same conversation with the customer. What changed is the type of data, and with it what the company needs to have settled first."
+      },
+      {
+        "tipo": "cita",
+        "texto": "GDPR does not ask which tool you used. It asks who decided that data could go there.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The rule",
+        "texto": "The decision is made before anyone pastes, not in the moment"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Policies that ban personal data in AI tools fail for a practical reason: nearly all customer work involves personal data. A rule nobody can follow gets broken quietly, and usage drifts to personal accounts where the company sees nothing. What works is turning the question into a short table anyone can apply without asking, with an owner who keeps it current."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Data that can go into any approved tool",
+            "definicion": "Information with no personal data, or data that is genuinely anonymised. Worth remembering that pseudonymised data, say with the name swapped for a code, is still personal data under GDPR."
+          },
+          {
+            "termino": "2. Customer data, only in business accounts under contract",
+            "definicion": "Names, contact details, orders and history, always for the purpose they were collected for. Never in personal accounts, however convenient the free plan is."
+          },
+          {
+            "termino": "3. Sensitive data, only in tools assessed for that use",
+            "definicion": "Health, detailed financial data or data about children. These need a prior assessment and often a tool configured for the job, not the general assistant."
+          },
+          {
+            "termino": "4. A named owner",
+            "definicion": "The data protection officer, or whoever fills that role, approves each new tool and keeps the table current. Without an owner, the table is out of date within a quarter."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A company operating only in Latin America may fall outside GDPR, unless it offers goods or services to people in the European Union. Even so, the data protection laws of countries such as Brazil, Colombia and Peru rest on similar principles of purpose, consent and control over transfers. The table works the same way; only the legal references change."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with a one-week inventory: which AI assistants people use with customer data, from which accounts and for which tasks. That tells you whether the gap is licences, contracts or purpose, and the table gets written around what already happens rather than what the policy assumes."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is it legal for a company to use ChatGPT with customers' personal data?",
+            "respuesta": "It can be, if the tool runs under a business account whose provider signs a data processing agreement with the company, the use fits the purpose the data was collected for, and there is a valid basis for any international transfer. With a free personal account it is very hard to justify, because the company has no contract with the provider. The final call is worth reviewing with the data protection officer."
+          },
+          {
+            "pregunta": "What is the GDPR difference between a personal ChatGPT account and a business plan?",
+            "respuesta": "On a business plan or the API, the provider acts as a processor under a contract signed with the company and, by default, does not train its models on the content. On a personal account, the terms are accepted by the employee as an individual and the company has no such contract. Under GDPR, the first is regulated processing on the company's behalf and the second is a disclosure of data to a third party with no signed safeguards."
+          },
+          {
+            "pregunta": "Is removing the customer's name before pasting text into AI enough?",
+            "respuesta": "Usually not. Replacing a name with a code is pseudonymisation, and GDPR still treats pseudonymised data as personal if it can be linked back to the person. An order number, an address or the details of a complaint can identify a customer without the name. Only data anonymised so that nobody can be re-identified falls outside the regulation."
+          },
+          {
+            "pregunta": "Who should decide which data can be used with AI tools in a company?",
+            "respuesta": "The company, not each employee. In practice, the data protection officer, or whoever fills that role, approves the tools and keeps a short table setting out which types of data may go into each one. The person working with the customer then applies a clear rule instead of deciding on the spot whether something is lawful."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Until that table exists, the company does have a data policy for AI. Each employee is writing it, one browser tab at a time. The question for leadership is whether it knows what that policy says, or will find out when a customer asks where their data went."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's settle which data can go into each AI tool",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
