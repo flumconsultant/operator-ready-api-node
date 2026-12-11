@@ -1,0 +1,317 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-11",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "podemos-usar-ia-para-filtrar-curriculums-sin-incumplir-la-ley",
+    "titulo": "¿Podemos usar IA para filtrar currículums?",
+    "entradilla": "Se puede, siempre que la IA ordene el trabajo de quien decide y no sea ella quien descarta. La ley no mira la herramienta: mira si un candidato quedó fuera sin que una persona con criterio revisara su caso. Por eso la pregunta útil no es qué software comprar, sino en qué punto del proceso se toma la decisión de descartar y quién la firma.",
+    "descripcion": "Sí, si la IA ordena y resume pero el descarte lo decide una persona que revisa de verdad, con criterios escritos y registro de cada decisión.",
+    "linkedin": {
+      "texto": "Casi ninguna empresa decide descartar candidatos con IA. Lo decide sin darse cuenta, el día que configura un umbral de puntuación.\n\nA partir de ese número, cientos de personas quedan fuera sin que nadie haya leído su currículum. Para la ley, ahí está la decisión que importa.\n\nQué parte del filtro se puede automatizar y cuál tiene que firmar una persona.",
+      "hashtags": [
+        "IA",
+        "Seleccion",
+        "RRHH"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Se puede, siempre que la IA ordene el trabajo de quien decide y no sea ella quien descarta. La ley no mira la herramienta: mira si un candidato quedó fuera sin que una persona con criterio revisara su caso. Por eso la pregunta útil no es qué software comprar, sino en qué punto del proceso se toma la decisión de descartar y quién la firma."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante años, el primer filtro de una vacante funcionó igual en casi todas las empresas. Llegaban cientos de currículums, alguien de selección dedicaba unos segundos a cada uno y separaba los que pasaban a entrevista. Era un filtro rápido e imperfecto, pero tenía una ventaja que nadie valoraba: cada descarte lo hacía una persona que podía explicar por qué."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las herramientas de selección con IA prometen hacer ese primer corte en minutos. Leen el currículum, lo comparan con la descripción del puesto y devuelven una puntuación. El problema aparece en la configuración: alguien fija que solo pasan los candidatos por encima de un umbral, y desde ese momento la mayoría de las personas que se presentaron queda fuera sin que nadie haya mirado su caso. La empresa cree que compró una herramienta para ahorrar tiempo. En la práctica delegó la decisión de descartar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ese es el punto que miran las normas de protección de datos y la regulación de IA, y es donde conviene poner la atención antes de firmar con un proveedor."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Podemos usar IA para filtrar currículums sin incumplir la ley?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sí, con tres condiciones. La primera, que ningún candidato quede descartado solo por la decisión del sistema: una persona revisa los casos y puede cambiar el resultado. La segunda, que los criterios con los que el sistema ordena estén escritos, relacionados con el puesto y revisados para no arrastrar sesgos. La tercera, que el candidato sepa que se usa IA en el proceso y tenga a quién pedir una revisión. Con eso, la IA es una ayuda a la selección. Sin eso, es una decisión automatizada sobre el acceso a un empleo, que es justo lo que la ley limita. Los detalles cambian según el país, así que el diseño final se cierra con el área legal."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que hoy el sistema está decidiendo solo:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Existe un umbral de puntuación y nadie revisa a los candidatos que quedan por debajo.",
+          "El equipo de selección no sabe explicar por qué un candidato concreto recibió su puntuación.",
+          "Los criterios del filtro los configuró el proveedor o se copiaron de la descripción del puesto sin revisarlos.",
+          "Los candidatos reciben un rechazo automático y el anuncio no dice que se usa IA."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El descarte",
+        "texto": "La ley limita la decisión automática, no la ayuda automática"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El artículo 22 del RGPD reconoce a las personas el derecho a no ser objeto de una decisión basada únicamente en un tratamiento automatizado que les afecte de forma significativa. Quedar fuera de un proceso de selección es un efecto de ese tipo. Las directrices europeas sobre decisiones automatizadas, publicadas por el Grupo de Trabajo del Artículo 29 en 2018, añaden un matiz que importa mucho en la práctica: la intervención humana tiene que ser real. Una persona que aprueba en bloque lo que propuso el sistema, sin capacidad ni tiempo para cambiarlo, no convierte la decisión en humana."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una vacante de atención al cliente que recibe ochocientas solicitudes. Si el sistema ordena las ochocientas y la reclutadora revisa las cien primeras y una muestra del resto, la IA está ayudando a decidir. Si el sistema envía un rechazo automático a las setecientas de abajo, la IA decidió. La herramienta puede ser la misma en los dos casos. Lo que cambia es dónde termina el trabajo del sistema y dónde empieza el de la persona, y eso se decide al configurar el proceso, no al usarlo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El riesgo",
+        "texto": "El AI Act trata el filtrado de candidatos como uso de alto riesgo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El Reglamento europeo de IA incluye en su anexo III, entre los usos de alto riesgo, los sistemas que se emplean para seleccionar personas, en particular para filtrar solicitudes y evaluar candidatos. Para la empresa que los usa, eso significa obligaciones propias, aunque el sistema lo haya desarrollado otro: usarlo según las instrucciones del proveedor, asignar la supervisión humana a personas con la competencia y la autoridad necesarias, conservar los registros que genera el sistema e informar a los representantes de los trabajadores y a las personas afectadas. El calendario de aplicación de estas obligaciones lo ha estado ajustando la Unión Europea, así que conviene confirmar la fecha vigente con el área legal. Lo que no cambia es la dirección: quien filtra candidatos con IA va a tener que demostrar cómo lo supervisa."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Fuera de Europa el principio es parecido. En Brasil, la LGPD reconoce en su artículo 20 el derecho a pedir la revisión de decisiones tomadas únicamente con tratamiento automatizado. Una empresa latinoamericana que selecciona personal en varios países hace bien en diseñar el proceso pensando en la norma más exigente: es más barato que mantener un proceso distinto por país."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La IA puede ordenar la pila de currículums. Descartar a una persona lo tiene que firmar alguien que pueda explicar por qué.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El sesgo",
+        "texto": "Un filtro que aprende de las contrataciones pasadas repite sus preferencias"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El tercer riesgo es menos visible y más difícil de corregir después. Un modelo que aprende qué es un buen candidato a partir de quién se contrató antes aprende también los sesgos de esas decisiones. El caso más citado lo contó Reuters en 2018: Amazon abandonó una herramienta experimental de selección porque penalizaba los currículums que mencionaban la palabra «mujeres», ya que se había entrenado con una década de contrataciones mayoritariamente masculinas. Nadie programó esa preferencia. La heredó de los datos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es que el sesgo no se detecta mirando candidatos uno por uno. Se detecta comparando grupos: qué proporción de mujeres, de mayores de cincuenta o de personas de ciertas universidades pasa el filtro frente a la que se presentó. Esa comparación se hace antes de poner el sistema en marcha y se repite cada cierto tiempo, porque los currículums que llegan cambian y el sistema también."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El diseño",
+        "texto": "Qué parte del filtro se puede automatizar y cuál no"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Extraer y ordenar, sí",
+            "definicion": "Leer currículums, sacar experiencia, formación e idiomas, y ordenarlos según criterios escritos. Es el trabajo que más tiempo consume y el que menos riesgo tiene si nadie queda fuera por él."
+          },
+          {
+            "termino": "2. Resumir para quien decide, sí",
+            "definicion": "Preparar para cada candidato una ficha que explique por qué recibió su posición. Si el sistema no puede explicar su orden, la persona que revisa tampoco podrá defenderlo."
+          },
+          {
+            "termino": "3. Descartar, no sin una persona",
+            "definicion": "El rechazo lo firma alguien con tiempo y autoridad para cambiar el resultado. Revisar una muestra de los candidatos peor puntuados es la forma práctica de comprobar que el filtro no deja fuera a quien no debía."
+          },
+          {
+            "termino": "4. Medir por grupos, siempre",
+            "definicion": "Comparar quién se presenta con quién pasa el filtro, antes de lanzar el sistema y cada trimestre. Sin esa medición, un sesgo puede durar años sin que nadie lo vea."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por una sola vacante con volumen y por una pregunta: ¿cuántos candidatos quedaron fuera sin que una persona viera su currículum? Si la respuesta es «no lo sabemos» o «la mayoría», el proceso se rediseña antes de ampliar la herramienta a más puestos."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es legal usar inteligencia artificial para filtrar currículums?",
+            "respuesta": "Sí, siempre que la IA no tome sola la decisión de descartar a un candidato. El RGPD limita las decisiones basadas únicamente en tratamiento automatizado que afectan de forma significativa a una persona, y quedar fuera de una selección lo es. Si una persona revisa los casos con capacidad real para cambiar el resultado, los criterios están escritos y el candidato sabe que se usa IA, el uso es defendible. Conviene cerrar el diseño con el área legal de cada país."
+          },
+          {
+            "pregunta": "¿El AI Act considera de alto riesgo la IA que se usa en selección de personal?",
+            "respuesta": "Sí. El anexo III del Reglamento europeo de IA incluye entre los usos de alto riesgo los sistemas para seleccionar personas, en particular para filtrar solicitudes y evaluar candidatos. La empresa que los usa tiene obligaciones propias: supervisión humana por personas competentes, uso conforme a las instrucciones, conservación de registros e información a los trabajadores y a los afectados. El calendario de aplicación conviene confirmarlo con el área legal."
+          },
+          {
+            "pregunta": "¿Basta con que una persona apruebe la lista que propone la IA?",
+            "respuesta": "No, si esa aprobación es un trámite. Las directrices europeas sobre decisiones automatizadas exigen que la intervención humana sea real: la persona tiene que tener tiempo, información y autoridad para cambiar el resultado. Revisar una muestra de los candidatos descartados y poder explicar cada rechazo es lo que distingue una supervisión real de una firma en bloque."
+          },
+          {
+            "pregunta": "¿Cómo se comprueba si una herramienta de selección con IA tiene sesgos?",
+            "respuesta": "Comparando grupos, no candidatos sueltos. Se mide qué proporción de cada grupo, por ejemplo por sexo o por edad, pasa el filtro frente a la proporción que se presentó. Si la diferencia es grande y no la explica un requisito del puesto, el filtro tiene un sesgo. La medición se hace antes de poner el sistema en marcha y se repite de forma periódica."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La IA en selección suele aprobarse como una compra de eficiencia, y por eso la decide quien mira el tiempo por vacante. Pero lo que se configura en esa compra es quién decide el acceso a un empleo en la empresa. La pregunta para la dirección es si esa decisión la tomó alguien a propósito o quedó escondida en un umbral de puntuación."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Diseñemos un proceso de selección con IA que se pueda defender",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-we-use-ai-to-screen-cvs-legally",
+    "titulo": "Can we legally use AI to screen CVs?",
+    "entradilla": "You can, as long as the AI organises the work of the person deciding and is not the one rejecting candidates. The law is not interested in the tool. It asks whether someone was turned down without a person with judgement looking at their case. So the useful question is not which software to buy, but where in the process the rejection happens and who signs it.",
+    "descripcion": "Yes, if the AI sorts and summarises but a person who genuinely reviews makes the rejection, with written criteria and a record of every decision.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "You can, as long as the AI organises the work of the person deciding and is not the one rejecting candidates. The law is not interested in the tool. It asks whether someone was turned down without a person with judgement looking at their case. So the useful question is not which software to buy, but where in the process the rejection happens and who signs it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For years, the first sift on a vacancy worked the same way almost everywhere. Hundreds of CVs came in, a recruiter spent a few seconds on each, and set aside the ones going through to interview. It was quick and imperfect, but it had one advantage nobody gave it credit for: every rejection was made by a person who could say why."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "AI screening tools promise to make that first cut in minutes. They read the CV, compare it with the job description and return a score. The trouble starts in the setup. Someone decides that only candidates above a threshold go forward, and from then on most applicants are out without anyone having looked at them. The company thinks it bought a tool to save time. In practice, it handed over the decision to reject."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That is the point data protection law and AI regulation focus on, and it is where attention belongs before signing with a vendor."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Can we use AI to screen CVs without breaking the law?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yes, on three conditions. First, no candidate is rejected on the system's decision alone: a person reviews the cases and can change the outcome. Second, the criteria the system ranks on are written down, tied to the job and checked so they do not carry bias forward. Third, candidates know AI is used in the process and have someone to ask for a review. With those in place, AI supports the hiring decision. Without them, it is an automated decision about access to a job, which is exactly what the law restricts. The details differ by country, so the final design gets signed off with legal."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs that the system is deciding on its own today:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "There is a score threshold and nobody looks at the candidates who fall below it.",
+          "The hiring team cannot explain why a given candidate got the score they did.",
+          "The screening criteria were set by the vendor, or lifted from the job description without review.",
+          "Candidates get an automatic rejection and the job ad does not mention AI."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The rejection",
+        "texto": "The law restricts automated decisions, not automated help"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Article 22 of GDPR gives people the right not to be subject to a decision based solely on automated processing that significantly affects them. Being screened out of a hiring process is that kind of effect. The European guidelines on automated decision-making, published by the Article 29 Working Party in 2018, add a point that matters a great deal in practice: human involvement has to be meaningful. A person who approves the system's list wholesale, without the time or authority to change it, does not turn the decision into a human one."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Take a customer service vacancy that draws eight hundred applications. If the system ranks all eight hundred and the recruiter reviews the top hundred plus a sample of the rest, the AI is helping someone decide. If the system sends an automatic rejection to the bottom seven hundred, the AI decided. It can be the same tool in both cases. What differs is where the system's work stops and the person's starts, and that is settled when the process is configured, not when it is used."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The risk",
+        "texto": "The EU AI Act treats candidate screening as a high-risk use"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Annex III of the EU AI Act lists, among high-risk uses, systems used to recruit or select people, in particular to filter applications and evaluate candidates. For the company using them, that brings obligations of its own, even if someone else built the system: use it according to the provider's instructions, assign human oversight to people with the competence and authority to do it, keep the logs the system produces, and inform workers' representatives and the people affected. The EU has been adjusting the timetable for these obligations, so the date currently in force is worth confirming with legal. The direction does not change: anyone screening candidates with AI will have to show how they oversee it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Outside Europe the principle is similar. In Brazil, Article 20 of the LGPD gives people the right to ask for a review of decisions taken solely through automated processing. A Latin American company hiring in several countries does well to design the process around the strictest rule: it costs less than running a different process in each country."
+      },
+      {
+        "tipo": "cita",
+        "texto": "AI can sort the pile of CVs. Turning a person down has to be signed by someone who can say why.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The bias",
+        "texto": "A screen that learns from past hires repeats their preferences"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The third risk is harder to see and harder to fix later. A model that learns what a good candidate looks like from who was hired before also learns the biases in those decisions. The most cited case was reported by Reuters in 2018: Amazon dropped an experimental recruiting tool because it penalised CVs containing the word \"women's\", having been trained on a decade of mostly male hires. Nobody programmed that preference. It came with the data."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The point is that bias does not show up when you look at candidates one at a time. It shows up when you compare groups: what share of women, of people over fifty, or of graduates from certain universities gets through the screen, against the share that applied. That comparison is made before the system goes live and repeated at intervals, because the CVs coming in change, and so does the system."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The design",
+        "texto": "Which parts of the screen can be automated, and which cannot"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Extract and rank: yes",
+            "definicion": "Reading CVs, pulling out experience, qualifications and languages, and ranking them on written criteria. It is the most time-consuming work and carries the least risk, as long as nobody is rejected because of it."
+          },
+          {
+            "termino": "2. Summarise for the decision-maker: yes",
+            "definicion": "Producing a short profile for each candidate that explains their position in the ranking. If the system cannot explain its order, the person reviewing it cannot defend it either."
+          },
+          {
+            "termino": "3. Reject: not without a person",
+            "definicion": "The rejection is signed by someone with the time and authority to change the outcome. Reviewing a sample of the lowest-scored candidates is the practical way to check the screen is not cutting people it should not."
+          },
+          {
+            "termino": "4. Measure by group: always",
+            "definicion": "Compare who applies with who gets through, before launch and every quarter. Without that measurement, a bias can run for years without anyone noticing."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with a single high-volume vacancy and one question: how many candidates were rejected without a person ever seeing their CV? If the answer is \"we don't know\" or \"most of them\", redesign the process before rolling the tool out to more roles."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is it legal to use artificial intelligence to screen CVs?",
+            "respuesta": "Yes, provided the AI does not make the decision to reject a candidate on its own. GDPR restricts decisions based solely on automated processing that significantly affect a person, and being screened out of a hiring process does. If a person reviews the cases with real power to change the outcome, the criteria are written down and candidates know AI is used, the practice is defensible. The design is worth confirming with legal in each country."
+          },
+          {
+            "pregunta": "Does the EU AI Act classify AI used in recruitment as high risk?",
+            "respuesta": "Yes. Annex III of the EU AI Act lists among high-risk uses the systems used to recruit or select people, in particular to filter applications and evaluate candidates. The company using them has its own obligations: human oversight by competent people, use according to the instructions, keeping logs, and informing workers and those affected. The application timetable is worth confirming with legal."
+          },
+          {
+            "pregunta": "Is it enough for a person to approve the shortlist the AI produces?",
+            "respuesta": "Not if that approval is a formality. The European guidelines on automated decision-making require human involvement to be meaningful: the person needs the time, the information and the authority to change the result. Reviewing a sample of rejected candidates and being able to explain each rejection is what separates real oversight from a rubber stamp."
+          },
+          {
+            "pregunta": "How do you check whether an AI recruiting tool is biased?",
+            "respuesta": "By comparing groups, not individual candidates. You measure what share of each group, for example by sex or age, gets through the screen against the share that applied. If the gap is large and no job requirement explains it, the screen is biased. The check is done before the system goes live and repeated regularly."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "AI in hiring usually gets approved as an efficiency purchase, which is why it is decided by whoever watches time-to-hire. But what gets configured in that purchase is who decides access to a job at the company. The question for leadership is whether someone made that decision on purpose, or whether it ended up buried in a score threshold."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's design an AI hiring process you can defend",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
