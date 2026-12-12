@@ -1,0 +1,325 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-12",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "value-adoption",
+  "formato": "field-note",
+  "es": {
+    "slug": "nos-basta-la-ia-de-microsoft-365-o-google-workspace",
+    "titulo": "¿Basta la IA de Microsoft 365 o Google Workspace?",
+    "entradilla": "Para la mayoría de la plantilla, sí. La IA que viene en la suite trabaja donde ya ocurre el trabajo de oficina: el correo, las reuniones y los documentos. Una segunda herramienta se justifica para los roles cuyo trabajo pasa fuera de la suite, no para toda la empresa. Y antes de cualquiera de las dos hay una tarea que casi nadie presupuesta: ordenar quién puede abrir qué, porque el asistente lo va a encontrar.",
+    "descripcion": "Para el trabajo de correo, reuniones y documentos, suele bastar. Otra herramienta se asigna por rol, no a toda la plantilla, y después de ordenar permisos.",
+    "linkedin": {
+      "texto": "La IA que viene en Microsoft 365 o Google Workspace no crea accesos nuevos. Encuentra los que la empresa ya había dado sin darse cuenta.\n\nPor eso el primer gasto de un despliegue no es la licencia, son los permisos. Y una segunda herramienta para toda la plantilla duplica el costo sin cambiar el trabajo.\n\nCómo decidir qué roles necesitan algo más que la suite.",
+      "hashtags": [
+        "IA",
+        "Estrategia",
+        "Productividad"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Para la mayoría de la plantilla, sí. La IA que viene en la suite trabaja donde ya ocurre el trabajo de oficina: el correo, las reuniones y los documentos. Una segunda herramienta se justifica para los roles cuyo trabajo pasa fuera de la suite, no para toda la empresa. Y antes de cualquiera de las dos hay una tarea que casi nadie presupuesta: ordenar quién puede abrir qué, porque el asistente lo va a encontrar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hace poco tiempo la pregunta no existía. La IA generativa entraba en las empresas por una puerta lateral: cada persona abría su propia cuenta en ChatGPT, pegaba un texto y se llevaba el resultado. Después llegaron las suites. Microsoft y Google metieron sus asistentes dentro del correo, el calendario y los documentos, y lo que era una herramienta aparte pasó a ser una función más de algo que la empresa ya paga."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Eso cambió la conversación en los comités. Antes se discutía si dar acceso a la IA. Ahora se discute si lo que viene incluido alcanza o si hay que contratar además una herramienta independiente, y casi siempre la propuesta llega formulada para toda la plantilla. Ahí está el error de partida. La pregunta se plantea como una comparación entre productos, cuando lo que decide la respuesta es dónde vive el trabajo de cada persona y en qué estado están los permisos de los documentos de la empresa."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Nos basta con la IA que ya viene en Microsoft 365 o Google Workspace?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para la mayoría de la plantilla, sí, con una condición previa. El asistente de la suite resume un hilo de correo largo, prepara el acta de una reunión, encuentra la última versión de un documento y redacta un primer borrador con lo que ya está en la carpeta del equipo. Ese es el trabajo diario de buena parte de una oficina, y ahí la IA de la suite tiene una ventaja que una herramienta externa no iguala sin integración: ya está conectada a los datos y respeta los permisos que la empresa configuró. La condición previa es que esos permisos estén en orden. La herramienta adicional se justifica para grupos concretos, con una tarea concreta, y se asigna por rol."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que la suite se está quedando corta para un equipo:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "El equipo copia información de la suite a otra herramienta para poder trabajarla, varias veces al día.",
+          "El trabajo principal del rol ocurre en sistemas que no son la suite: el código, las bases de datos, el CRM o el ERP.",
+          "Las tareas piden análisis largos sobre muchos documentos a la vez, más allá de resumir uno.",
+          "Hay personas que ya pagan una herramienta por su cuenta y la usan con datos de la empresa."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El trabajo",
+        "texto": "La IA de la suite rinde donde ya vive el trabajo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por el mecanismo. Un asistente de IA vale lo que vale el contexto que recibe. Una herramienta independiente, por bueno que sea su modelo, solo sabe lo que el usuario le pega o lo que se conecta a ella mediante una integración que alguien tiene que construir, mantener y vigilar. El asistente de la suite parte con el correo, el calendario, las reuniones grabadas y los documentos de la persona ya a su alcance."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una jefa de compras que prepara la negociación anual con un proveedor. Lo que necesita está repartido en una treintena de correos, dos actas de reunión y una hoja de cálculo con los precios del año anterior. Con la IA de la suite, pide un resumen de los compromisos pendientes y lo recibe sin mover un archivo. Con una herramienta externa, primero tiene que reunir y pegar todo eso, y en el camino deja copias de información de un proveedor en un servicio que la empresa quizá no aprobó. Para ese tipo de trabajo, la suite gana por diseño."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Pero el argumento funciona en las dos direcciones. Un analista que trabaja sobre la base de datos de ventas, o un desarrollador que pasa el día en el repositorio de código, no vive en el correo. Para ellos el asistente de la suite es un accesorio, y la herramienta que necesitan es la que está conectada a su sistema."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Los permisos",
+        "texto": "El asistente de la suite encuentra todo lo que cada persona puede abrir"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Este es el punto que más despliegues frena, y suele aparecer tarde. Microsoft explica en la documentación de Microsoft 365 Copilot que el asistente solo muestra datos a los que el usuario ya tiene permiso de acceso, y Google describe el mismo principio para Gemini en Workspace. Suena tranquilizador, y lo es siempre que los permisos estén bien."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En la mayoría de las empresas no lo están del todo. Durante años se compartieron carpetas con toda la organización para no perder tiempo, se crearon enlaces abiertos que nadie cerró y se mantuvieron accesos de personas que cambiaron de área. Mientras encontrar un archivo exigía saber dónde buscarlo, ese desorden era invisible. Con un asistente que busca por la persona, deja de serlo. Un empleado pregunta por la política de bonos y recibe un resumen de un archivo de remuneraciones que estaba compartido por error. El asistente no hizo nada indebido: usó un permiso que la empresa había dado."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la primera inversión de un despliegue de IA en la suite no es la licencia. Es revisar qué sitios, carpetas y unidades compartidas están abiertos a toda la organización y cerrar lo que no debería estarlo, empezando por finanzas, personas y dirección. Una herramienta externa no elimina ese trabajo: lo aplaza hasta el día en que se conecte a los mismos documentos."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El asistente de la suite no crea accesos nuevos. Hace visibles los que la empresa ya había dado sin darse cuenta.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El despliegue",
+        "texto": "La segunda herramienta se asigna por rol, no por plantilla"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La propuesta de una herramienta de IA para todos tiene una lógica comprensible: es más simple de comprar y de comunicar. El costo aparece después. Se pagan licencias para cientos de personas cuyo trabajo ya cubre la suite, y se abre una segunda puerta por la que salen datos de la empresa, con su propia configuración de seguridad, su propio contrato y su propio registro de uso que alguien tiene que revisar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que funciona mejor es una base común y excepciones con nombre. La base es la IA de la suite para todos, con los permisos ordenados y una formación corta sobre qué pedirle. Las excepciones son roles concretos, con una tarea que la suite no resuelve y una herramienta elegida para esa tarea."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El criterio",
+        "texto": "Qué mirar para decidir qué roles necesitan otra herramienta"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Dónde ocurre el trabajo",
+            "definicion": "Si la mayor parte del día del rol pasa en el correo, las reuniones y los documentos, la suite cubre lo principal. Si pasa en el código, los datos o un sistema de gestión, la herramienta tiene que conectarse ahí."
+          },
+          {
+            "termino": "2. Qué datos va a tocar",
+            "definicion": "Una herramienta externa que procesa información de clientes o de empleados necesita contrato, configuración y revisión propias. Si eso no está listo, el rol espera."
+          },
+          {
+            "termino": "3. Qué tarea concreta mejora",
+            "definicion": "Se nombra la tarea y quién la hace hoy. Una justificación del tipo «para ser más productivos» no permite medir nada a los tres meses."
+          },
+          {
+            "termino": "4. Cuándo se revisa",
+            "definicion": "Cada excepción lleva una fecha de revisión. Si el uso para esa tarea no se sostiene, la licencia vuelve a la base común."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por dos listas antes de hablar con ningún proveedor. La primera, las carpetas y sitios compartidos con toda la organización, revisada por el dueño de cada área. La segunda, los equipos cuya jornada ocurre fuera del correo y los documentos. La primera dice cuándo se puede encender la IA de la suite. La segunda dice dónde vale la pena una herramienta más."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es suficiente la IA de Microsoft 365 o Google Workspace para una empresa?",
+            "respuesta": "Para la mayoría de los empleados, sí, porque su trabajo diario ocurre en el correo, las reuniones y los documentos, donde el asistente de la suite ya tiene acceso al contexto. No suele bastar para roles cuyo trabajo vive en otros sistemas, como desarrollo, análisis de datos o gestión de clientes. Lo que mejor funciona es la suite como base común para todos y otra herramienta solo para los roles que la necesitan."
+          },
+          {
+            "pregunta": "¿Qué riesgo tiene activar Copilot o Gemini en toda la empresa?",
+            "respuesta": "El riesgo principal está en los permisos. Estos asistentes solo muestran información a la que cada usuario ya tiene acceso, pero en muchas empresas hay carpetas compartidas con toda la organización por error. El asistente hace encontrables esos archivos con una simple pregunta. Antes de activarlo conviene revisar qué está abierto a todos, empezando por finanzas, personas y dirección."
+          },
+          {
+            "pregunta": "¿Conviene contratar ChatGPT u otra herramienta de IA para toda la plantilla?",
+            "respuesta": "Rara vez como primera decisión. Si la empresa ya paga una suite con IA incluida, otra herramienta para todos duplica el gasto en quienes ya están cubiertos y abre una segunda vía por la que salen datos. Funciona mejor asignarla por rol, con una tarea definida y una fecha para revisar si se usa."
+          },
+          {
+            "pregunta": "¿Cómo se decide qué empleados necesitan una herramienta de IA adicional?",
+            "respuesta": "Mirando dónde ocurre su trabajo y qué tarea concreta mejoraría. Si el rol pasa el día fuera del correo y los documentos, o necesita análisis que la suite no hace bien, es candidato. Cada asignación nombra la tarea, los datos que tocará y una fecha de revisión."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La elección entre la suite y otra herramienta suele llegar a dirección como una comparación de productos, y por eso se resuelve con una demostración. Lo que de verdad se está decidiendo es qué datos va a ver cada persona a través de un asistente y en qué trabajo se espera una mejora. Si la empresa no puede responder eso para sus cinco roles principales, todavía no está lista para elegir ninguna de las dos."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Ordenemos el despliegue de IA por roles y por datos",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "is-the-ai-in-microsoft-365-or-google-workspace-enough",
+    "titulo": "Is the AI in Microsoft 365 or Workspace enough?",
+    "entradilla": "For most of the workforce, yes. The AI built into the suite works where office work already happens: email, meetings and documents. A second tool earns its place for the roles whose work happens outside the suite, not for the whole company. And before either, there is a job almost nobody budgets for: sorting out who can open what, because the assistant is going to find it.",
+    "descripcion": "For work that lives in email, meetings and documents, it usually is. Add a second tool by role, not for everyone, and only after fixing file permissions.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "For most of the workforce, yes. The AI built into the suite works where office work already happens: email, meetings and documents. A second tool earns its place for the roles whose work happens outside the suite, not for the whole company. And before either, there is a job almost nobody budgets for: sorting out who can open what, because the assistant is going to find it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Not long ago this question did not exist. Generative AI came into companies through a side door: people opened their own ChatGPT accounts, pasted in some text and took the answer away. Then the suites arrived. Microsoft and Google put their assistants inside email, calendar and documents, and what had been a separate tool became one more feature of something the company already pays for."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That changed the conversation in leadership meetings. The debate used to be whether to give people access to AI at all. Now it is whether what comes bundled is enough, or whether to buy a separate tool on top, and the proposal almost always arrives framed for the entire workforce. That is where it goes wrong from the start. The question gets treated as a product comparison, when what actually settles it is where each person's work lives and what state the company's document permissions are in."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Is the AI that comes with Microsoft 365 or Google Workspace enough?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For most of the workforce, yes, with one precondition. The suite's assistant summarises a long email thread, drafts meeting notes, finds the latest version of a document and writes a first draft from what is already in the team folder. That is the daily work of much of an office, and there the suite's AI has an advantage no outside tool matches without integration work: it is already connected to the data and it respects the permissions the company set up. The precondition is that those permissions are in order. An additional tool is justified for specific groups, with a specific task, and is assigned by role."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs the suite is falling short for a team:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "The team copies information out of the suite into another tool to work on it, several times a day.",
+          "The core of the role happens in systems that are not the suite: code, databases, the CRM or the ERP.",
+          "The work calls for long analysis across many documents at once, well beyond summarising one.",
+          "Some people already pay for a tool themselves and use it with company data."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The work",
+        "texto": "The suite's AI performs best where the work already lives"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with the mechanism. An AI assistant is only as good as the context it gets. A standalone tool, however strong its model, knows only what the user pastes into it, or what someone connects to it through an integration that has to be built, maintained and watched. The suite's assistant starts with the person's email, calendar, recorded meetings and documents already within reach."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a procurement lead preparing the annual negotiation with a supplier. What she needs is spread across thirty-odd emails, two sets of meeting notes and a spreadsheet with last year's prices. With the suite's AI, she asks for a summary of open commitments and gets it without moving a file. With an outside tool, she first has to gather and paste all of it, leaving copies of supplier information in a service the company may never have approved. For that kind of work, the suite wins by design."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "But the argument cuts both ways. An analyst working on the sales database, or a developer who spends the day in the code repository, does not live in email. For them the suite's assistant is an extra, and the tool they need is the one wired into their system."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Permissions",
+        "texto": "The suite's assistant finds everything each person is able to open"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "This is the point that stalls the most rollouts, and it tends to surface late. Microsoft's documentation for Microsoft 365 Copilot says the assistant only surfaces data the user already has permission to access, and Google describes the same principle for Gemini in Workspace. That sounds reassuring, and it is, as long as the permissions are right."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In most companies they are not quite right. For years, folders were shared with the whole organisation to save time, open links were created and never closed, and people kept access after moving to another department. While finding a file meant knowing where to look, that mess stayed invisible. With an assistant searching on the person's behalf, it no longer does. An employee asks about the bonus policy and gets a summary of a compensation file that had been shared by mistake. The assistant did nothing wrong. It used a permission the company had granted."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "So the first investment in rolling out AI inside the suite is not the licence. It is reviewing which sites, folders and shared drives are open to the whole organisation and closing what should not be, starting with finance, people and the executive team. An outside tool does not remove that work. It postpones it to the day the tool is connected to the same documents."
+      },
+      {
+        "tipo": "cita",
+        "texto": "The suite's assistant does not create new access. It exposes the access the company had already given away without noticing.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Rollout",
+        "texto": "A second tool is assigned by role, not to the whole workforce"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The case for one AI tool for everyone has an understandable logic: it is simpler to buy and simpler to announce. The cost shows up later. The company pays for licences for hundreds of people whose work the suite already covers, and opens a second door for company data to leave by, with its own security settings, its own contract and its own usage logs that someone has to review."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What works better is a common baseline with named exceptions. The baseline is the suite's AI for everyone, with permissions cleaned up and a short session on what to ask it. The exceptions are specific roles, with a task the suite does not handle and a tool chosen for that task."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The criteria",
+        "texto": "What to look at when deciding which roles need another tool"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Where the work happens",
+            "definicion": "If most of the role's day is spent in email, meetings and documents, the suite covers the core. If it is spent in code, data or a business system, the tool has to connect there."
+          },
+          {
+            "termino": "2. What data it will touch",
+            "definicion": "An outside tool that handles customer or employee information needs its own contract, configuration and review. If that is not ready, the role waits."
+          },
+          {
+            "termino": "3. Which specific task improves",
+            "definicion": "Name the task and who does it today. A justification along the lines of \"to be more productive\" leaves nothing to measure three months later."
+          },
+          {
+            "termino": "4. When it gets reviewed",
+            "definicion": "Every exception carries a review date. If usage for that task does not hold up, the licence goes back to the baseline."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with two lists before talking to any vendor. The first: the folders and sites shared with the whole organisation, reviewed by the owner of each area. The second: the teams whose working day happens outside email and documents. The first tells you when the suite's AI can be switched on. The second tells you where another tool is worth paying for."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is the AI in Microsoft 365 or Google Workspace enough for a company?",
+            "respuesta": "For most employees, yes, because their daily work happens in email, meetings and documents, where the suite's assistant already has the context. It is usually not enough for roles whose work lives in other systems, such as software development, data analysis or customer management. What works best is the suite as a common baseline for everyone, with another tool only for the roles that need it."
+          },
+          {
+            "pregunta": "What is the risk of turning on Copilot or Gemini across the company?",
+            "respuesta": "The main risk is permissions. These assistants only show information each user already has access to, but many companies have folders shared with the whole organisation by mistake. The assistant makes those files findable with a simple question. Before switching it on, review what is open to everyone, starting with finance, people and the executive team."
+          },
+          {
+            "pregunta": "Should we buy ChatGPT or another AI tool for the whole workforce?",
+            "respuesta": "Rarely as a first move. If the company already pays for a suite with AI included, another tool for everyone doubles the spend on people who are already covered and opens a second route for data to leave. It works better to assign it by role, with a defined task and a date to check whether it is used."
+          },
+          {
+            "pregunta": "How do you decide which employees need an additional AI tool?",
+            "respuesta": "By looking at where their work happens and which specific task would improve. If the role spends the day outside email and documents, or needs analysis the suite does not do well, it is a candidate. Each assignment names the task, the data it will touch and a review date."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The choice between the suite and another tool usually reaches leadership as a product comparison, which is why it gets settled by a demo. What is really being decided is what data each person will see through an assistant, and which work is expected to improve. If the company cannot answer that for its five main roles, it is not ready to choose either one."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's plan your AI rollout around roles and data",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
