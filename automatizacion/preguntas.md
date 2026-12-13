@@ -52,7 +52,7 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Cómo cobramos a los clientes cuando la IA hace buena parte del trabajo que antes facturábamos por horas?
 - ¿Cómo debe usar la IA un directivo sin perder la confianza de su equipo?
 - ¿Puede la IA dejar obsoleto mi modelo de negocio, y cómo lo sé a tiempo?
-- [sin verificar] ¿Qué hacemos cuando el cliente llega con la respuesta de ChatGPT y discute nuestro criterio?
+- ¿Qué hacemos cuando el cliente llega con la respuesta de ChatGPT y discute nuestro criterio?
 
 ## Agentic work
 
@@ -69,7 +69,8 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Cómo se prueba un agente de IA antes de ponerlo en producción?
 - ¿Cuándo basta una automatización tradicional (RPA) y cuándo hace falta un agente de IA?
 - ¿Cómo se le da a un agente de IA el contexto y el conocimiento de la empresa que necesita para trabajar bien?
-- [sin verificar] ¿Qué hacemos cuando los clientes nos escriben con IA y se disparan las reclamaciones?
+- ¿Qué hacemos cuando los clientes nos escriben con IA y se disparan las reclamaciones?
+- [sin verificar] ¿Cómo protegemos a un agente de IA de que lo manipulen con instrucciones escondidas en un correo o un documento?
 
 ## Operating-model reinvention
 
@@ -90,7 +91,10 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Contratamos más personal administrativo o lo cubrimos con IA?
 - Si con IA un empleado hace lo mismo en la mitad de tiempo, ¿le pagamos más, le damos más trabajo o le dejamos trabajar menos?
 - ¿Se puede despedir a alguien porque ahora su trabajo lo hace la IA?
-- [sin verificar] ¿Cómo planificamos la plantilla de los próximos años si no sabemos cuánto trabajo hará la IA?
+- ¿Cómo planificamos la plantilla de los próximos años si no sabemos cuánto trabajo hará la IA?
+- ¿Pueden nuestros mandos escribir las evaluaciones de desempeño con ChatGPT?
+- ¿Cómo comunicamos un ajuste de plantilla relacionado con la IA sin romper la confianza de los que se quedan?
+- Los empleados ya presentan quejas internas redactadas con IA: ¿cómo las gestiona Recursos Humanos?
 
 ## Value and adoption
 
@@ -122,6 +126,8 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Debemos medir el uso de IA en la evaluación de desempeño de los empleados?
 - ¿Tenemos que decirle al cliente que parte del trabajo que le entregamos lo ha hecho la IA?
 - ¿Nos basta con la IA que ya viene en Microsoft 365 o Google Workspace, o contratamos otra para toda la plantilla?
+- Mi equipo dice que con IA va más rápido, pero no entregamos más: ¿dónde se queda la productividad?
+- ¿Para qué está usando de verdad la IA un equipo de finanzas, más allá de las demos?
 
 ## Responsible scale
 
@@ -153,4 +159,8 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Dejamos que empleados no técnicos creen sus propias aplicaciones con IA (vibe coding)?
 - ¿Podemos meter datos de clientes en ChatGPT sin incumplir el RGPD?
 - ¿Podemos usar IA para filtrar currículums sin incumplir la ley?
-- [sin verificar] ¿Cómo detectamos los tickets y facturas falsos hechos con IA en las notas de gastos?
+- ¿Cómo detectamos los tickets y facturas falsos hechos con IA en las notas de gastos?
+- ¿Podemos usar en la empresa modelos de IA chinos como DeepSeek?
+- ¿Qué hacemos cuando un cliente nos prohíbe por contrato usar IA en su proyecto?
+- ¿Podemos revisar lo que los empleados escriben en la IA de la empresa?
+- [sin verificar] ¿Nos compensa montar un modelo de IA en nuestros propios servidores para no sacar los datos?
