@@ -1,0 +1,299 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-14",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "operating-model",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "pueden-los-mandos-escribir-las-evaluaciones-de-desempeno-con-chatgpt",
+    "titulo": "¿Escribir evaluaciones de desempeño con ChatGPT?",
+    "entradilla": "Pueden usarlo para redactar, con una condición que casi nadie pone por escrito: el juicio y la evidencia tienen que existir antes de abrir la herramienta. Una evaluación vale por lo que el mando observó y decidió. Si la IA escribe primero, rellena ese hueco con texto verosímil, y el documento que sale tiene buena redacción y ningún respaldo.",
+    "descripcion": "Sí, para redactar, no para evaluar. El mando fija nota y evidencia antes de abrir la IA, usa la herramienta corporativa y firma lo que puede defender.",
+    "linkedin": {
+      "texto": "En plena campaña de evaluaciones, muchos mandos ya redactan las de su equipo con ChatGPT. Casi ninguna empresa les ha dado una regla.\n\nEl riesgo no está en la redacción. Está en que la herramienta escriba un juicio que el mando todavía no formó, con ejemplos que nadie observó.\n\nQué decide el mando antes de abrir la IA, y qué puede hacer la herramienta después.",
+      "hashtags": ["IA", "Personas", "Liderazgo"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Pueden usarlo para redactar, con una condición que casi nadie pone por escrito: el juicio y la evidencia tienen que existir antes de abrir la herramienta. Una evaluación vale por lo que el mando observó y decidió. Si la IA escribe primero, rellena ese hueco con texto verosímil, y el documento que sale tiene buena redacción y ningún respaldo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por cómo se vive la campaña de evaluación desde el lado del mando. A fin de año, una jefa con doce personas a cargo tiene que escribir doce evaluaciones, cada una con fortalezas, áreas de mejora y una nota, en las mismas semanas en que cierra presupuesto. Escribir es la parte más lenta. Así que abre ChatGPT, pega la nota y tres palabras sobre cada persona, y pide un texto. En diez minutos tiene un documento mejor redactado que el que habría escrito ella."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Bloomberg y Axios ya han publicado reportajes sobre mandos que hacen exactamente esto, y el patrón que describen es que cada uno se inventa sus propias reglas. Ese es el problema de gestión. La herramienta no es la que falla: lo que falta es que la empresa diga qué parte de la evaluación puede delegarse y qué parte no. Sin esa línea, la calidad de las evaluaciones depende de la disciplina personal de cada mando, y la empresa no sabe cuántas de sus evaluaciones se escribieron sin que nadie juzgara nada."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Pueden nuestros mandos escribir las evaluaciones de desempeño con ChatGPT?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sí, para la redacción, y bajo tres condiciones. La nota y los ejemplos que la justifican los decide el mando antes de usar la herramienta. La herramienta es la corporativa, no una cuenta personal. Y el mando firma solo lo que puede defender frase por frase delante de la persona evaluada. Estas son las señales de que en una empresa ya se está escribiendo sin esa regla:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Las evaluaciones de un mismo mando se parecen entre sí más que las personas evaluadas.",
+          "Aparecen fortalezas en abstracto, como «comunicación efectiva» o «orientación a resultados», sin un solo hecho del año que las respalde.",
+          "Un empleado pregunta en la reunión de devolución a qué situación se refiere una frase, y el mando no sabe responder.",
+          "Recursos Humanos no sabe en qué herramienta se redactaron las evaluaciones ni dónde quedaron guardados esos textos.",
+          "La política de uso de IA de la empresa no menciona la evaluación de desempeño."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer motivo",
+        "texto": "Si la IA escribe antes de que el mando juzgue, el texto ocupa el lugar del juicio"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un modelo de lenguaje produce el texto más plausible para la instrucción que recibe. Si la instrucción es «evaluación para un analista con nota media, buen trabajo en equipo, debe mejorar plazos», el modelo devuelve un texto razonable para cualquier analista con esas tres características. Lo que no puede añadir es lo único que la persona evaluada no sabe ya: qué vio su jefe, en qué momento y por qué eso pesa en la nota."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en un analista que este año sacó adelante el cierre de un trimestre difícil y además se retrasó dos veces con los informes a dirección. Una evaluación escrita por el mando dice eso, con fechas. Una evaluación escrita a partir de tres palabras dice que «demostró compromiso en momentos de alta exigencia» y que «tiene oportunidad de fortalecer la gestión de plazos». Las dos frases son ciertas y ninguna le sirve: no le dicen qué repetir ni qué cambiar. Y el mando, que leyó un texto fluido, cree que hizo el trabajo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo motivo",
+        "texto": "Una evaluación es un documento con datos personales y consecuencias laborales"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que el mando pega en la herramienta es el nombre de una persona, su nota, sus problemas de rendimiento y a veces algo de su situación personal. Es información sobre un empleado que la empresa está obligada a tratar con cuidado. Si eso entra en una cuenta personal de un asistente, la empresa no controla dónde queda guardado ni con qué condiciones, y probablemente ni siquiera sabe que pasó."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Además, la evaluación no se queda en el cajón. Sirve para decidir aumentos, promociones y, llegado el caso, para sostener una salida. Si un día hay un conflicto, ese texto se lee con lupa, y una frase que el mando no puede explicar porque no la escribió es una frase que juega en contra de la empresa. La regla útil aquí es sencilla: herramienta corporativa, y si se puede, sin nombres ni datos que identifiquen a la persona."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer motivo",
+        "texto": "La persona evaluada nota cuándo su evaluación no la escribió nadie"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La evaluación es de los pocos momentos del año en que una persona recibe por escrito lo que su jefe piensa de su trabajo. Lee el texto buscando señales de que alguien le prestó atención. Un texto genérico, por bien redactado que esté, comunica lo contrario. Y cuando dos compañeros comparan sus evaluaciones y encuentran las mismas frases, el daño ya no es a una conversación: es a la credibilidad del proceso entero, y con ella a la de las decisiones de compensación que dependen de él."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La IA puede escribir la evaluación. No puede haber observado el año de la persona evaluada.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La regla",
+        "texto": "Juicio antes del borrador: qué hace el mando y qué puede hacer la herramienta"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La regla cabe en una página y se puede añadir a la guía de la campaña de evaluación este mismo año. Ordena el trabajo en cuatro pasos y deja la herramienta en el único lugar donde aporta sin riesgo."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. La evidencia, sin herramienta",
+            "definicion": "El mando reúne tres o cuatro hechos concretos del año por persona: un proyecto, una situación, un resultado con su fecha. Importa porque es lo que la IA no puede inventar sin que se note, y lo que la persona evaluada va a reconocer."
+          },
+          {
+            "termino": "2. El juicio, también sin herramienta",
+            "definicion": "La nota y el porqué se deciden antes de abrir la IA, en dos o tres frases escritas por el mando. Si no le salen, todavía no tiene una evaluación que redactar, y ninguna herramienta lo va a resolver."
+          },
+          {
+            "termino": "3. La redacción, con la herramienta corporativa",
+            "definicion": "Con la evidencia y el juicio ya escritos, la IA puede ordenar, mejorar el tono o sugerir cómo plantear una crítica difícil. Se usa la herramienta que la empresa aprobó y se omiten los datos que identifican a la persona cuando no hacen falta."
+          },
+          {
+            "termino": "4. La firma, frase por frase",
+            "definicion": "Antes de enviar, el mando borra todo lo que no podría explicar con un ejemplo en la reunión de devolución. Lo que queda es lo que firma, y es suyo aunque lo haya redactado la herramienta."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "El primer paso",
+        "texto": "Antes de que arranque la próxima campaña, añade dos líneas a la guía que reciben los mandos: la nota y los ejemplos se deciden antes de usar cualquier herramienta, y si se usa IA para redactar, es la corporativa. Es la decisión más barata de toda la campaña y la que más protege a la empresa."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Está permitido que un jefe use ChatGPT para escribir una evaluación de desempeño?",
+            "respuesta": "Depende de la política de cada empresa, y en muchas todavía no hay ninguna. Lo razonable es permitirlo para la redacción, no para el juicio. El mando decide la nota y los ejemplos que la justifican antes de usar la herramienta, utiliza la IA que la empresa aprobó y firma solo lo que puede defender frase por frase."
+          },
+          {
+            "pregunta": "¿Qué riesgo tiene meter datos de un empleado en ChatGPT para redactar su evaluación?",
+            "respuesta": "La evaluación contiene datos personales de un empleado y se usa para decidir aumentos, promociones o una salida. Si se pega en una cuenta personal, la empresa pierde el control de dónde queda esa información. Por eso conviene exigir la herramienta corporativa y, cuando no hacen falta, quitar el nombre y los datos que identifican a la persona."
+          },
+          {
+            "pregunta": "¿Cómo se nota una evaluación escrita con IA?",
+            "respuesta": "Se nota en que describe cualidades en abstracto sin hechos del año que las respalden, y en que las evaluaciones de un mismo mando se parecen entre sí. La prueba más rápida es preguntar a qué situación se refiere una frase. Si el mando no sabe responder, el texto lo escribió la herramienta y el juicio no lo hizo nadie."
+          },
+          {
+            "pregunta": "¿Qué debe decir la política de IA sobre las evaluaciones de desempeño?",
+            "respuesta": "Basta con tres reglas. La nota y la evidencia las decide el mando antes de usar cualquier herramienta. Si se usa IA para redactar, es la corporativa y sin datos identificativos innecesarios. Y el mando es responsable de cada frase que firma, la haya escrito él o la herramienta."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La tentación es entendible: la campaña de evaluación cae en las peores semanas del año y la herramienta ahorra horas reales. Pero esas horas salen de la parte equivocada si lo que se ahorra es pensar en cada persona. La pregunta para quien dirige Recursos Humanos es concreta: este año, ¿cuántas de las evaluaciones de su empresa podría explicar su autor frase por frase?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos cómo usan la IA los mandos en tu campaña de evaluación",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-managers-write-performance-reviews-with-chatgpt",
+    "titulo": "Can managers write reviews with ChatGPT?",
+    "entradilla": "They can use it to write, on one condition that almost no company puts in writing: the judgement and the evidence have to exist before the tool is opened. A review is worth what the manager saw and decided. If the AI writes first, it fills that gap with plausible text, and what comes out reads well and rests on nothing.",
+    "descripcion": "Yes for drafting, not for judging. The manager settles the rating and evidence first, uses the company tool, and signs only what they can defend.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "They can use it to write, on one condition that almost no company puts in writing: the judgement and the evidence have to exist before the tool is opened. A review is worth what the manager saw and decided. If the AI writes first, it fills that gap with plausible text, and what comes out reads well and rests on nothing."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with what review season looks like from the manager's chair. At year end, a manager with twelve direct reports has to write twelve reviews, each with strengths, areas to improve and a rating, in the same weeks she is closing the budget. Writing is the slow part. So she opens ChatGPT, pastes in the rating and three words about each person, and asks for a draft. Ten minutes later she has a better-written document than she would have produced herself."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Bloomberg and Axios have both reported on managers doing exactly this, and the pattern they describe is that everyone is making up their own rules. That is the management problem. The tool is not what fails. What is missing is a company decision about which part of a review can be handed off and which cannot. Without that line, review quality depends on each manager's personal discipline, and the company has no idea how many of its reviews were written without anyone actually judging anything."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Can our managers write performance reviews with ChatGPT?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yes, for the writing, under three conditions. The manager settles the rating and the examples behind it before touching the tool. The tool is the company's, not a personal account. And the manager signs only what they could defend line by line in front of the person being reviewed. These are the signs a company is already writing reviews without that rule:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "One manager's reviews look more alike than the people they describe.",
+          "Strengths appear in the abstract, such as \"effective communicator\" or \"results-oriented\", without a single event from the year behind them.",
+          "An employee asks in the feedback meeting which situation a sentence refers to, and the manager cannot say.",
+          "HR does not know which tool the reviews were drafted in, or where those drafts now live.",
+          "The company's AI policy says nothing about performance reviews."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "First reason",
+        "texto": "If the AI writes before the manager judges, the text takes the place of the judgement"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A language model produces the most plausible text for the prompt it gets. Ask for \"a review for an analyst rated average, good team player, needs to improve on deadlines\" and you get a reasonable review for any analyst who fits that description. What it cannot add is the only thing the employee does not already know: what their manager saw, when, and why it weighs on the rating."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture an analyst who carried a difficult quarter-end close this year and was also late twice with reports to the leadership team. A review written by the manager says that, with dates. A review generated from three words says he \"showed commitment under pressure\" and \"has an opportunity to strengthen deadline management\". Both sentences are true and neither helps him: they tell him nothing about what to repeat or what to change. And the manager, having read something fluent, believes the job is done."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Second reason",
+        "texto": "A review is a record of personal data with employment consequences"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What the manager pastes into the tool is a person's name, their rating, their performance problems and sometimes something about their personal circumstances. That is employee information the company is bound to handle with care. If it goes into someone's personal chatbot account, the company has no control over where it is stored or on what terms, and most likely does not know it happened."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "And reviews do not sit in a drawer. They feed pay rises, promotions and, when it comes to it, the case for a dismissal. If there is ever a dispute, that text gets read closely, and a sentence the manager cannot explain because they did not write it is a sentence that works against the company. The practical rule is simple: the company's tool, and where possible no names or details that identify the person."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Third reason",
+        "texto": "People can tell when nobody actually wrote their review"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A review is one of the few moments in the year when someone gets, in writing, what their manager thinks of their work. They read it looking for evidence that someone paid attention. Generic text, however polished, signals the opposite. And when two colleagues compare notes and find the same sentences, the damage is no longer to one conversation. It is to the credibility of the whole process, and with it the pay decisions that hang on it."
+      },
+      {
+        "tipo": "cita",
+        "texto": "AI can write the review. It cannot have watched the person's year.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The rule",
+        "texto": "Judgement before the draft: what the manager does and what the tool can do"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The rule fits on one page and can go into this year's review guidance. It puts the work in four steps and keeps the tool in the one place where it helps without adding risk."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Evidence, no tool",
+            "definicion": "The manager gathers three or four concrete facts from the year for each person: a project, a situation, a result with a date. This matters because it is what the AI cannot invent without it showing, and what the employee will recognise."
+          },
+          {
+            "termino": "2. Judgement, still no tool",
+            "definicion": "The rating and the reason for it are settled before the AI is opened, in two or three sentences the manager writes. If those sentences will not come, there is no review to draft yet, and no tool will fix that."
+          },
+          {
+            "termino": "3. Drafting, with the company tool",
+            "definicion": "With evidence and judgement already on the page, the AI can structure, adjust the tone or suggest how to frame a hard piece of criticism. Use the tool the company has approved, and leave out identifying details that are not needed."
+          },
+          {
+            "termino": "4. Sign-off, line by line",
+            "definicion": "Before sending, the manager deletes anything they could not back with an example in the feedback meeting. What remains is what they sign, and it is theirs even if the tool drafted it."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "The first step",
+        "texto": "Before the next review cycle starts, add two lines to the guidance managers receive: the rating and the examples are decided before any tool is used, and if AI is used for drafting, it is the company's. It is the cheapest decision of the whole cycle and the one that protects the company most."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is it acceptable for a manager to use ChatGPT to write a performance review?",
+            "respuesta": "It depends on company policy, and many companies still have none. The sensible line is to allow it for drafting, not for judging. The manager decides the rating and the examples behind it before using the tool, uses the AI the company has approved, and signs only what they can defend line by line."
+          },
+          {
+            "pregunta": "What is the risk of putting employee data into ChatGPT to write a review?",
+            "respuesta": "A review contains an employee's personal data and is used to decide pay rises, promotions or a dismissal. Pasted into a personal account, that information leaves the company's control. That is why the company tool should be required, with the name and identifying details removed whenever they are not needed."
+          },
+          {
+            "pregunta": "How can you tell a performance review was written by AI?",
+            "respuesta": "It describes qualities in the abstract with no events from the year behind them, and one manager's reviews read alike. The quickest test is to ask which situation a sentence refers to. If the manager cannot answer, the tool wrote the text and nobody made the judgement."
+          },
+          {
+            "pregunta": "What should an AI policy say about performance reviews?",
+            "respuesta": "Three rules are enough. The manager settles the rating and the evidence before using any tool. If AI is used for drafting, it is the company's tool, without unnecessary identifying data. And the manager is accountable for every sentence they sign, whether they wrote it or the tool did."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The temptation is understandable: review season lands in the worst weeks of the year, and the tool saves real hours. But those hours come out of the wrong place if what gets saved is the thinking about each person. The question for whoever runs HR is specific: this year, how many of your company's reviews could their author explain line by line?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's look at how managers use AI in your review cycle",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
