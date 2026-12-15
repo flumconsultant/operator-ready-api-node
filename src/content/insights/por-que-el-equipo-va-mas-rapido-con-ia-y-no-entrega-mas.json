@@ -1,0 +1,307 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-15",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "value-adoption",
+  "formato": "perspective",
+  "es": {
+    "slug": "por-que-el-equipo-va-mas-rapido-con-ia-y-no-entrega-mas",
+    "titulo": "¿Más rápido con IA y no entregamos más?",
+    "entradilla": "La productividad se queda en la cola de la etapa siguiente. La IA acelera tareas, y una empresa entrega flujos completos. Si la tarea que se aceleró no era la que limitaba el flujo, el tiempo ganado se convierte en espera delante de una aprobación, una revisión o una dependencia que sigue yendo al mismo ritmo de antes.",
+    "descripcion": "Porque la IA acelera tareas y la entrega depende del flujo entero. Si la tarea acelerada no era el cuello de botella, el tiempo ganado se pierde esperando.",
+    "linkedin": {
+      "texto": "Un equipo que redacta en dos horas lo que antes le llevaba dos días tiene razón cuando dice que va más rápido. Y la propuesta sigue saliendo el mismo día que antes.\n\nLas dos cosas son ciertas a la vez. La velocidad se mide en la tarea; la entrega, en el flujo entero. Entre una y otra hay colas que la IA no toca.\n\nDónde se queda la productividad que el equipo sí siente, y cómo encontrarla.",
+      "hashtags": ["IA", "Productividad", "Operaciones"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "La productividad se queda en la cola de la etapa siguiente. La IA acelera tareas, y una empresa entrega flujos completos. Si la tarea que se aceleró no era la que limitaba el flujo, el tiempo ganado se convierte en espera delante de una aprobación, una revisión o una dependencia que sigue yendo al mismo ritmo de antes."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por lo que el director de área escucha en su comité. El equipo comercial dice que ahora prepara una propuesta en una tarde. El equipo de análisis dice que el informe mensual sale en horas. Nadie exagera: la herramienta hace lo que prometía, y quien la usa nota que el trabajo pesa menos. Pero cuando el director mira lo que de verdad sale por la puerta, propuestas enviadas, informes entregados, casos cerrados al mes, la curva está casi plana."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La tentación es pensar que alguien miente, o que la IA no sirve. Ninguna de las dos explica lo que pasa. Lo que pasa es que el equipo mide una cosa y la empresa mide otra. El equipo mide cuánto tarda en hacer su parte. La empresa mide cuánto tarda el trabajo en llegar al cliente. Entre una medida y la otra hay esperas, revisiones y traspasos que la IA no ha tocado, y ahí se queda la productividad."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Dónde se queda la productividad si el equipo va más rápido y no entrega más?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Se queda en tres sitios, casi siempre a la vez: en la cola delante de la etapa que de verdad limita la entrega, en el retrabajo de lo que salió rápido y volvió, y en la diferencia entre el esfuerzo que el equipo siente y el tiempo que el trabajo tarda de punta a punta. Estas son las señales de que está pasando:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "El tiempo que dedica el equipo a cada tarea ha bajado, y el plazo que ve el cliente no ha cambiado.",
+          "Hay más borradores, versiones y documentos en circulación que antes, y el mismo número de entregas cerradas.",
+          "Las personas que aprueban o revisan dicen que no dan abasto, y antes no lo decían.",
+          "Más trabajo vuelve atrás con correcciones, aunque cada pieza parezca mejor redactada.",
+          "Nadie puede decir cuántos días tarda una entrega típica desde que se pide hasta que llega."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer motivo",
+        "texto": "La tarea que se acelera casi nunca es la que limita la entrega"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay una idea vieja en la gestión de operaciones, popularizada por Eliyahu Goldratt en «La meta»: un flujo va tan rápido como su etapa más lenta, y acelerar cualquier otra no cambia la salida. Lo único que cambia es cuánto trabajo se acumula delante del cuello de botella. La IA ha hecho que esa idea vuelva a importar, porque acelera justo las tareas que más se notan al hacerlas: escribir, resumir, preparar un primer análisis."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una propuesta comercial. Redactarla llevaba dos días y ahora lleva dos horas. Pero después necesita que el área de precios valide el descuento, y ese comité se reúne los jueves. Necesita también que el área legal revise las condiciones, y legal tiene su propia cola. Si antes la propuesta tardaba diez días en salir y dos eran de redacción, ahora tarda algo más de ocho en el mejor caso. En la práctica tarda lo mismo, porque llega antes a la cola de precios y espera igual hasta el jueves."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo motivo",
+        "texto": "Producir más rápido llena la cola de la etapa siguiente y la frena"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Cuando producir cuesta menos, se produce más. Más variantes de la propuesta, más versiones del informe, más documentos que alguien tiene que leer antes de que salgan. Las personas que revisan y aprueban no han ganado velocidad en la misma proporción, así que su cola crece. Y una cola más larga no solo retrasa lo que espera: obliga a quien revisa a cambiar de tema más veces, y cada cambio le cuesta tiempo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A eso se suma el retrabajo. Un texto que sale en minutos invita a revisarlo menos antes de pasarlo, y una parte vuelve con correcciones. Cada vuelta es una tarea que el equipo cuenta como trabajo hecho y que el flujo cuenta como trabajo pendiente. El resultado es un equipo más ocupado, con la sensación de producir mucho, y una entrega que avanza al ritmo de siempre."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer motivo",
+        "texto": "El equipo mide su esfuerzo, y la entrega se mide en tiempo de punta a punta"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay un dato que conviene tener presente. En un estudio controlado con dieciséis desarrolladores con experiencia, trabajando en sus propios proyectos, quienes usaron herramientas de IA tardaron un 19% más en terminar sus tareas. Antes de empezar esperaban ir un 24% más rápido, y al terminar seguían creyendo que la IA los había acelerado un 20%. Fuente: METR, «Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity», julio de 2025."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El estudio es de un oficio concreto y de herramientas de 2025, y no dice que la IA haga más lento a todo el mundo. Lo que sí muestra es que la sensación de velocidad y la velocidad medida pueden ir en direcciones opuestas sin que nadie lo note. Escribir con ayuda cansa menos, y lo que cansa menos parece más rápido. Por eso preguntarle al equipo si va más rápido no sirve como medida. Hay que mirar el reloj del trabajo, no el de la persona."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La IA acelera tareas. La empresa cobra entregas. Lo que hay entre las dos es una cola, y la cola no la ve quien hace la tarea.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Cómo encontrarla",
+        "texto": "Cuatro pasos para saber dónde se pierde el tiempo que gana el equipo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "No hace falta un proyecto de mejora de procesos para empezar. Hace falta mirar una entrega concreta entera, en vez de mirar la tarea que la IA ya aceleró."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Elegir una entrega y medirla entera",
+            "definicion": "Una propuesta, un cierre mensual, un caso de cliente. Se anota cuándo se pide y cuándo llega a quien la necesita. Es la única medida que el cliente percibe, y casi ningún equipo la tiene."
+          },
+          {
+            "termino": "2. Separar trabajo de espera",
+            "definicion": "Para cada etapa, cuánto tiempo alguien trabaja de verdad en la pieza y cuánto pasa esperando. Lo habitual es descubrir que la espera pesa más que el trabajo, y que la IA solo ha recortado la parte de trabajo."
+          },
+          {
+            "termino": "3. Encontrar la cola más larga",
+            "definicion": "La etapa delante de la cual se acumulan más piezas es la que limita la entrega. Suele ser una aprobación, una revisión experta o una dependencia de otra área, no la tarea que se automatizó primero."
+          },
+          {
+            "termino": "4. Mover el esfuerzo a esa etapa",
+            "definicion": "A veces es llevar la IA ahí, para preparar la revisión. A veces no es tecnología: es subir el umbral a partir del cual un descuento necesita comité, o dar a legal un modelo de condiciones que no haya que revisar cada vez. Lo que importa es que el siguiente esfuerzo vaya a la cola, no a la tarea que ya va rápido."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "El primer paso",
+        "texto": "Toma las cinco últimas entregas del equipo que más dice haber ganado con la IA y anota, para cada una, el día en que se pidió y el día en que llegó al cliente. Si ese plazo no ha cambiado desde antes de las licencias, ya sabes que la productividad está en alguna cola, y el siguiente paso es encontrar cuál."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Por qué mi equipo va más rápido con IA pero no entrega más?",
+            "respuesta": "Porque la IA acelera tareas sueltas y la entrega depende del flujo completo. Si la tarea que se aceleró no era la etapa más lenta, el tiempo ganado se convierte en espera delante de una aprobación, una revisión o una dependencia de otra área. El equipo nota menos esfuerzo y el cliente recibe el trabajo en el mismo plazo."
+          },
+          {
+            "pregunta": "¿Cómo se mide si la IA ha mejorado de verdad la productividad de un equipo?",
+            "respuesta": "Midiendo el tiempo de punta a punta de una entrega concreta, desde que se pide hasta que llega a quien la necesita, antes y después de introducir la herramienta. El tiempo por tarea y la percepción del equipo no sirven como medida, porque pueden mejorar mientras la entrega sigue igual."
+          },
+          {
+            "pregunta": "¿Es normal que con IA haya más trabajo en revisión que antes?",
+            "respuesta": "Sí, y es una de las señales más claras de que el cuello de botella se ha desplazado. Cuando producir cuesta menos, se producen más borradores y versiones, y las personas que revisan no han ganado velocidad en la misma proporción. Su cola crece y la entrega se frena ahí."
+          },
+          {
+            "pregunta": "¿Qué hago si la etapa que limita la entrega no se puede automatizar?",
+            "respuesta": "Cambiar la regla de esa etapa suele rendir más que cualquier herramienta. Se puede subir el umbral que obliga a pasar por un comité, preparar modelos aprobados que no haya que revisar cada vez o dar a quien revisa un resumen hecho con IA de lo que cambió. Lo importante es que el siguiente esfuerzo vaya a la etapa con más espera."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Nada de esto quiere decir que las licencias se compraron mal. Quiere decir que se compraron para la parte del trabajo que más se nota, y que la parte que decide la entrega sigue sin dueño. La pregunta para quien firma ese presupuesto es concreta: ¿sabe su empresa cuántos días pasa una entrega típica esperando, y en qué cola?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Encontremos dónde se queda la productividad de tu equipo",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "why-teams-are-faster-with-ai-but-dont-deliver-more",
+    "titulo": "Faster with AI, so why aren't we delivering more?",
+    "entradilla": "The productivity is sitting in the queue for the next step. AI speeds up tasks, and a company delivers whole flows. If the task that got faster was not the one holding the flow back, the time saved turns into waiting in front of an approval, a review or a hand-off that still moves at the old pace.",
+    "descripcion": "AI speeds up tasks, but delivery depends on the whole flow. If the faster task wasn't the bottleneck, the time saved is lost to waiting further down.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "The productivity is sitting in the queue for the next step. AI speeds up tasks, and a company delivers whole flows. If the task that got faster was not the one holding the flow back, the time saved turns into waiting in front of an approval, a review or a hand-off that still moves at the old pace."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with what a division head hears in the weekly meeting. The sales team says a proposal now takes an afternoon. The analytics team says the monthly report comes together in hours. Nobody is exaggerating: the tool does what it promised, and the people using it feel the work getting lighter. But when the division head looks at what actually goes out the door, proposals sent, reports delivered, cases closed per month, the line is almost flat."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The easy conclusion is that someone is overselling, or that the AI does not work. Neither explains it. What is going on is that the team is measuring one thing and the business is measuring another. The team measures how long its own part takes. The business measures how long the work takes to reach the customer. Between those two numbers sit waits, reviews and hand-offs the AI has not touched, and that is where the productivity goes."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Where does the productivity go if the team is faster but delivers no more?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "It ends up in three places, usually all at once: in the queue in front of the step that really limits delivery, in rework on things that went out fast and came back, and in the gap between how much effort the team feels and how long the work takes end to end. These are the signs it is happening:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Time spent per task is down, and the lead time the customer sees has not moved.",
+          "There are more drafts, versions and documents in circulation than before, and the same number of finished deliveries.",
+          "The people who approve or review say they are swamped, and they did not say that a year ago.",
+          "More work comes back with corrections, even though each piece reads better.",
+          "Nobody can say how many days a typical delivery takes from request to arrival."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "First reason",
+        "texto": "The task that gets faster is rarely the one that limits delivery"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "There is an old idea in operations management, made popular by Eliyahu Goldratt in The Goal: a flow moves only as fast as its slowest step, and speeding up any other step does not change what comes out. All it changes is how much work piles up in front of the bottleneck. AI has made that idea matter again, because it speeds up exactly the tasks that feel heaviest while you do them: writing, summarising, putting together a first analysis."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Take a sales proposal. Writing it used to take two days and now takes two hours. But then pricing has to sign off the discount, and that committee meets on Thursdays. Legal has to review the terms, and legal has its own queue. If the proposal used to take ten days to go out and two of them were writing, it now takes just over eight at best. In practice it takes the same ten, because it reaches the pricing queue sooner and still waits for Thursday."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Second reason",
+        "texto": "Producing faster fills the next queue and slows it down"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "When producing costs less, people produce more. More versions of the proposal, more drafts of the report, more documents someone has to read before they go out. The people who review and approve have not sped up in the same proportion, so their queue grows. And a longer queue does more than delay what is in it: it makes the reviewer switch context more often, and every switch costs time."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Then there is rework. Something that took minutes to produce invites a lighter check before it is passed on, and some of it comes back. Each round trip is a task the team counts as work done and the flow counts as work still open. The result is a busier team that feels highly productive, and delivery moving at the same old pace."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Third reason",
+        "texto": "Teams measure their effort, and delivery is measured end to end"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "One finding is worth keeping in mind. In a controlled study of sixteen experienced developers working on their own projects, those using AI tools took 19% longer to finish their tasks. Beforehand they expected to be 24% faster, and afterwards they still believed AI had sped them up by 20%. Source: METR, \"Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity\", July 2025."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The study covers one trade and 2025-era tools, and it does not say AI slows everyone down. What it does show is that the feeling of speed and measured speed can point in opposite directions without anyone noticing. Writing with help is less tiring, and less tiring feels faster. That is why asking the team whether it is faster tells you very little. You have to time the work, not the person."
+      },
+      {
+        "tipo": "cita",
+        "texto": "AI speeds up tasks. Companies get paid for deliveries. In between sits a queue, and the person doing the task never sees it.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "How to find it",
+        "texto": "Four steps to find where the team's saved time is being lost"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "This does not need a process improvement programme to get started. It needs someone to look at one real delivery from start to finish, instead of at the task AI has already sped up."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Pick one delivery and time all of it",
+            "definicion": "A proposal, a month-end close, a customer case. Note when it was requested and when it reached the person who needed it. It is the only measure the customer experiences, and very few teams have it."
+          },
+          {
+            "termino": "2. Separate work from waiting",
+            "definicion": "For each step, how long someone is actually working on the piece and how long it sits. The usual discovery is that waiting outweighs work, and that AI has only cut the work part."
+          },
+          {
+            "termino": "3. Find the longest queue",
+            "definicion": "The step where the most pieces pile up is the one limiting delivery. It is usually an approval, an expert review or a dependency on another department, not the task that was automated first."
+          },
+          {
+            "termino": "4. Move the effort to that step",
+            "definicion": "Sometimes that means taking AI there, to prepare the review. Sometimes it is not technology at all: it is raising the threshold at which a discount needs a committee, or giving legal standard terms that do not need checking every time. What matters is that the next round of effort goes to the queue, not to the task that is already fast."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "The first step",
+        "texto": "Take the last five deliveries from the team that says it has gained the most from AI and note, for each one, the day it was requested and the day it reached the customer. If that lead time has not changed since before the licences, you know the productivity is sitting in a queue somewhere, and the next job is to find which one."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Why is my team faster with AI but not delivering more?",
+            "respuesta": "Because AI speeds up individual tasks and delivery depends on the whole flow. If the task that got faster was not the slowest step, the time saved turns into waiting in front of an approval, a review or a dependency on another team. The team feels less effort and the customer gets the work on the same timeline."
+          },
+          {
+            "pregunta": "How do you measure whether AI has really improved a team's productivity?",
+            "respuesta": "Time a specific delivery end to end, from request to arrival with the person who needs it, before and after the tool is introduced. Time per task and the team's own sense of speed are not reliable measures, because both can improve while delivery stays the same."
+          },
+          {
+            "pregunta": "Is it normal for more work to be stuck in review after adopting AI?",
+            "respuesta": "Yes, and it is one of the clearest signs the bottleneck has moved. When producing gets cheaper, more drafts and versions get produced, and reviewers have not sped up in the same proportion. Their queue grows and delivery slows down there."
+          },
+          {
+            "pregunta": "What if the step that limits delivery cannot be automated?",
+            "respuesta": "Changing the rule for that step often pays off more than any tool. You can raise the threshold that sends a decision to a committee, prepare pre-approved templates that do not need reviewing each time, or give reviewers an AI-generated summary of what changed. What matters is that the next effort goes to the step with the most waiting."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "None of this means the licences were a bad buy. It means they were bought for the part of the work people notice most, while the part that decides delivery still has no owner. The question for whoever signs that budget is a specific one: does your company know how many days a typical delivery spends waiting, and in which queue?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's find where your team's productivity is going",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
