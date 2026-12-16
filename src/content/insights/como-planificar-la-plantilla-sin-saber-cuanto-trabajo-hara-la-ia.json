@@ -1,0 +1,323 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-16",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "operating-model",
+  "formato": "framework",
+  "es": {
+    "slug": "como-planificar-la-plantilla-sin-saber-cuanto-trabajo-hara-la-ia",
+    "titulo": "Planificar la plantilla sin saber qué hará la IA",
+    "entradilla": "Se planifica por rangos y se ordenan las decisiones según lo fácil que sea deshacerlas. Nadie sabe hoy cuánto trabajo hará la IA dentro de dos años, y un plan que finge saberlo obliga a equivocarse por exceso o por defecto. Un plan útil toma primero las decisiones que se pueden revertir y deja las irreversibles para cuando la operación haya demostrado cuánto absorbe la IA.",
+    "descripcion": "Por rangos y no con una cifra: se estima por tareas, se toman primero las decisiones reversibles y lo irreversible se ata a un indicador de la operación.",
+    "linkedin": {
+      "texto": "Toda cifra de headcount para 2027 lleva dentro un supuesto: cuánto trabajo hará la IA. Nadie lo sabe todavía, y el presupuesto lo trata como un dato.\n\nHay otra manera de planificar. Empieza por separar las decisiones de plantilla que se pueden deshacer dentro de un año de las que no.\n\nCinco piezas para un plan que aguante la incertidumbre.",
+      "hashtags": ["IA", "Estrategia", "Talento"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Se planifica por rangos y se ordenan las decisiones según lo fácil que sea deshacerlas. Nadie sabe hoy cuánto trabajo hará la IA dentro de dos años, y un plan que finge saberlo obliga a equivocarse por exceso o por defecto. Un plan útil toma primero las decisiones que se pueden revertir y deja las irreversibles para cuando la operación haya demostrado cuánto absorbe la IA."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por la escena de estas semanas. El comité de dirección cierra el presupuesto del año que viene y alguien pide la cifra de headcount. El CFO quiere saber cuánto baja la masa salarial con las licencias que ya se pagan. Recursos humanos quiere saber si abre las vacantes que tiene congeladas. Cada director de área trae una estimación distinta del trabajo que la IA va a absorber en su equipo, y ninguna se puede comprobar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hasta hace poco esto se resolvía con una proyección: volumen de negocio esperado, productividad por persona, rotación prevista, y de ahí salía el número. La proyección fallaba por poco porque la productividad por persona cambiaba despacio. Ahora es la variable que más se mueve y la que menos se conoce, y el método heredado la sigue tratando como un dato. El resultado es una cifra precisa construida sobre un supuesto que nadie puede defender en el comité."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es cambiar la pregunta. En vez de cuántas personas vamos a necesitar, la pregunta útil es qué decisiones de plantilla podemos tomar hoy sin apostar a una cifra que todavía no conocemos, y cuáles conviene esperar."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Cómo se planifica la plantilla si no sabemos cuánto trabajo hará la IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con tres cambios respecto al plan de siempre. Se estima por tareas dentro de cada función, y no por función entera. Se trabaja con un rango de escenarios en lugar de un número. Y cada decisión de plantilla se clasifica según cuánto cuesta deshacerla, para tomar primero las reversibles y atar las irreversibles a una evidencia de la operación. Estas son las señales de que el plan actual no hace nada de eso:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "La cifra de plantilla del año que viene sale de aplicar el mismo porcentaje de ahorro por IA a todas las áreas.",
+          "Nadie puede decir qué tareas concretas dejará de hacer una persona en cada equipo.",
+          "Las vacantes se congelan o se abren en bloque, sin distinguir por función.",
+          "El plan no dice qué tendría que pasar en la operación para revisar la cifra.",
+          "La primera decisión sobre la mesa es una salida de personas, antes que la reposición de bajas o la movilidad interna."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer motivo",
+        "texto": "La IA absorbe tareas, y cada función mezcla tareas que absorbe con otras que no"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un equipo de cuentas por pagar no es una unidad homogénea. Registrar facturas que llegan en un formato conocido es volumen con regla, y la IA lo cubre bien. Resolver la factura que no cuadra con el pedido, llamar al proveedor y decidir si se paga es otro tipo de trabajo: pide juicio y relación con terceros, y ahí la IA ayuda a preparar, pero no decide. Si el plan dice que cuentas por pagar baja un tercio, está suponiendo una mezcla de tareas que nadie ha medido."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso el porcentaje igual para todas las áreas es el error más caro del presupuesto. Un área de atención al cliente con mucha consulta repetida y un área de compras con negociación constante no tienen la misma exposición, aunque las dos usen la misma licencia. La estimación tiene que bajar a tareas y decir, para cada una, cuánto volumen hay y qué parte sigue una regla."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo motivo",
+        "texto": "Lo que la IA absorbe se descubre en la operación, y el plan solo puede suponerlo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una tarea que en el papel parece automatizable puede tardar meses en estarlo de verdad. Hay que integrar la herramienta con los sistemas, decidir quién revisa lo que produce y ver qué pasa con las excepciones. Durante ese tiempo el trabajo no desaparece, cambia de forma. Una parte se convierte en revisión, y la revisión la hacen las mismas personas que el plan daba por liberadas."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esto tiene una consecuencia práctica. El ahorro de plantilla que un área promete en enero es una hipótesis, y la manera honesta de llevarla al presupuesto es como un rango con tres escenarios: la IA absorbe poco, lo esperado o mucho. Cada escenario dice qué plantilla implica. El plan aprueba el rango completo y deja escrito qué dato de la operación confirmaría cada escenario."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer motivo",
+        "texto": "Las decisiones de plantilla no cuestan lo mismo de deshacer"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "No reponer una baja, cubrir una vacante con alguien de otra área o firmar un contrato temporal son decisiones que se pueden corregir en un trimestre si el escenario cambia. Una salida colectiva, el cierre de un centro o dejar de formar a la cantera de un oficio no se corrigen igual. Si la IA absorbe menos de lo previsto, recontratar cuesta selección, curva de aprendizaje y el conocimiento que se fue con quien salió."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un plan con incertidumbre alta tiene que ordenar las decisiones por esa reversibilidad. Primero las que se pueden deshacer, porque permiten acercar la plantilla al escenario que se vaya confirmando. Después, y solo con evidencia, las que no. Empezar por el final es apostar el plan entero a un escenario que la operación todavía no ha confirmado."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Cuando no sabes cuánto trabajo hará la IA, la primera decisión de plantilla tiene que ser una que puedas deshacer.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco",
+        "texto": "Cinco piezas para un plan de plantilla que aguante la incertidumbre"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esto cabe en el ciclo de presupuesto que ya existe. Lo que cambia es lo que se lleva al comité: un rango con reglas de decisión en lugar de una cifra cerrada."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Un mapa de tareas por función",
+            "definicion": "Para cada área, las cinco o seis tareas que más horas consumen, con su volumen y la parte que sigue una regla. Importa porque es lo único que permite decir dónde puede absorber trabajo la IA y dónde no, en vez de aplicar el mismo porcentaje a todos."
+          },
+          {
+            "termino": "2. Tres escenarios por área",
+            "definicion": "Bajo, esperado y alto, cada uno con la plantilla que implica. Importa porque el comité aprueba un rango que puede defender, y nadie tiene que fingir una precisión que no existe."
+          },
+          {
+            "termino": "3. Las decisiones ordenadas por reversibilidad",
+            "definicion": "La reposición de bajas, la movilidad interna, los contratos temporales y la formación para tareas nuevas van primero. Las salidas y los cierres van al final y con condición. Así la plantilla se mueve al ritmo de la evidencia."
+          },
+          {
+            "termino": "4. Disparadores en la operación",
+            "definicion": "Para cada área, el indicador que confirma un escenario: volumen procesado sin intervención humana, tiempo de revisión por caso, tamaño de la cola de excepciones. Importa porque la plantilla se revisa cuando cambia el dato, y no cuando llega la fecha del presupuesto."
+          },
+          {
+            "termino": "5. Una revisión cada trimestre",
+            "definicion": "El rango se estrecha cada trimestre con lo que la operación ha demostrado, y se decide si se activa alguna de las decisiones condicionadas. Importa porque un plan anual con una variable que cambia en meses queda desactualizado antes de ejecutarse."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "El primer paso",
+        "texto": "Antes de cerrar el presupuesto, pide a cada director de área las cinco tareas que más horas consumen en su equipo y qué parte de cada una sigue una regla. Si nadie puede contestarlo, la cifra de plantilla que trae está supuesta, y conviene presentarla como rango hasta tener ese mapa."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Cómo se planifica la plantilla cuando no se sabe cuánto trabajo hará la IA?",
+            "respuesta": "Con rangos en lugar de una cifra única y con las decisiones ordenadas por lo fácil que es deshacerlas. Se estima por tareas dentro de cada función, se construyen tres escenarios de cuánto trabajo absorbe la IA y se toman primero las decisiones reversibles, como no reponer bajas o mover personas entre áreas. Las irreversibles se atan a un indicador de la operación que confirme el escenario."
+          },
+          {
+            "pregunta": "¿Conviene congelar las contrataciones mientras se ve qué hace la IA?",
+            "respuesta": "En bloque, casi nunca. Congelar todas las vacantes por igual trata igual a un área con mucho volumen repetitivo y a otra de negociación o atención especializada, y no tienen la misma exposición a la IA. Tiene más sentido decidir por función: no reponer donde el mapa de tareas muestra volumen con regla, y seguir contratando donde el trabajo es sobre todo juicio y relación con terceros."
+          },
+          {
+            "pregunta": "¿Qué indicadores muestran que la IA ya está absorbiendo trabajo de un área?",
+            "respuesta": "Los que miden la operación y no la herramienta: el volumen que se procesa sin intervención humana, el tiempo de revisión por caso y el tamaño de la cola de excepciones. Si el volumen sin intervención sube y la revisión no crece en la misma proporción, la IA está absorbiendo trabajo de verdad. El número de licencias o de usos de la herramienta no dice nada sobre eso."
+          },
+          {
+            "pregunta": "¿Cada cuánto hay que revisar un plan de plantilla que depende de la IA?",
+            "respuesta": "Cada trimestre, como mínimo. Lo que la IA puede hacer y su integración en los procesos cambian en cuestión de meses, y un plan anual cerrado queda desactualizado antes de ejecutarse. En cada revisión, el rango se estrecha con lo que la operación ha demostrado y se decide si se activa alguna de las decisiones que estaban condicionadas."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Nada de esto retrasa las decisiones; las ordena. Una empresa que deja de reponer bajas donde el mapa lo justifica ya está ajustando su plantilla este año, sin apostar a una cifra que nadie puede defender. La pregunta para el comité que cierra el presupuesto es concreta: de las decisiones de plantilla que hay sobre la mesa, ¿cuáles podría deshacer dentro de un año si la IA absorbe menos de lo previsto?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Construyamos un plan de plantilla que aguante la incertidumbre",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "how-to-plan-headcount-when-you-dont-know-what-ai-will-do",
+    "titulo": "Planning headcount when AI's impact is unknown",
+    "entradilla": "You plan in ranges, and you sequence decisions by how easy they are to undo. Nobody knows today how much work AI will be doing in two years, and a plan that pretends to know forces you to be wrong in one direction or the other. A useful plan makes the reversible calls first and holds the irreversible ones until operations have shown how much work AI actually takes on.",
+    "descripcion": "Plan in ranges, not a single number: estimate by task, make reversible headcount calls first, and tie irreversible ones to an operational trigger.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "You plan in ranges, and you sequence decisions by how easy they are to undo. Nobody knows today how much work AI will be doing in two years, and a plan that pretends to know forces you to be wrong in one direction or the other. A useful plan makes the reversible calls first and holds the irreversible ones until operations have shown how much work AI actually takes on."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture the budget meetings happening right now. The leadership team is closing next year's numbers and someone asks for the headcount figure. The CFO wants to know how far payroll comes down given the licences already being paid for. HR wants to know whether to reopen the roles it has on hold. Every division head brings a different estimate of how much work AI will absorb in their team, and none of them can be checked."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Until recently this was a projection exercise: expected business volume, output per person, expected attrition, and the number fell out. The projection was rarely far off because output per person moved slowly. Now it is the variable moving fastest and understood least, and the inherited method still treats it as a given. What you get is a precise figure resting on an assumption nobody in the room can defend."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters here is changing the question. Instead of asking how many people we will need, the useful question is which headcount decisions we can make today without betting on a number we do not yet know, and which ones are worth waiting on."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "How do you plan headcount when you don't know how much work AI will do?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "With three changes to the usual plan. You estimate by task within each function, not by whole function. You work with a range of scenarios rather than a single number. And you classify every headcount decision by how costly it is to reverse, so the reversible ones come first and the irreversible ones are tied to evidence from operations. These are the signs your current plan does none of that:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Next year's headcount comes from applying the same AI savings percentage to every department.",
+          "Nobody can say which specific tasks a person in each team will stop doing.",
+          "Roles are frozen or opened across the board, with no distinction by function.",
+          "The plan does not say what would have to happen in operations for the number to be revisited.",
+          "The first decision on the table is letting people go, ahead of not backfilling or internal moves."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "First reason",
+        "texto": "AI absorbs tasks, and every function mixes tasks it can absorb with ones it can't"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "An accounts payable team is not one uniform block of work. Logging invoices that arrive in a known format is rule-based volume, and AI handles it well. Chasing the invoice that does not match the purchase order, calling the supplier and deciding whether to pay is different work: it takes judgement and a relationship with a third party, and AI can help prepare it but does not make the call. If the plan says accounts payable shrinks by a third, it is assuming a task mix nobody has measured."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That is why a flat percentage across departments is the most expensive mistake in the budget. A customer service team handling lots of repeat queries and a procurement team that negotiates all day do not have the same exposure, even if both use the same licence. The estimate has to go down to the task, and say for each one how much volume there is and how much of it follows a rule."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Second reason",
+        "texto": "What AI absorbs shows up in operations, and the plan can only assume it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A task that looks automatable on paper can take months to actually get there. The tool has to be connected to the systems, someone has to own reviewing what it produces, and you have to see what happens with the exceptions. In the meantime the work does not disappear, it changes shape. Part of it becomes review, and the review is done by the same people the plan had marked as freed up."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That has a practical consequence. The headcount saving a department promises in January is a hypothesis, and the honest way to put it in the budget is as a range with three scenarios: AI absorbs a little, about what we expect, or a lot. Each scenario spells out the headcount it implies. The plan signs off on the whole range and writes down which operational signal would confirm each scenario."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Third reason",
+        "texto": "Headcount decisions are not equally easy to undo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Not backfilling a leaver, filling a role with someone from another team or signing a fixed-term contract are decisions you can correct within a quarter if the scenario shifts. A collective redundancy, closing a site or no longer training the junior people who would one day run a trade cannot be corrected the same way. If AI absorbs less than expected, rehiring costs you recruitment, ramp-up time and the know-how that walked out with the people who left."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A plan built under high uncertainty has to sequence decisions by that reversibility. The ones you can undo go first, because they let headcount follow whichever scenario is being confirmed. The ones you cannot undo come later, and only on evidence. Starting at the end means betting the whole plan on a scenario operations has not yet confirmed."
+      },
+      {
+        "tipo": "cita",
+        "texto": "When you don't know how much work AI will do, your first headcount decision should be one you can take back.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The framework",
+        "texto": "Five pieces of a headcount plan that holds up under uncertainty"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "All of this fits inside the budget cycle you already run. What changes is what goes to the leadership team: a range with decision rules instead of a fixed number."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. A task map for each function",
+            "definicion": "For each department, the five or six tasks that take up the most hours, with their volume and the share that follows a rule. It matters because it is the only way to say where AI can absorb work and where it cannot, instead of applying the same percentage to everyone."
+          },
+          {
+            "termino": "2. Three scenarios per department",
+            "definicion": "Low, expected and high, each with the headcount it implies. It matters because leadership signs off a range it can defend, and nobody has to fake a precision that does not exist."
+          },
+          {
+            "termino": "3. Decisions sequenced by reversibility",
+            "definicion": "Not backfilling, internal moves, fixed-term contracts and training for new tasks come first. Exits and closures come last and with conditions attached. That way headcount moves at the pace of the evidence."
+          },
+          {
+            "termino": "4. Triggers in operations",
+            "definicion": "For each department, the indicator that confirms a scenario: volume processed without human intervention, review time per case, size of the exceptions queue. It matters because headcount gets revisited when the data moves, not when the budget calendar says so."
+          },
+          {
+            "termino": "5. A quarterly review",
+            "definicion": "Each quarter the range narrows with what operations have shown, and you decide whether to trigger any of the conditional decisions. It matters because an annual plan built on a variable that shifts within months is out of date before it is executed."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "The first step",
+        "texto": "Before you close the budget, ask each division head for the five tasks that take up the most hours in their team and how much of each one follows a rule. If nobody can answer, the headcount number they brought is an assumption, and it is better presented as a range until that map exists."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "How do you plan headcount when you don't know how much work AI will do?",
+            "respuesta": "Use ranges rather than a single number, and sequence decisions by how easy they are to undo. Estimate by task within each function, build three scenarios for how much work AI absorbs, and make the reversible decisions first, such as not backfilling leavers or moving people between teams. Tie the irreversible ones to an operational indicator that confirms the scenario."
+          },
+          {
+            "pregunta": "Should we freeze hiring while we see what AI does?",
+            "respuesta": "Across the board, rarely. A blanket freeze treats a department with lots of repetitive volume the same as one built on negotiation or specialist service, and they do not have the same exposure to AI. It makes more sense to decide by function: stop backfilling where the task map shows rule-based volume, and keep hiring where the work is mostly judgement and dealing with third parties."
+          },
+          {
+            "pregunta": "Which indicators show AI is actually absorbing work in a department?",
+            "respuesta": "The ones that measure operations rather than the tool: volume processed without human intervention, review time per case and the size of the exceptions queue. If volume without intervention goes up and review time does not grow in proportion, AI is genuinely taking on work. The number of licences or tool usage tells you nothing about that."
+          },
+          {
+            "pregunta": "How often should a headcount plan that depends on AI be reviewed?",
+            "respuesta": "Every quarter at a minimum. What AI can do and how well it is built into processes changes within months, so a locked annual plan is out of date before it is executed. At each review the range narrows with what operations have shown, and you decide whether to trigger any of the decisions that were conditional."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "None of this delays decisions; it puts them in order. A company that stops backfilling where the task map supports it is already adjusting headcount this year, without betting on a number nobody can defend. The question for the team closing the budget is a specific one: of the headcount decisions on the table, which could you undo a year from now if AI absorbs less than you expected?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's build a headcount plan that holds up under uncertainty",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
