@@ -1,0 +1,307 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-17",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "podemos-revisar-lo-que-los-empleados-escriben-en-la-ia-de-la-empresa",
+    "titulo": "¿Revisar lo que la plantilla escribe en la IA?",
+    "entradilla": "Técnicamente, sí: la versión corporativa de casi cualquier asistente guarda las conversaciones y le da al administrador una forma de consultarlas. Que se pueda leer no responde si se debe. La revisión se sostiene cuando la empresa decidió antes para qué mira, avisó de cómo lo hace y limitó quién puede abrir una conversación. Sin esas tres decisiones, lo que se compró como herramienta de productividad funciona como un sistema de vigilancia que nadie aprobó.",
+    "descripcion": "Sí, si antes se fija para qué se mira, se avisa a la plantilla de cómo y se limita quién accede. Leer conversaciones sin esa regla no se sostiene.",
+    "linkedin": {
+      "texto": "Al contratar la IA corporativa, muchas empresas compraron también, sin darse cuenta, un archivo de todo lo que su gente escribe en ella.\n\nLa duda ya no es si se puede leer. Es quién puede abrir una conversación, para qué y con qué aviso. Si eso queda sin decidir, la plantilla vuelve a su cuenta personal.\n\nCuatro decisiones que tienen que existir antes de revisar una sola conversación.",
+      "hashtags": ["IA", "Privacidad", "Personas"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Técnicamente, sí: la versión corporativa de casi cualquier asistente guarda las conversaciones y le da al administrador una forma de consultarlas. Que se pueda leer no responde si se debe. La revisión se sostiene cuando la empresa decidió antes para qué mira, avisó de cómo lo hace y limitó quién puede abrir una conversación. Sin esas tres decisiones, lo que se compró como herramienta de productividad funciona como un sistema de vigilancia que nadie aprobó."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por cómo se llega a esta pregunta. Durante dos años la preocupación fue la contraria: que la gente usara cuentas personales de ChatGPT y la empresa no supiera qué datos salían por ahí. La respuesta razonable fue comprar licencias corporativas, con contrato, con los datos dentro del perímetro y con una consola de administración. Ese paso resolvió un problema y abrió otro que casi nadie anticipó."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ahora la empresa tiene, en un solo sitio, lo que su gente pregunta, redacta, duda y corrige cada día. Las versiones empresariales de herramientas como ChatGPT o Microsoft 365 Copilot ofrecen a los administradores registros y herramientas de auditoría sobre esas interacciones. Un martes cualquiera alguien de seguridad, de Recursos Humanos o de dirección pregunta si se puede mirar qué escribió una persona concreta. La consola dice que sí. La organización todavía no ha decidido si debe."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Podemos revisar lo que los empleados escriben en la IA de la empresa?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sí, con una finalidad concreta fijada de antemano, con aviso previo a la plantilla sobre qué se revisa y cómo, y con un acceso limitado a pocas personas que dejan rastro de cada consulta. Revisar para detectar fugas de datos sensibles es defendible. Revisar para hacerse una idea de quién trabaja poco, o para buscar algo contra alguien en medio de un conflicto, no lo es. Estas son las señales de que en una empresa la revisión ya existe sin regla:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Nadie sabe decir cuántas personas tienen hoy permiso de administrador sobre la herramienta de IA.",
+          "La política de uso de IA explica qué no se debe escribir, pero no dice qué hace la empresa con lo que sí se escribe.",
+          "Alguien ha pedido ya ver las conversaciones de una persona concreta, y la petición se resolvió por correo.",
+          "El aviso de privacidad para empleados es anterior a la compra de las licencias.",
+          "Los representantes de los trabajadores no han preguntado por esto, y la empresa lo interpreta como que no les importa."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer motivo",
+        "texto": "Una conversación con la IA revela cómo piensa alguien, no solo lo que entregó"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El correo corporativo guarda lo que una persona decidió enviar. Una conversación con un asistente guarda el camino hasta ahí: la versión torpe del informe, la duda que no se atrevió a plantear al jefe, la pregunta sobre cómo responder a un cliente difícil o sobre cómo funciona la baja por maternidad. Es un registro mucho más íntimo que cualquier documento final, y quien lo escribió lo hizo pensando que hablaba con una herramienta."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la regla que vale para el correo no se traslada tal cual. Piensa en un analista que pregunta al asistente cómo pedir un aumento, o cómo gestionar un problema de salud en el trabajo. Nada de eso es un riesgo para la empresa. Pero si alguien con acceso lo lee mientras busca otra cosa, ya no se puede dejar de saber. La exposición está en el acceso amplio, aunque nadie tenga mala intención."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo motivo",
+        "texto": "La revisión sin aviso previo y sin finalidad no se sostiene ante un conflicto"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La referencia en Europa la fijó el Tribunal Europeo de Derechos Humanos en el caso Bărbulescu contra Rumanía, resuelto en 2017. El tribunal consideró que el empleador podía controlar las comunicaciones de un empleado, pero que tenía que haberle informado antes de la posibilidad y del alcance de ese control, tener un motivo legítimo y preguntarse si había una forma menos invasiva de conseguir lo mismo. El RGPD apunta en la misma dirección con dos principios que aquí pesan mucho: los datos se tratan para una finalidad determinada, y solo los necesarios para ella."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En la operación, eso se traduce en algo muy práctico. Si un día la empresa quiere usar una conversación como prueba en un despido, lo primero que se va a discutir es si la persona sabía que esa conversación podía revisarse y para qué. Si la respuesta es que la consola lo permitía, la prueba vale poco y el problema crece. La legislación laboral de cada país añade sus propios requisitos, y conviene que el área legal los revise antes del primer acceso, no después."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer motivo",
+        "texto": "Si la plantilla siente que se lee todo, vuelve a la cuenta personal"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La razón para comprar la herramienta corporativa era sacar el uso de IA de la sombra. Esa razón se cae en cuanto corre por los pasillos que alguien de Recursos Humanos leyó las conversaciones de un compañero. Nadie deja de usar IA por eso: deja de usar la de la empresa. Las preguntas delicadas, justo las que más interesaba que quedaran dentro del perímetro, vuelven al teléfono personal."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es que una revisión mal gobernada destruye lo que venía a proteger. Una regla clara, conocida y estrecha tiene el efecto contrario: la gente sabe qué se mira y qué no, y puede seguir usando la herramienta corporativa para el trabajo real."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Que la consola permita leer una conversación no significa que la empresa haya decidido leerla.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La regla",
+        "texto": "Cuatro decisiones que tienen que existir antes de abrir una sola conversación"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ninguna requiere tecnología nueva. Son decisiones de gobierno que se toman una vez, se escriben en una página y se comunican antes de que alguien pida el primer acceso."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. La finalidad, por escrito",
+            "definicion": "Para qué se revisa: detectar datos sensibles que no deberían salir, investigar un incidente de seguridad concreto, cumplir un requerimiento legal. Importa porque todo lo que no esté en esa lista queda fuera, y eso protege tanto a la plantilla como a la empresa."
+          },
+          {
+            "termino": "2. El aviso, antes del primer acceso",
+            "definicion": "La plantilla sabe que las conversaciones se guardan, cuánto tiempo, en qué casos se pueden revisar y quién lo hace. Se dice en el momento de dar la licencia, con palabras normales, y se actualiza el aviso de privacidad para empleados."
+          },
+          {
+            "termino": "3. El alcance, de lo automático a lo humano",
+            "definicion": "Primero, controles automáticos que bloquean o marcan datos sensibles sin que nadie lea nada. Después, métricas agregadas de uso por área. La lectura humana de una conversación individual queda para casos concretos, con motivo documentado. Cada escalón es más invasivo que el anterior y exige más justificación."
+          },
+          {
+            "termino": "4. El acceso, con dueño y rastro",
+            "definicion": "Pocas personas con permiso, nombradas, y una aprobación de un segundo responsable para cada lectura individual. Cada acceso queda registrado. Así, la pregunta de quién miró qué tiene respuesta, y quien tiene el permiso sabe que su uso también se revisa."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "El primer paso",
+        "texto": "Pide esta semana la lista de personas con permisos de administrador o de auditoría sobre la herramienta de IA corporativa. Si la lista es más larga de lo que esperabas, o nadie sabe dártela, ya sabes por dónde empezar: reducir el acceso antes de escribir la regla cuesta muy poco y elimina la mayor parte del riesgo."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Puede la empresa leer lo que escribo en ChatGPT Enterprise o en Copilot?",
+            "respuesta": "En general, sí tiene la capacidad técnica: las versiones corporativas guardan las conversaciones y ofrecen a los administradores herramientas de auditoría. Que pueda hacerlo legítimamente depende de que la empresa haya fijado una finalidad, haya informado antes a la plantilla de qué revisa y cómo, y limite quién accede. Lo prudente es preguntar por la política de uso y el aviso de privacidad para empleados."
+          },
+          {
+            "pregunta": "¿Es legal revisar las conversaciones de los empleados con la IA corporativa?",
+            "respuesta": "Puede serlo, con condiciones. En Europa, la referencia es el caso Bărbulescu contra Rumanía del Tribunal Europeo de Derechos Humanos (2017): aviso previo sobre la posibilidad y el alcance del control, motivo legítimo y preferencia por medios menos invasivos. El RGPD añade finalidad determinada y minimización de datos. La legislación laboral de cada país puede exigir más, y conviene revisarla antes del primer acceso."
+          },
+          {
+            "pregunta": "¿Qué conviene revisar de forma automática y qué de forma manual?",
+            "respuesta": "Lo automático debe hacer casi todo el trabajo: controles que bloquean o marcan datos sensibles y métricas agregadas de uso por área, sin que ninguna persona lea conversaciones. La lectura humana de una conversación concreta queda para incidentes o requerimientos específicos, con motivo documentado, aprobación de un segundo responsable y registro del acceso."
+          },
+          {
+            "pregunta": "¿Qué debe decir la política de IA sobre la revisión de conversaciones?",
+            "respuesta": "Cuatro cosas: para qué se revisan las conversaciones, cuánto tiempo se guardan, quién puede acceder y con qué aprobación, y cómo se informa a la plantilla. Debe comunicarse al entregar la licencia, no después de un incidente. Una política que solo dice qué no se debe escribir deja sin regla la mitad del problema."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La licencia corporativa fue una buena decisión, y sigue siéndolo. Pero con ella llegó un archivo que antes no existía, y ese archivo necesita un dueño y unas reglas igual que cualquier otro dato sensible de la empresa. La pregunta para quien dirige tecnología o personas es concreta: si mañana alguien pide leer las conversaciones de un empleado, ¿quién en su organización tiene la autoridad para decir que no?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos quién accede hoy a las conversaciones de tu IA corporativa",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-we-review-what-employees-type-into-company-ai",
+    "titulo": "Can we read what employees type into company AI?",
+    "entradilla": "Technically, yes: the enterprise edition of almost any assistant keeps conversations and gives administrators a way to look at them. That you can read them does not settle whether you should. Review holds up when the company has decided in advance why it looks, told people how it does so, and limited who can open a conversation. Without those three decisions, what was bought as a productivity tool works as a monitoring system nobody signed off on.",
+    "descripcion": "Yes, if you first set the purpose, tell staff how review works and limit who has access. Reading conversations without that rule does not hold up.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Technically, yes: the enterprise edition of almost any assistant keeps conversations and gives administrators a way to look at them. That you can read them does not settle whether you should. Review holds up when the company has decided in advance why it looks, told people how it does so, and limited who can open a conversation. Without those three decisions, what was bought as a productivity tool works as a monitoring system nobody signed off on."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with how companies got here. For two years the worry ran the other way: people were using personal ChatGPT accounts and nobody knew what data was leaving the building. The sensible fix was to buy enterprise licences, with a contract, with data kept inside the perimeter and with an admin console. That solved one problem and opened another that very few saw coming."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The company now holds, in one place, what its people ask, draft, second-guess and rewrite every day. Enterprise editions of tools such as ChatGPT and Microsoft 365 Copilot give administrators logs and audit tooling over those interactions. On an ordinary Tuesday someone in security, HR or the leadership team asks whether they can see what a particular person has been typing. The console says yes. The organisation has not yet decided whether it should."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Can we review what employees type into the company's AI?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yes, for a specific purpose set in advance, with staff told beforehand what is reviewed and how, and with access limited to a few people whose every lookup is logged. Reviewing to catch sensitive data leaking out is defensible. Reviewing to get a feel for who is not pulling their weight, or to find something on someone in the middle of a dispute, is not. These are the signs that review already happens at a company without a rule:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Nobody can say how many people currently hold admin rights over the AI tool.",
+          "The AI policy explains what not to type, but says nothing about what the company does with what does get typed.",
+          "Someone has already asked to see a specific person's conversations, and the request was settled over email.",
+          "The employee privacy notice predates the licence purchase.",
+          "Employee representatives have not raised the subject, and the company takes that to mean they do not care."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "First reason",
+        "texto": "A conversation with AI shows how someone thinks, not just what they delivered"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Company email holds what a person chose to send. A conversation with an assistant holds the route there: the clumsy first draft of the report, the doubt they did not want to raise with their manager, the question about handling a difficult client or about how parental leave works. It is a far more personal record than any finished document, and whoever wrote it thought they were talking to a tool."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That is why the rules for email do not carry straight over. Picture an analyst asking the assistant how to ask for a raise, or how to handle a health issue at work. None of that is a risk to the company. But once someone with access reads it while looking for something else, it cannot be unread. The exposure comes from broad access, even when nobody means any harm."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Second reason",
+        "texto": "Review without prior notice and a stated purpose falls apart in a dispute"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In Europe the benchmark was set by the European Court of Human Rights in Bărbulescu v. Romania, decided in 2017. The court accepted that an employer could monitor an employee's communications, but held that the employee had to be told in advance about the possibility and extent of that monitoring, that there had to be a legitimate reason, and that the employer had to consider whether something less intrusive would do. GDPR points the same way through two principles that matter a great deal here: data is processed for a specified purpose, and only the data that purpose needs."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In practice this comes down to something very concrete. If the company ever wants to use a conversation as evidence in a dismissal, the first argument will be about whether the person knew that conversation could be reviewed, and why. If the answer is that the console allowed it, the evidence is weak and the problem gets bigger. Employment law in each country adds its own requirements, and legal should look at them before the first lookup, not after."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Third reason",
+        "texto": "If people feel everything is read, they go back to personal accounts"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The whole point of the enterprise tool was to bring AI use out of the shadows. That point is lost the moment word gets round that someone in HR read a colleague's conversations. Nobody stops using AI because of it. They stop using the company's. The sensitive questions, precisely the ones you most wanted inside the perimeter, move back to personal phones."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters here is that badly governed review destroys the thing it was meant to protect. A rule that is clear, known and narrow does the opposite: people know what is looked at and what is not, and they keep using the company tool for real work."
+      },
+      {
+        "tipo": "cita",
+        "texto": "The console letting you read a conversation is not the same as the company deciding to read it.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The rule",
+        "texto": "Four decisions that have to exist before anyone opens a single conversation"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "None of them needs new technology. They are governance decisions, made once, written on one page and communicated before anyone asks for access the first time."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Purpose, in writing",
+            "definicion": "Why review happens at all: catching sensitive data that should not leave, investigating a specific security incident, meeting a legal demand. It matters because anything not on that list is out of bounds, which protects staff and the company alike."
+          },
+          {
+            "termino": "2. Notice, before the first lookup",
+            "definicion": "Staff know that conversations are kept, for how long, when they may be reviewed and by whom. Say it when the licence is handed out, in plain words, and update the employee privacy notice."
+          },
+          {
+            "termino": "3. Scope, from automated to human",
+            "definicion": "First, automated controls that block or flag sensitive data without anyone reading anything. Then aggregate usage figures by team. A person reading an individual conversation is kept for specific cases with a documented reason. Each step is more intrusive than the last and needs more justification."
+          },
+          {
+            "termino": "4. Access, with an owner and a trail",
+            "definicion": "Few people with rights, named, and sign-off from a second manager for every individual lookup. Every access is logged. That way the question of who looked at what has an answer, and whoever holds the rights knows their use is reviewed too."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "The first step",
+        "texto": "This week, ask for the list of people with admin or audit rights over the company AI tool. If the list is longer than you expected, or nobody can produce it, you know where to start: cutting access back before writing the rule costs very little and removes most of the risk."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Can my employer read what I type into ChatGPT Enterprise or Copilot?",
+            "respuesta": "Generally the technical ability is there: enterprise editions keep conversations and give administrators audit tooling. Whether they can do it legitimately depends on the company having set a purpose, told staff in advance what is reviewed and how, and limited who has access. The sensible move is to ask for the AI policy and the employee privacy notice."
+          },
+          {
+            "pregunta": "Is it legal to review employees' conversations with company AI?",
+            "respuesta": "It can be, under conditions. In Europe the benchmark is the European Court of Human Rights ruling in Bărbulescu v. Romania (2017): prior notice of the possibility and extent of monitoring, a legitimate reason, and a preference for less intrusive means. GDPR adds a specified purpose and data minimisation. Employment law in each country may require more, and it should be checked before the first lookup."
+          },
+          {
+            "pregunta": "What should be reviewed automatically and what by a person?",
+            "respuesta": "Automation should do almost all the work: controls that block or flag sensitive data and aggregate usage figures by team, with nobody reading conversations. A person reading a specific conversation is kept for particular incidents or legal demands, with a documented reason, sign-off from a second manager and a log of the access."
+          },
+          {
+            "pregunta": "What should an AI policy say about reviewing conversations?",
+            "respuesta": "Four things: why conversations are reviewed, how long they are kept, who can access them and with whose approval, and how staff are told. It should be communicated when the licence is handed out, not after an incident. A policy that only says what not to type leaves half the problem without a rule."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The enterprise licence was a good decision, and it still is. But it brought with it a record that did not exist before, and that record needs an owner and rules like any other sensitive data the company holds. The question for whoever runs technology or people is specific: if someone asks tomorrow to read an employee's conversations, who in your organisation has the authority to say no?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's look at who can access your company AI conversations today",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
