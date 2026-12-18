@@ -1,0 +1,317 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-18",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "framework",
+  "es": {
+    "slug": "que-hacer-cuando-un-cliente-prohibe-usar-ia-por-contrato",
+    "titulo": "¿Y si el cliente nos prohíbe usar IA por contrato?",
+    "entradilla": "Una cláusula que prohíbe usar IA no se firma tal cual ni se rechaza por principio: se traduce. Casi siempre el cliente no teme a la herramienta, teme por sus datos, por la propiedad del trabajo o por la calidad. Si la firma averigua cuál de las tres le preocupa, puede ofrecer una garantía concreta en lugar de una prohibición que no sabrá cumplir. Y si la prohibición se queda, el plazo y el precio del proyecto tienen que cambiar con ella.",
+    "descripcion": "No se firma tal cual: se pregunta qué protege, se define qué cuenta como IA, se aísla el proyecto si hace falta y se rehacen plazo y precio.",
+    "linkedin": {
+      "texto": "Cada vez más contratos de servicios llegan con una línea nueva: «el proveedor no utilizará inteligencia artificial».\n\nLa mayoría de las firmas la firma sin discutir. Después el equipo trabaja con el asistente integrado en la ofimática, la transcripción automática y el corrector de siempre. La cláusula se incumple desde el primer día y nadie lo sabe.\n\nCuatro decisiones antes de aceptarla.",
+      "hashtags": [
+        "IA",
+        "ServiciosProfesionales",
+        "Contratos"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Una cláusula que prohíbe usar IA no se firma tal cual ni se rechaza por principio: se traduce. Casi siempre el cliente no teme a la herramienta, teme por sus datos, por la propiedad del trabajo o por la calidad. Si la firma averigua cuál de las tres le preocupa, puede ofrecer una garantía concreta en lugar de una prohibición que no sabrá cumplir. Y si la prohibición se queda, el plazo y el precio del proyecto tienen que cambiar con ella."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por cómo llega esto a una consultora, una agencia o un despacho. El área de compras del cliente actualiza su contrato marco y añade una línea: «el proveedor no utilizará herramientas de inteligencia artificial en la prestación de los servicios». El socio responsable de la cuenta lo lee en la renovación, le parece razonable y firma. Nadie en la firma cambia nada, porque nadie ha pensado qué significa esa frase un martes cualquiera dentro del equipo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Y ese martes significa mucho. El equipo redacta en una suite de ofimática que ya trae un asistente de IA integrado. Graba la reunión con el cliente y la plataforma genera la transcripción y el resumen. Traduce un anexo con un traductor automático y revisa la ortografía con un corrector que hace tiempo dejó de ser un diccionario. Ninguna de esas cosas parece «usar IA» a quien las hace, y todas pueden caber en la letra de la cláusula."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Mi respuesta corta es que esa línea no se firma tal cual. Se pregunta qué protege, se escribe qué cuenta como IA en ese proyecto, se decide si el proyecto puede aislarse de verdad y se rehacen el plazo y el precio. Si después de eso la firma no puede cumplirla, lo honesto es decirlo antes de firmar."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Qué hacemos cuando un cliente nos prohíbe por contrato usar IA en su proyecto?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tratarla como una negociación de alcance, no como una cuestión de principios. Una prohibición de IA es una restricción sobre cómo se hace el trabajo, igual que exigir que el equipo trabaje en las oficinas del cliente o que los datos no salgan de un país. Esas restricciones se aceptan a menudo, pero nadie las acepta sin preguntar qué cuestan. Con la IA pasa lo contrario: se firma rápido porque suena a una declaración de buenas intenciones, y se descubre su coste a mitad del proyecto."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que una firma ya tiene este problema en su cartera de contratos:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Hay contratos vigentes con cláusulas sobre IA que el equipo que ejecuta el proyecto no ha leído.",
+          "La cláusula dice «inteligencia artificial» sin definirla, y nadie sabe si incluye la transcripción automática o el traductor.",
+          "El presupuesto del proyecto se calculó con la productividad que el equipo tiene usando IA, aunque el contrato la prohíba.",
+          "Si el cliente pidiera hoy una auditoría de cumplimiento, la firma no podría demostrar qué herramientas tocaron su trabajo."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Lo que protege",
+        "texto": "Detrás de casi toda prohibición hay un miedo más concreto que la herramienta"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Quien redacta esa cláusula en el área legal o de compras del cliente rara vez está pensando en un corrector ortográfico. Suele estar pensando en una de tres cosas. Que sus datos confidenciales acaben en un servicio externo que los almacene o entrene con ellos. Que el entregable que paga no sea del todo suyo, porque no está claro quién es dueño de lo que produce un modelo. O que la calidad baje, porque ha leído casos de informes con referencias inventadas."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Cada uno de esos miedos tiene una garantía mejor que la prohibición. Para los datos, un compromiso escrito de qué información puede entrar en qué herramientas, solo en versiones con contrato empresarial que excluyan el entrenamiento. Para la propiedad, una cesión de derechos sobre el entregable final, con independencia de cómo se produjo. Para la calidad, un nivel de revisión humana y un responsable que firma. Ofrecer eso responde a la petición del cliente mejor que la frase que él mismo escribió."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Una prohibición de IA que la firma no puede verificar dentro de su propio equipo es un incumplimiento que todavía no ha salido a la luz.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Lo que se puede cumplir",
+        "texto": "Una prohibición que no se puede verificar dentro de la firma se va a incumplir"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es la diferencia entre prometer y poder demostrar. Si la cláusula se queda, la firma tiene que ser capaz de decir qué herramientas tocó ese proyecto, y eso exige aislarlo: una configuración de la suite de ofimática sin el asistente activado para ese equipo, reuniones sin transcripción automática, una regla explícita para el traductor. Piensa en un equipo de cinco personas que rota entre tres clientes en la misma semana. Sin ese aislamiento, la prohibición depende de que cada persona recuerde en cada documento para qué cliente está trabajando."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la definición importa tanto como la prohibición. Una cláusula que excluye «el uso de IA generativa para producir contenido del entregable» se puede cumplir y comprobar. Una que excluye «cualquier herramienta de inteligencia artificial» abarca, leída al pie de la letra, buena parte del software que la firma ya usa. Proponer la redacción precisa es un favor que la firma le hace al cliente, porque le da algo que puede auditar."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Lo que cuesta",
+        "texto": "Si se prohíbe la IA, el plazo y el precio del proyecto se rehacen"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Muchas firmas ya presupuestan con la productividad que les da la IA: la primera versión de un informe sale antes, el análisis de entrevistas lleva menos horas, la producción de piezas se acelera. Si el contrato elimina esa productividad y el presupuesto no cambia, el margen del proyecto desaparece sin que nadie lo haya decidido. El cliente no lo sabe y la firma lo descubre al cerrar el proyecto, cuando las horas reales superan a las presupuestadas."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Decirlo le da al cliente la información que necesita para decidir. Algunos clientes, al ver que la prohibición alarga el plazo y sube el precio, prefieren una garantía sobre los datos y la revisión. Otros la mantienen y aceptan el coste, porque para ellos vale la pena. Las dos respuestas son legítimas. Lo que no funciona es que la firma absorba el coste en silencio y lo recupere recortando revisión, que es justo lo que el cliente quería proteger."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco",
+        "texto": "Cuatro decisiones antes de firmar una cláusula que prohíbe la IA"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Preguntar qué protege",
+            "definicion": "Antes de discutir la redacción, averiguar si el cliente teme por sus datos, por la propiedad del entregable o por la calidad. Importa porque cada miedo tiene una garantía concreta que se puede ofrecer en lugar de la prohibición."
+          },
+          {
+            "termino": "2. Definir qué cuenta como IA",
+            "definicion": "Proponer una redacción que diga qué usos quedan excluidos y cuáles no: producir contenido del entregable, procesar datos confidenciales, transcribir reuniones. Importa porque una prohibición sin definición no se puede cumplir ni auditar."
+          },
+          {
+            "termino": "3. Decidir si el proyecto se puede aislar",
+            "definicion": "Comprobar con el equipo que va a ejecutar si es posible trabajar sin esas herramientas: configuración, reuniones, personas compartidas con otras cuentas. Importa porque lo que la firma no puede aislar, no puede prometerlo."
+          },
+          {
+            "termino": "4. Rehacer plazo y precio",
+            "definicion": "Recalcular el proyecto sin la productividad que da la IA y presentarle al cliente esa diferencia. Importa porque es la información que le permite decidir si la prohibición le compensa, y porque evita que el margen se pierda sin que nadie lo decida."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por buscar en los contratos vigentes las palabras «inteligencia artificial» y «IA». Para cada cláusula que aparezca, pregúntale al responsable del proyecto si el equipo la conoce y si hoy podría demostrar que la cumple. Las respuestas dicen qué contratos hay que renegociar antes de la próxima renovación y cuáles ya se están incumpliendo."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué hacemos si un cliente nos prohíbe por contrato usar IA en su proyecto?",
+            "respuesta": "No conviene firmar la cláusula tal cual ni rechazarla por principio. Primero hay que preguntar qué quiere proteger el cliente: sus datos, la propiedad del entregable o la calidad del trabajo. Después se propone una redacción que defina qué usos de IA quedan excluidos, se comprueba si el proyecto puede aislarse de verdad y se recalculan el plazo y el precio sin la productividad que aporta la IA."
+          },
+          {
+            "pregunta": "¿Una cláusula que prohíbe la IA incluye el traductor automático o la transcripción de reuniones?",
+            "respuesta": "Depende de cómo esté redactada, y ese es el problema de las cláusulas genéricas. Una prohibición de «cualquier herramienta de inteligencia artificial», leída al pie de la letra, puede abarcar el asistente integrado en la ofimática, la transcripción automática de videollamadas y los traductores. Por eso conviene proponer una definición concreta de qué usos quedan excluidos, que el cliente pueda auditar y la firma pueda cumplir."
+          },
+          {
+            "pregunta": "¿Podemos cobrar más si el cliente nos prohíbe usar IA?",
+            "respuesta": "Sí, si la firma ya trabaja con IA y su presupuesto habitual cuenta con esa productividad. Sin la herramienta, el trabajo lleva más horas y más plazo, y el cliente debe saberlo antes de firmar para decidir si la prohibición le compensa. Lo que no conviene es absorber ese coste en silencio, porque acaba recuperándose recortando revisión."
+          },
+          {
+            "pregunta": "¿Qué podemos ofrecer al cliente en lugar de una prohibición total de la IA?",
+            "respuesta": "Garantías dirigidas a lo que le preocupa. Para los datos, un compromiso escrito de qué información puede entrar en qué herramientas y solo en versiones empresariales que no entrenen con ella. Para la propiedad, la cesión de derechos sobre el entregable final. Para la calidad, un nivel de revisión humana definido y un responsable que firma el trabajo."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La pregunta para quien dirige una firma no es si sus clientes van a empezar a pedir esto, porque ya lo están pidiendo en las renovaciones. Es si cada una de esas cláusulas está firmada sabiendo lo que cuesta cumplirla, o solo porque sonaba razonable el día de la firma."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos las cláusulas de IA de tus contratos y lo que cuesta cumplirlas",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "what-to-do-when-a-client-bans-ai-in-the-contract",
+    "titulo": "What if a client bans AI use in the contract?",
+    "entradilla": "A clause banning AI shouldn't be signed as written or rejected on principle. It should be translated. The client is rarely afraid of the tool itself. They're worried about their data, about who owns the work, or about quality. Find out which, and the firm can offer a specific guarantee instead of a ban it won't be able to keep. And if the ban stays, the project's timeline and price have to change with it.",
+    "descripcion": "Don't sign it as written: ask what it protects, define what counts as AI, ring-fence the project if needed, and reprice the timeline and fee.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "A clause banning AI shouldn't be signed as written or rejected on principle. It should be translated. The client is rarely afraid of the tool itself. They're worried about their data, about who owns the work, or about quality. Find out which, and the firm can offer a specific guarantee instead of a ban it won't be able to keep. And if the ban stays, the project's timeline and price have to change with it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with how this reaches a consultancy, an agency or a law firm. The client's procurement team updates its master agreement and adds a line: \"The supplier shall not use artificial intelligence tools in the provision of the services.\" The partner who owns the account reads it at renewal, finds it reasonable and signs. Nothing changes inside the firm, because nobody has worked out what that sentence means on an ordinary Tuesday."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "And on that Tuesday it means a lot. The team drafts in an office suite that now ships with a built-in AI assistant. It records the client meeting and the platform produces a transcript and summary. It runs an appendix through machine translation and checks spelling with a tool that stopped being a dictionary some time ago. None of that feels like \"using AI\" to the person doing it, and all of it can fall within the letter of the clause."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "My short answer is that you don't sign that line as it stands. You ask what it's protecting, you write down what counts as AI on that engagement, you decide whether the project can genuinely be ring-fenced, and you redo the timeline and the fee. If the firm still can't comply after that, the honest move is to say so before signing."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "What should we do when a client contractually bans AI on their project?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Treat it as a scoping negotiation, not a matter of principle. An AI ban is a constraint on how the work gets done, like requiring the team to work on the client's premises or keeping data inside one country. Firms accept constraints like those all the time, but nobody accepts them without asking what they cost. AI clauses get the opposite treatment: they're signed quickly because they read like a statement of good intentions, and the cost turns up halfway through the project."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs a firm already has this problem somewhere in its contract book:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Live contracts contain AI clauses that the delivery team has never read.",
+          "The clause says \"artificial intelligence\" without defining it, and nobody knows whether it covers meeting transcription or translation.",
+          "The project budget assumes the productivity the team gets from AI, even though the contract forbids it.",
+          "If the client asked for a compliance audit today, the firm couldn't show which tools touched their work."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What it protects",
+        "texto": "Behind almost every ban is a more specific fear than the tool itself"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Whoever drafted that clause in the client's legal or procurement team was rarely thinking about a spellchecker. They were usually thinking about one of three things. That confidential data ends up in an outside service that stores it or trains on it. That the deliverable they're paying for isn't fully theirs, because ownership of model-generated material is unsettled. Or that quality slips, because they've read about reports full of invented references."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Each of those fears has a better answer than a ban. For data, a written commitment on which information can go into which tools, and only enterprise versions that exclude training. For ownership, an assignment of rights over the final deliverable, however it was produced. For quality, a defined level of human review and a named person who signs off. Offering that answers the client's request better than the sentence they wrote themselves."
+      },
+      {
+        "tipo": "cita",
+        "texto": "An AI ban the firm can't verify inside its own team is a breach that just hasn't surfaced yet.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What you can keep",
+        "texto": "A ban the firm can't verify internally is a ban it will break"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters here is the gap between promising and being able to prove it. If the clause stays, the firm has to be able to say which tools touched the project, and that means ring-fencing it: an office suite configured without the assistant for that team, meetings without automatic transcription, an explicit rule on translation. Picture a five-person team rotating across three clients in the same week. Without that separation, compliance depends on every person remembering, document by document, which client they're working for."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That's why the definition matters as much as the ban. A clause that excludes \"the use of generative AI to produce content in the deliverable\" can be kept and checked. One that excludes \"any artificial intelligence tool\" covers, read literally, a good share of the software the firm already runs. Proposing precise wording does the client a favour, because it gives them something they can actually audit."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What it costs",
+        "texto": "If AI is off the table, the timeline and the fee get rebuilt"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Plenty of firms already price work on the productivity AI gives them: first drafts come together faster, interview analysis takes fewer hours, asset production speeds up. If the contract removes that productivity and the budget stays the same, the project's margin disappears without anyone deciding it should. The client doesn't know, and the firm finds out at close, when actual hours overrun the estimate."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Saying so gives the client the information they need to make a decision. Some clients, once they see the ban stretches the timeline and raises the price, would rather have guarantees on data and review. Others keep the ban and accept the cost, because for them it's worth it. Both are reasonable. What doesn't work is the firm absorbing the cost quietly and clawing it back by cutting review, which is exactly what the client was trying to protect."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The framework",
+        "texto": "Four decisions before signing a clause that bans AI"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Ask what it protects",
+            "definicion": "Before arguing over wording, find out whether the client is worried about data, ownership of the deliverable or quality. It matters because each concern has a specific guarantee you can offer in place of the ban."
+          },
+          {
+            "termino": "2. Define what counts as AI",
+            "definicion": "Propose wording that says which uses are excluded and which aren't: producing deliverable content, processing confidential data, transcribing meetings. It matters because a ban without a definition can't be kept or audited."
+          },
+          {
+            "termino": "3. Decide whether the project can be ring-fenced",
+            "definicion": "Check with the delivery team whether the work can really be done without those tools: configuration, meetings, people shared with other accounts. It matters because what the firm can't isolate, it can't promise."
+          },
+          {
+            "termino": "4. Rebuild timeline and fee",
+            "definicion": "Recalculate the project without the productivity AI provides and show the client the difference. It matters because it lets them decide whether the ban is worth it, and it stops margin vanishing without anyone choosing that."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I'd start by searching live contracts for \"artificial intelligence\" and \"AI\". For every clause that turns up, ask the engagement lead whether the team knows about it and whether they could prove compliance today. The answers tell you which contracts to renegotiate before the next renewal, and which ones are already being breached."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What should we do if a client contractually bans us from using AI on their project?",
+            "respuesta": "Don't sign the clause as written, and don't reject it on principle. First ask what the client wants to protect: their data, ownership of the deliverable or the quality of the work. Then propose wording that defines which AI uses are excluded, check whether the project can genuinely be ring-fenced, and recalculate timeline and fee without the productivity AI provides."
+          },
+          {
+            "pregunta": "Does a contractual AI ban cover machine translation or meeting transcription?",
+            "respuesta": "It depends on the wording, which is the problem with generic clauses. A ban on \"any artificial intelligence tool\", read literally, can cover the assistant built into an office suite, automatic video-call transcription and translation tools. That's why it's worth proposing a specific definition of excluded uses, one the client can audit and the firm can actually keep."
+          },
+          {
+            "pregunta": "Can we charge more if a client bans AI?",
+            "respuesta": "Yes, if the firm already works with AI and its usual pricing assumes that productivity. Without the tools, the work takes more hours and a longer timeline, and the client should know that before signing so they can decide whether the ban is worth it. What you shouldn't do is absorb the cost quietly, because it tends to get recovered by cutting review."
+          },
+          {
+            "pregunta": "What can we offer a client instead of a blanket AI ban?",
+            "respuesta": "Guarantees aimed at what actually worries them. For data, a written commitment on which information can go into which tools, and only enterprise versions that don't train on it. For ownership, an assignment of rights over the final deliverable. For quality, a defined level of human review and a named person who signs off the work."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The question for anyone running a firm isn't whether clients will start asking for this, because they already are, at renewal. It's whether each of those clauses was signed knowing what it costs to keep, or simply because it sounded reasonable on the day."
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's review the AI clauses in your contracts and what it takes to keep them",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
