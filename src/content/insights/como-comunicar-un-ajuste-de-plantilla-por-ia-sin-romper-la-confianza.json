@@ -1,0 +1,323 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-19",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "operating-model",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "como-comunicar-un-ajuste-de-plantilla-por-ia-sin-romper-la-confianza",
+    "titulo": "¿Cómo comunicar un ajuste de plantilla por IA?",
+    "entradilla": "Se comunica diciendo el motivo verdadero y mostrando qué trabajo cambió y quién lo hace ahora. Los que se quedan no juzgan el anuncio por su tono: lo comparan, el lunes siguiente, con lo que ven en su propio trabajo. Si la empresa atribuye a la IA un recorte que la IA todavía no hace, cada tarea que queda sin dueño se convierte en la prueba de que el relato no era cierto.",
+    "descripcion": "Con el motivo verdadero, qué trabajo cambió, quién lo hace ahora y con qué criterio se decidió. Atribuir a la IA un recorte de costes rompe la confianza.",
+    "linkedin": {
+      "texto": "Un ajuste de plantilla se anuncia en una reunión. Se juzga el lunes siguiente, cuando alguien abre su bandeja y encuentra el trabajo de quien ya no está.\n\nSi el comunicado dijo que ese trabajo lo hace ahora la IA, esa bandeja es la primera prueba de que no era cierto.\n\nCinco cosas que el anuncio tiene que poder responder antes de salir.",
+      "hashtags": ["IA", "Liderazgo", "Talento"]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Se comunica diciendo el motivo verdadero y mostrando qué trabajo cambió y quién lo hace ahora. Los que se quedan no juzgan el anuncio por su tono: lo comparan, el lunes siguiente, con lo que ven en su propio trabajo. Si la empresa atribuye a la IA un recorte que la IA todavía no hace, cada tarea que queda sin dueño se convierte en la prueba de que el relato no era cierto."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por la escena. La dirección ha decidido una reducción de plantilla y prepara el anuncio. Comunicación interna redacta un texto cuidado, recursos humanos revisa el lenguaje y alguien propone explicar la decisión por la IA: la empresa se está transformando, algunas tareas ya las hacen herramientas nuevas y la organización se adapta. Suena moderno, suena inevitable y parece quitarle a la decisión el peso de haber sido una elección."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante años, un ajuste se explicaba por el mercado, por los costes o por una reorganización, y el equipo lo aceptaba o no, pero no podía comprobarlo. Con la IA pasa algo distinto. El motivo que da la empresa es verificable desde dentro: cada persona que se queda sabe si la herramienta hace o no el trabajo de quien se fue, porque es ella la que se encuentra ese trabajo encima de la mesa."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí lo que importa es que la confianza no se pierde el día del anuncio. Se pierde en las semanas siguientes, cuando el relato y la operación no coinciden. Por eso un buen anuncio se prepara menos en el texto y más en la operación que ese texto describe."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Cómo se comunica un ajuste de plantilla relacionado con la IA sin romper la confianza de los que se quedan?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Separando el motivo real del contexto tecnológico, explicando qué trabajo cambia y quién lo asume, y dando el criterio con el que se decidió, para que los que se quedan puedan saber si les afecta. Antes de enviar el comunicado, conviene revisar si tiene alguno de estos síntomas, porque cada uno anticipa una pérdida de confianza:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "El anuncio menciona la IA como causa, pero nadie puede señalar qué tarea concreta hace ahora una herramienta.",
+          "El trabajo de las personas que salen no tiene un destino escrito: ni herramienta, ni equipo, ni tarea que se deja de hacer.",
+          "El texto habla de transformación y de futuro, y no dice con qué criterio se eligieron los puestos afectados.",
+          "Los mandos reciben el comunicado a la vez que sus equipos y no tienen respuestas para las preguntas del día siguiente.",
+          "La misma semana se anuncia una nueva herramienta de IA para toda la plantilla."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El primer motivo",
+        "texto": "Los que se quedan comprueban el relato con su propia carga de trabajo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en un equipo de facturación de seis personas que pasa a cuatro. El anuncio dice que la conciliación y la emisión de facturas ya las cubre un sistema con IA. Si eso es cierto, las cuatro personas lo notan: les llegan menos casos y los que les llegan son las excepciones. Si no lo es, les llega el volumen de seis repartido entre cuatro, y además tienen que revisar lo que produce una herramienta que no conocen."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En el segundo caso, el equipo no necesita una encuesta de clima para sacar una conclusión. La empresa dijo una cosa y la operación muestra otra. Lo que se rompe ahí no es el ánimo, es la credibilidad de todo lo que diga la dirección después, incluido el siguiente anuncio sobre IA."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El segundo motivo",
+        "texto": "Atribuir a la IA un recorte de costes convierte cada mejora en una amenaza"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Cuando un ajuste responde a una caída de ventas o a un objetivo de margen y se presenta como efecto de la IA, la empresa gana un relato cómodo y pierde algo más caro. En inglés ya tiene nombre, AI washing: usar la tecnología como explicación de una decisión que se habría tomado igual sin ella. El equipo suele distinguirlo, porque sabe qué herramientas se usan de verdad y cuáles solo aparecen en las presentaciones."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La consecuencia llega a la adopción. Si la IA es la razón oficial de los despidos, cada persona que descubre cómo ahorrar dos horas con una herramienta tiene un motivo para no contarlo. Las mejoras se esconden, las buenas prácticas no circulan y el programa de IA que la empresa quería escalar se queda en lo que cada uno hace en silencio. Decir que el motivo es económico cuando lo es protege, además, la adopción que viene."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tercer motivo",
+        "texto": "La pregunta de fondo es si yo soy el siguiente, y solo la contesta un criterio"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Después de un ajuste, casi nadie se pregunta si la decisión fue justa en abstracto. Se pregunta qué tienen en común los puestos que salieron con el suyo. Si el anuncio no da un criterio, cada uno construye el suyo, y el que se imagina suele ser peor que el real. Una frase tranquilizadora no lo contesta, porque nadie puede comprobarla."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que sí lo contesta es explicar la lógica. Por ejemplo: se redujeron los puestos cuyo contenido principal era registrar y conciliar datos que ahora entran por un sistema, y no se tocaron los que resuelven excepciones o tratan con clientes. Con eso, cada persona puede situarse. Y la empresa se compromete a algo verificable: si la lógica cambia, lo dirá antes de aplicarla."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Un ajuste de plantilla se anuncia en una reunión y se juzga en la bandeja de entrada de los que se quedan.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Qué preparar",
+        "texto": "Cinco cosas que el anuncio tiene que poder responder antes de salir"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ninguna de ellas es de redacción. Son decisiones que tienen que estar tomadas antes de escribir la primera línea del comunicado."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. El motivo verdadero",
+            "definicion": "Si el ajuste es económico, se dice que es económico, y la IA aparece solo donde de verdad cambió el trabajo. Importa porque mezclar los dos motivos hace sospechosa a la tecnología y resta credibilidad al resto del mensaje."
+          },
+          {
+            "termino": "2. El destino de cada tarea",
+            "definicion": "Para cada puesto que sale, qué pasa con su trabajo: lo hace una herramienta, lo asume otro equipo o se deja de hacer. Importa porque es lo primero que los que se quedan van a comprobar, y lo comprueban con su propia carga."
+          },
+          {
+            "termino": "3. El criterio de decisión",
+            "definicion": "La lógica con la que se eligieron los puestos, explicada de forma que cada persona pueda saber si le afecta. Importa porque sin criterio cada uno imagina el suyo, y la ansiedad se extiende a toda la plantilla."
+          },
+          {
+            "termino": "4. Los mandos, antes que nadie",
+            "definicion": "Los responsables de equipo reciben la decisión, el criterio y las respuestas a las preguntas probables antes del anuncio general. Importa porque la conversación que define la confianza ocurre al día siguiente, en cada equipo, y la tiene el mando."
+          },
+          {
+            "termino": "5. Lo que la empresa se compromete a hacer después",
+            "definicion": "Qué pasa con la formación, con la carga de los que se quedan y con las próximas decisiones de plantilla, y cuándo se volverá a hablar. Importa porque un compromiso con fecha se puede comprobar, y una promesa de tranquilidad no."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "El primer paso",
+        "texto": "Antes de aprobar el comunicado, pide una tabla con cada puesto afectado y una sola columna: quién o qué hace su trabajo a partir del lunes. Si alguna fila queda vacía, el anuncio todavía no está listo, aunque el texto lo esté."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Cómo se comunica un despido relacionado con la IA a los empleados que se quedan?",
+            "respuesta": "Diciendo el motivo verdadero, explicando qué pasa con el trabajo de cada puesto que sale y dando el criterio con el que se decidió. Los que se quedan juzgan el anuncio comparándolo con su propia carga de trabajo en las semanas siguientes. Si el relato y la operación coinciden, la confianza aguanta; si no, se pierde aunque el texto esté bien escrito."
+          },
+          {
+            "pregunta": "¿Conviene decir que los despidos se deben a la IA?",
+            "respuesta": "Solo si es verdad y se puede mostrar qué tareas hace ahora una herramienta. Presentar como efecto de la IA un ajuste que responde a costes o a ventas, lo que en inglés se llama AI washing, suele detectarse desde dentro, porque el equipo sabe qué herramientas se usan de verdad. Además, convierte la IA en una amenaza y hace que los empleados escondan las mejoras que consiguen con ella."
+          },
+          {
+            "pregunta": "¿Qué preguntas hacen los empleados después de un ajuste de plantilla por IA?",
+            "respuesta": "La principal es si ellos serán los siguientes, y detrás vienen quién hará el trabajo de quienes salieron y si la carga va a subir. Un comunicado que no da un criterio de decisión deja que cada persona imagine el suyo. Por eso conviene explicar la lógica con la que se eligieron los puestos y comprometerse a avisar antes de cambiarla."
+          },
+          {
+            "pregunta": "¿Qué papel tienen los mandos intermedios cuando se anuncia un ajuste por IA?",
+            "respuesta": "El más importante, porque las conversaciones que deciden la confianza ocurren al día siguiente, en cada equipo, y las tiene el mando. Tienen que conocer la decisión, el criterio y el destino de cada tarea antes del anuncio general, con respuestas preparadas para las preguntas probables. Un mando que se entera a la vez que su equipo no puede sostener el mensaje."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un ajuste de plantilla siempre cuesta confianza; lo que la dirección decide es cuánta. La diferencia la marca que lo anunciado aguante la comprobación de quienes se quedan, día a día, en su propio trabajo. Si tu empresa tuviera que anunciar mañana un ajuste vinculado a la IA, ¿podría decir, puesto por puesto, quién hará ese trabajo el lunes?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Preparemos el ajuste desde la operación, no solo desde el comunicado",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "how-to-communicate-ai-layoffs-without-losing-trust",
+    "titulo": "How to communicate AI-related layoffs",
+    "entradilla": "You state the real reason and show what work changed and who does it now. The people who stay do not judge the announcement by its tone: they check it, the following Monday, against what they see in their own work. If the company credits AI with a cut that AI is not yet doing, every task left without an owner becomes proof that the story was not true.",
+    "descripcion": "Give the real reason, show what work changed, who does it now and how the decision was made. Blaming AI for a cost cut breaks trust with those who stay.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "You state the real reason and show what work changed and who does it now. The people who stay do not judge the announcement by its tone: they check it, the following Monday, against what they see in their own work. If the company credits AI with a cut that AI is not yet doing, every task left without an owner becomes proof that the story was not true."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with the scene. Leadership has decided to reduce headcount and is preparing the announcement. Internal comms drafts a careful text, HR checks the wording, and someone suggests framing the decision around AI: the company is transforming, some tasks are now handled by new tools, and the organisation is adapting. It sounds modern, it sounds inevitable, and it seems to take away the weight of the decision having been a choice."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For years, layoffs were explained by the market, by costs or by a reorganisation, and people accepted the explanation or not, but they could not test it. AI changes that. The reason the company gives can be checked from the inside: everyone who stays knows whether the tool is really doing the work of the person who left, because they are the one who finds that work on their desk."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters is that trust is not lost on the day of the announcement. It is lost in the weeks after, when the story and the operation stop matching. A good announcement is prepared less in the wording and more in the operation the wording describes."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "How do you communicate AI-related layoffs without losing the trust of the people who stay?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "By separating the real reason from the technology backdrop, explaining what work changes and who picks it up, and sharing the criteria behind the decision so the people who stay can tell whether it affects them. Before the message goes out, check it for any of these warning signs, because each one predicts a loss of trust:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "The announcement names AI as the cause, but nobody can point to a specific task a tool now does.",
+          "The work of the people leaving has no written destination: no tool, no team, no task being dropped.",
+          "The text talks about transformation and the future, and says nothing about how the affected roles were chosen.",
+          "Managers get the message at the same time as their teams and have no answers for the next day's questions.",
+          "The same week, a new AI tool is rolled out to the whole workforce."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "First reason",
+        "texto": "The people who stay test the story against their own workload"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Take a billing team that goes from six people to four. The announcement says reconciliation and invoicing are now covered by an AI system. If that is true, the four notice it: fewer cases reach them, and the ones that do are the exceptions. If it is not, they get six people's volume split four ways, and on top of that they have to check the output of a tool they do not know."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In the second case, the team does not need an engagement survey to reach a conclusion. The company said one thing and the operation shows another. What breaks there is not morale, it is the credibility of everything leadership says next, including the next announcement about AI."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Second reason",
+        "texto": "Blaming AI for a cost cut turns every efficiency gain into a threat"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "When a cut is driven by falling sales or a margin target and presented as the effect of AI, the company gets a comfortable story and loses something more expensive. It already has a name, AI washing: using the technology to explain a decision that would have been made anyway. Teams usually see through it, because they know which tools are really in use and which only show up in slide decks."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The cost lands on adoption. If AI is the official reason for the layoffs, anyone who finds a way to save two hours with a tool has a reason to keep quiet about it. Gains get hidden, good practice stops spreading, and the AI programme the company wanted to scale shrinks to whatever people do on their own. Saying the reason is financial when it is financial also protects the adoption still to come."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Third reason",
+        "texto": "The real question is whether I'm next, and only clear criteria answer it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "After a round of layoffs, hardly anyone asks whether the decision was fair in the abstract. They ask what the roles that went have in common with theirs. If the announcement gives no criteria, everyone builds their own, and the one they imagine is usually worse than the real one. A reassuring line does not answer the question, because nobody can check it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What does answer it is explaining the logic. For example: the roles reduced were those mainly made up of entering and reconciling data that now comes in through a system, and the roles that handle exceptions or deal with clients were left alone. With that, everyone can place themselves. And the company commits to something it can be held to: if the logic changes, it will say so before acting on it."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Layoffs are announced in a meeting and judged in the inboxes of the people who stay.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What to prepare",
+        "texto": "Five things the announcement must be able to answer before it goes out"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "None of them is about wording. They are decisions that need to be made before the first line of the message is written."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. The real reason",
+            "definicion": "If the cut is financial, say it is financial, and mention AI only where it genuinely changed the work. It matters because mixing the two makes the technology look suspect and undermines the rest of the message."
+          },
+          {
+            "termino": "2. Where each task goes",
+            "definicion": "For every role that goes, what happens to its work: a tool does it, another team takes it on, or it stops being done. It matters because this is the first thing the people who stay will check, and they check it against their own workload."
+          },
+          {
+            "termino": "3. The decision criteria",
+            "definicion": "The logic used to choose the roles, explained so that each person can tell whether it applies to them. It matters because without criteria everyone invents their own, and the anxiety spreads across the whole workforce."
+          },
+          {
+            "termino": "4. Managers first",
+            "definicion": "Team leads get the decision, the criteria and answers to the likely questions before the general announcement. It matters because the conversation that decides trust happens the next day, in every team, and the manager is the one having it."
+          },
+          {
+            "termino": "5. What the company commits to next",
+            "definicion": "What happens with training, with the workload of those who stay and with future headcount decisions, and when the company will talk about it again. It matters because a commitment with a date can be checked, and a promise of calm cannot."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "The first step",
+        "texto": "Before you sign off the announcement, ask for a table with every affected role and a single column: who or what does this work from Monday. If any row is blank, the announcement is not ready, however good the text is."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "How do you communicate AI-related layoffs to the employees who stay?",
+            "respuesta": "State the real reason, explain what happens to the work of each role that goes, and share the criteria behind the decision. The people who stay judge the announcement by comparing it with their own workload over the following weeks. If the story and the operation match, trust holds; if they don't, it is lost however well the message is written."
+          },
+          {
+            "pregunta": "Should we say the layoffs are because of AI?",
+            "respuesta": "Only if it is true and you can show which tasks a tool now does. Presenting a cut driven by costs or sales as the effect of AI, often called AI washing, is usually spotted from the inside, because the team knows which tools are really in use. It also turns AI into a threat and leads employees to hide the gains they get from it."
+          },
+          {
+            "pregunta": "What do employees ask after AI-related layoffs?",
+            "respuesta": "Mainly whether they are next, followed by who will do the work of the people who left and whether their own workload will go up. An announcement with no decision criteria leaves each person to imagine their own. That is why it pays to explain the logic used to choose the roles and to commit to giving notice before that logic changes."
+          },
+          {
+            "pregunta": "What role do middle managers play when AI-related layoffs are announced?",
+            "respuesta": "The most important one, because the conversations that decide trust happen the next day, in each team, and the manager is the one having them. They need to know the decision, the criteria and where each task is going before the general announcement, with answers ready for the likely questions. A manager who finds out at the same time as their team cannot hold the message together."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Layoffs always cost some trust; what leadership decides is how much. The difference comes down to whether what was announced survives the daily check of the people who stay, in their own work. If your company had to announce an AI-related reduction tomorrow, could it say, role by role, who will be doing that work on Monday?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's prepare the change in operations, not just in the announcement",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
