@@ -70,7 +70,7 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Cuándo basta una automatización tradicional (RPA) y cuándo hace falta un agente de IA?
 - ¿Cómo se le da a un agente de IA el contexto y el conocimiento de la empresa que necesita para trabajar bien?
 - ¿Qué hacemos cuando los clientes nos escriben con IA y se disparan las reclamaciones?
-- [sin verificar] ¿Cómo protegemos a un agente de IA de que lo manipulen con instrucciones escondidas en un correo o un documento?
+- ¿Qué hacemos cuando el proveedor retira el modelo de IA sobre el que montamos un proceso?
 
 ## Operating-model reinvention
 
@@ -95,6 +95,8 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Pueden nuestros mandos escribir las evaluaciones de desempeño con ChatGPT?
 - ¿Cómo comunicamos un ajuste de plantilla relacionado con la IA sin romper la confianza de los que se quedan?
 - Los empleados ya presentan quejas internas redactadas con IA: ¿cómo las gestiona Recursos Humanos?
+- [sin verificar] ¿Qué tenemos que negociar sobre IA en el convenio colectivo?
+- [sin verificar] ¿Cómo vendemos cuando quien compra es el agente de IA del cliente?
 
 ## Value and adoption
 
@@ -128,6 +130,7 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Nos basta con la IA que ya viene en Microsoft 365 o Google Workspace, o contratamos otra para toda la plantilla?
 - Mi equipo dice que con IA va más rápido, pero no entregamos más: ¿dónde se queda la productividad?
 - ¿Para qué está usando de verdad la IA un equipo de finanzas, más allá de las demos?
+- Si la IA es una burbuja, ¿frenamos nuestra inversión o seguimos?
 
 ## Responsible scale
 
@@ -163,4 +166,8 @@ El observatorio las revisa cada domingo, una por una, y hace lo que corresponda:
 - ¿Podemos usar en la empresa modelos de IA chinos como DeepSeek?
 - ¿Qué hacemos cuando un cliente nos prohíbe por contrato usar IA en su proyecto?
 - ¿Podemos revisar lo que los empleados escriben en la IA de la empresa?
-- [sin verificar] ¿Nos compensa montar un modelo de IA en nuestros propios servidores para no sacar los datos?
+- ¿Nos compensa montar un modelo de IA en nuestros propios servidores para no sacar los datos?
+- ¿Dejamos que los empleados usen navegadores con IA como ChatGPT Atlas o Comet?
+- ¿Qué obligaciones tiene nuestra empresa con el reglamento de la ley de IA del Perú, y desde cuándo?
+- ¿Cómo detectamos candidatos falsos que se presentan a entrevistas por vídeo con deepfakes?
+- ¿Tenemos que etiquetar las imágenes, vídeos y textos hechos con IA que publica la empresa?
