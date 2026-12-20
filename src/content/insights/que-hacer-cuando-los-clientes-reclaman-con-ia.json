@@ -1,0 +1,309 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-20",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "agentic-work",
+  "formato": "field-note",
+  "es": {
+    "slug": "que-hacer-cuando-los-clientes-reclaman-con-ia",
+    "titulo": "¿Qué hacer si los clientes reclaman con IA?",
+    "entradilla": "Separar la reclamación de la carta. Cuando los clientes escriben con IA, sube el volumen y sube la extensión, pero no necesariamente el número de problemas reales. El área de reclamaciones tiene que dejar de responder textos y empezar a extraer de cada uno tres cosas: qué hecho se reclama, qué pide el cliente y qué norma o condición invoca, comprobando que exista. Y tiene que leer el aumento como un dato: parte de lo que llega ahora son quejas legítimas que antes nadie se tomaba el trabajo de escribir.",
+    "descripcion": "Separa la reclamación de la carta: extrae el hecho, lo que pide el cliente y la norma que cita, comprueba que exista y responde al fondo, no a la forma.",
+    "linkedin": {
+      "texto": "Escribir una reclamación formal antes costaba una tarde. Ahora cuesta un minuto.\n\nEl área de reclamaciones no está recibiendo más clientes enfadados. Está recibiendo los mismos problemas en un formato que cuesta el triple leer, y respondiendo a la forma en vez de al fondo.\n\nCómo reorganizar la cola para que el tono legal de la carta no decida el tiempo ni el resultado.",
+      "hashtags": [
+        "IA",
+        "AtencionAlCliente",
+        "Operaciones"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Separar la reclamación de la carta. Cuando los clientes escriben con IA, sube el volumen y sube la extensión, pero no necesariamente el número de problemas reales. El área de reclamaciones tiene que dejar de responder textos y empezar a extraer de cada uno tres cosas: qué hecho se reclama, qué pide el cliente y qué norma o condición invoca, comprobando que exista. Y tiene que leer el aumento como un dato: parte de lo que llega ahora son quejas legítimas que antes nadie se tomaba el trabajo de escribir."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante años, el esfuerzo de escribir funcionó como un filtro silencioso. Un cliente molesto con un cobro de su banco o con el rechazo de un siniestro tenía que sentarse, ordenar los hechos, buscar la cláusula y redactar algo que se entendiera. Muchos lo dejaban en una llamada al centro de atención o, directamente, no hacían nada. Las reclamaciones escritas que llegaban eran pocas, venían de clientes muy decididos y casi siempre tenían un problema concreto detrás."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ese filtro ya no existe. Hoy cualquier cliente le cuenta su caso a un asistente de IA en dos frases y recibe una carta de tres páginas, con tono jurídico, referencias a la normativa de protección al consumidor y una petición de indemnización. Para el área de reclamaciones de una aseguradora, un banco o una empresa de servicios regulados, la consecuencia es inmediata: más expedientes, más largos y con una apariencia de riesgo legal que antes solo tenían unos pocos. La pregunta para quien dirige la operación es cómo atender esa cola sin que el formato de la carta decida cuánto tiempo y cuánto dinero se le dedica a cada caso."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Qué hacemos cuando los clientes nos escriben con IA y se disparan las reclamaciones?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Se cambia la unidad de trabajo. El equipo deja de leer cartas y pasa a trabajar con fichas: cada reclamación se reduce a un hecho reclamado, una petición concreta y las normas o cláusulas que cita, y cada una de esas referencias se comprueba antes de responder. La respuesta se escribe sobre la ficha, no sobre la carta, con la misma extensión y el mismo criterio que tendría si el cliente hubiera escrito cuatro líneas. Y la dirección mira el aumento por causa, no por volumen, porque es la primera vez que ve quejas que antes se quedaban en la llamada."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que la cola ya está respondiendo a la forma y no al fondo:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "El tiempo medio por expediente sube aunque las causas de reclamación sean las mismas de siempre.",
+          "Cada vez más casos se derivan a asesoría jurídica solo porque la carta cita leyes o amenaza con acudir al regulador.",
+          "Las respuestas de la empresa se alargan para contestar párrafo por párrafo a una carta que el cliente no escribió.",
+          "Se conceden compensaciones a quien escribió con más tono legal, y no a quien tenía más razón."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El volumen",
+        "texto": "La IA bajó el costo de reclamar, y con él entran quejas que antes se perdían"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por lo que el aumento significa. La reacción habitual es pensar que los clientes se han vuelto más conflictivos o que alguien está abusando del sistema. Puede pasar en algún caso, pero el mecanismo principal es más sencillo: cuando reclamar por escrito deja de costar una tarde, reclaman por escrito personas que antes no lo hacían. Eso incluye quejas débiles, y también quejas fundadas de clientes que antes se rendían."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en el comité que revisa cada mes las reclamaciones de una aseguradora. Si solo mira el número total, ve una curva que sube y concluye que tiene un problema de reputación. Si lo mira por causa, puede descubrir que el aumento se concentra en dos o tres motivos concretos, como los plazos de pago de un tipo de siniestro o una cláusula de exclusión que nadie entiende al contratar."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La forma",
+        "texto": "Una carta con tono jurídico no es una reclamación más grave"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El segundo efecto es más caro que el primero. Un asistente de IA redacta con seguridad, ordena por apartados y cita normas con precisión aparente. A veces las cita bien. Otras veces mezcla regulaciones de otro país, atribuye a una ley artículos que no tiene o invoca derechos que no aplican a ese producto. Todo eso llega con el mismo tono firme, y el gestor que lo lee no tiene forma rápida de distinguir una cosa de la otra."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La reacción natural es protegerse: contestar cada párrafo, escalar a jurídico cualquier carta que mencione al regulador y, cuando hay dudas, compensar para cerrar. Así la empresa termina asignando sus recursos según la calidad de redacción del cliente, que ahora depende de una herramienta gratuita. Aquí lo que importa es que el riesgo real de una reclamación lo determinan el hecho y el contrato, no la carta. Un cobro duplicado es un cobro duplicado aunque el cliente lo explique en una línea, y una petición sin base no gana fundamento por venir bien escrita."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El riesgo de una reclamación lo deciden el hecho y el contrato. Si lo decide la carta, la empresa está repartiendo su presupuesto según quién redacta mejor.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La operación",
+        "texto": "La cola se reorganiza alrededor de la ficha, no del texto que manda el cliente"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La solución no pasa por pedirle al cliente que escriba de otra manera, ni por detectar si usó IA. Eso último no se puede hacer con fiabilidad y, además, no importa: un cliente tiene todo el derecho a pedir ayuda para redactar. Lo que cambia es lo que hace el equipo con lo que recibe. La extracción de la ficha puede apoyarse también en un modelo de IA, siempre que una persona la valide antes de responder, porque es ahí donde se decide qué se reclama de verdad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las referencias normativas merecen un paso propio. Un equipo de reclamaciones de una empresa regulada conoce las cinco o seis normas que aparecen casi siempre. Una lista corta, mantenida por jurídico, con esas normas y lo que realmente dicen sobre cada producto, permite que el gestor compruebe en minutos si lo citado existe y si aplica."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El método",
+        "texto": "Cuatro pasos para que la cola no dependa de cómo escribe el cliente"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Reducir cada carta a una ficha",
+            "definicion": "Hecho reclamado, petición concreta, fecha y producto, y las normas o cláusulas que el cliente cita. Todo lo demás es forma y no entra en la decisión."
+          },
+          {
+            "termino": "2. Comprobar cada referencia",
+            "definicion": "Contrastar lo citado con una lista corta que mantiene jurídico: si la norma existe y si aplica a ese producto. Solo se escala lo que no está en la lista o lo que sí aplica y es grave."
+          },
+          {
+            "termino": "3. Responder al fondo, con extensión propia",
+            "definicion": "La respuesta contesta el hecho y la petición, explica la decisión y, si alguna referencia no aplica, lo dice con respeto y en una frase. No se contesta párrafo por párrafo."
+          },
+          {
+            "termino": "4. Leer el aumento por causa",
+            "definicion": "Cada mes, el comité revisa qué causas crecen y no solo cuántas reclamaciones llegan. Las que suben son problemas del producto o del proceso que antes no se veían."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por tomar las últimas cincuenta reclamaciones escritas, reducirlas a ficha y compararlas con lo que se decidió en cada una. En pocas horas se ve si las compensaciones siguieron al hecho o al tono, cuántas derivaciones a jurídico eran innecesarias y qué normas se citan mal una y otra vez."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Por qué aumentan las reclamaciones cuando los clientes usan IA?",
+            "respuesta": "Porque escribir una reclamación formal deja de costar esfuerzo. Antes, muchos clientes molestos se quedaban en una llamada o no hacían nada; ahora un asistente de IA les redacta una carta completa en un minuto. Parte del aumento son quejas débiles, pero otra parte son quejas fundadas que antes nunca llegaban por escrito, y conviene analizarlas por causa."
+          },
+          {
+            "pregunta": "¿Hay que tratar diferente una reclamación escrita con ChatGPT?",
+            "respuesta": "No en el fondo. Una reclamación escrita con IA se resuelve con el mismo criterio que cualquier otra: qué hecho se reclama, qué pide el cliente y qué dice el contrato. Lo que sí cambia es que conviene reducir la carta a una ficha antes de responder y comprobar cada norma citada, porque los asistentes a veces citan leyes que no existen o que no aplican a ese producto."
+          },
+          {
+            "pregunta": "¿Se puede detectar si un cliente usó IA para escribir su reclamación?",
+            "respuesta": "No de forma fiable, y tampoco hace falta. Un cliente tiene derecho a pedir ayuda para redactar, igual que antes podía pedírsela a un familiar o a un abogado. Lo que la empresa debe controlar es que el tono o la extensión de la carta no decidan el resultado, y eso se consigue trabajando sobre el hecho y la petición, no sobre el texto."
+          },
+          {
+            "pregunta": "¿Qué hacemos si la carta del cliente cita leyes que no aplican?",
+            "respuesta": "Se comprueba cada referencia contra una lista corta que mantiene el área jurídica y, en la respuesta, se indica con respeto y en una frase qué norma no aplica y por qué. Después se responde al hecho de fondo, que es lo que el cliente necesita resolver. Solo se escala a jurídico lo que no está en la lista o lo que sí aplica y tiene consecuencias graves."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los clientes van a seguir escribiendo con IA, y cada año lo harán mejor. Una empresa que responde a la forma verá crecer el costo de su área de reclamaciones sin saber por qué, y repartirá compensaciones según quién redacta mejor. Una que responde al fondo tendrá, por primera vez, una lectura bastante completa de lo que molesta a sus clientes. ¿Sabe hoy su organización si sus compensaciones siguen al hecho o al tono de la carta?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos cómo atiende su operación las reclamaciones",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "what-to-do-when-customers-complain-using-ai",
+    "titulo": "What to do when customers write complaints with AI",
+    "entradilla": "Separate the complaint from the letter. When customers write with AI, volume goes up and length goes up, but the number of real problems does not necessarily follow. The complaints team has to stop answering texts and start pulling three things out of each one: what event is being complained about, what the customer is asking for, and which rule or policy term they cite, checking that it actually exists. And leadership should read the increase as data: some of what arrives now are legitimate complaints that nobody used to bother writing down.",
+    "descripcion": "Separate the complaint from the letter: extract the event, the ask and the rules cited, check they exist, and answer the substance rather than the tone.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Separate the complaint from the letter. When customers write with AI, volume goes up and length goes up, but the number of real problems does not necessarily follow. The complaints team has to stop answering texts and start pulling three things out of each one: what event is being complained about, what the customer is asking for, and which rule or policy term they cite, checking that it actually exists. And leadership should read the increase as data: some of what arrives now are legitimate complaints that nobody used to bother writing down."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For years, the effort of writing acted as a quiet filter. A customer annoyed by a bank charge or a rejected insurance claim had to sit down, put the facts in order, find the relevant clause and write something coherent. Plenty of them settled for a phone call, or let it go. The written complaints that did arrive were few, came from very determined customers and almost always had a concrete problem behind them."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That filter is gone. Any customer can now describe their case to an AI assistant in two sentences and get back a three-page letter with a legal tone, references to consumer protection rules and a demand for compensation. For the complaints function of an insurer, a bank or a regulated service business, the effect is immediate: more cases, longer cases, and an air of legal risk that used to attach to only a handful. The question for whoever runs the operation is how to work that queue without letting the format of the letter decide how much time and money each case gets."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "What do we do when customers write to us with AI and complaints shoot up?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Change the unit of work. The team stops reading letters and starts working from case summaries: each complaint is reduced to the event complained about, a specific ask, and the rules or policy terms it cites, and every one of those references is checked before anyone replies. The reply is written against the summary, not the letter, at the length and with the judgement it would have had if the customer had written four lines. And leadership tracks the increase by cause rather than by volume, because for the first time it is seeing complaints that used to stop at the phone call."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs the queue is already responding to form rather than substance:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Average handling time per case climbs even though the causes of complaint are the usual ones.",
+          "More and more cases go to legal simply because the letter cites legislation or threatens to go to the regulator.",
+          "The company's replies get longer as staff answer paragraph by paragraph a letter the customer did not write.",
+          "Compensation goes to whoever wrote in the most legal tone, not to whoever had the strongest case."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Volume",
+        "texto": "AI cut the cost of complaining, and complaints that used to vanish now get through"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with what the increase means. The usual reaction is to assume customers have become more combative or that someone is gaming the system. That may be true in some cases, but the main mechanism is simpler: once writing a formal complaint no longer takes an afternoon, people who never used to write one start doing so. That includes weak complaints, and it also includes well-founded ones from customers who used to give up."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture the committee that reviews an insurer's complaints every month. If it only looks at the total, it sees a rising line and concludes it has a reputation problem. If it looks by cause, it may find the increase concentrated in two or three specific issues, such as payment times on one type of claim or an exclusion clause nobody understands when they buy the policy."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Form",
+        "texto": "A letter that sounds like a lawyer wrote it is not a more serious complaint"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The second effect costs more than the first. An AI assistant writes with confidence, organises everything under headings and cites rules with apparent precision. Sometimes it cites them correctly. Other times it mixes in another country's regulations, attributes sections to a law that does not contain them, or invokes rights that do not apply to that product. All of it arrives in the same firm tone, and the handler reading it has no quick way to tell one from the other."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The natural reaction is to play safe: answer every paragraph, escalate to legal any letter that mentions the regulator and, when in doubt, pay out to close the case. The company ends up allocating its resources according to how well the customer writes, which now depends on a free tool. What matters is that the real risk in a complaint is set by the event and the contract, not by the letter. A duplicate charge is a duplicate charge even if the customer explains it in one line, and a baseless demand does not gain merit by being well written."
+      },
+      {
+        "tipo": "cita",
+        "texto": "The risk in a complaint is set by the facts and the contract. If the letter sets it, the company is handing out its budget according to who writes best.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The operation",
+        "texto": "The queue is rebuilt around the case summary, not the text the customer sends"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The fix is not to ask customers to write differently, nor to detect whether they used AI. The second cannot be done reliably and, in any case, it does not matter: customers are entitled to get help with their writing. What changes is what the team does with what it receives. Drafting the summary can itself be supported by an AI model, as long as a person checks it before anyone replies, because that is the point where the real complaint gets decided."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Regulatory references deserve a step of their own. The complaints team at a regulated business knows the five or six rules that come up almost every time. A short list, kept up to date by legal, setting out those rules and what they actually say about each product, lets a handler check in minutes whether what was cited exists and applies."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The method",
+        "texto": "Four steps so the queue does not depend on how the customer writes"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Reduce every letter to a summary",
+            "definicion": "Event complained about, specific ask, date and product, and the rules or policy terms the customer cites. Everything else is form and plays no part in the decision."
+          },
+          {
+            "termino": "2. Check every reference",
+            "definicion": "Compare what was cited against a short list maintained by legal: does the rule exist, and does it apply to this product. Escalate only what is not on the list, or what applies and is serious."
+          },
+          {
+            "termino": "3. Answer the substance, at your own length",
+            "definicion": "The reply addresses the event and the ask, explains the decision and, if a reference does not apply, says so respectfully in one sentence. It does not answer paragraph by paragraph."
+          },
+          {
+            "termino": "4. Read the increase by cause",
+            "definicion": "Each month the committee looks at which causes are growing, not just how many complaints arrive. The ones rising are product or process problems that used to be invisible."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start by taking the last fifty written complaints, reducing each to a summary and comparing it with what was decided. In a few hours you can see whether compensation followed the facts or the tone, how many referrals to legal were unnecessary, and which rules get miscited again and again."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Why do complaints go up when customers use AI?",
+            "respuesta": "Because writing a formal complaint no longer takes effort. Many unhappy customers used to stop at a phone call or do nothing; now an AI assistant drafts a full letter for them in a minute. Some of the increase is weak complaints, but some is well-founded complaints that never used to arrive in writing, so it is worth analysing them by cause."
+          },
+          {
+            "pregunta": "Should a complaint written with ChatGPT be handled differently?",
+            "respuesta": "Not on the substance. A complaint written with AI is decided on the same basis as any other: what happened, what the customer wants and what the contract says. What does change is that it pays to reduce the letter to a summary before replying and to check every rule it cites, because assistants sometimes cite laws that do not exist or do not apply to that product."
+          },
+          {
+            "pregunta": "Can we tell whether a customer used AI to write their complaint?",
+            "respuesta": "Not reliably, and there is no need to. Customers are entitled to help with their writing, just as they could always ask a relative or a lawyer. What the company needs to control is that the tone or length of the letter does not decide the outcome, and the way to do that is to work from the facts and the ask rather than the text."
+          },
+          {
+            "pregunta": "What do we do if a customer's letter cites laws that do not apply?",
+            "respuesta": "Check each reference against a short list maintained by legal and, in the reply, state respectfully and in one sentence which rule does not apply and why. Then answer the underlying issue, which is what the customer actually needs resolved. Escalate to legal only what is not on the list, or what does apply and has serious consequences."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Customers will keep writing with AI, and they will get better at it every year. A company that answers the form will watch the cost of its complaints function grow without knowing why, and will hand out compensation according to who writes best. One that answers the substance will have, for the first time, a fairly complete picture of what annoys its customers. Does your organisation know today whether its compensation follows the facts or the tone of the letter?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's look at how your operation handles complaints",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
