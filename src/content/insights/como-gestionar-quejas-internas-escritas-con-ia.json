@@ -1,0 +1,309 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-21",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "operating-model",
+  "formato": "field-note",
+  "es": {
+    "slug": "como-gestionar-quejas-internas-escritas-con-ia",
+    "titulo": "¿Cómo gestiona RR. HH. las quejas escritas con IA?",
+    "entradilla": "Investigando los hechos que alega la queja, no el documento que la acompaña. Una queja escrita con IA llega más larga y con tono jurídico, pero eso no dice nada sobre su gravedad ni sobre su sinceridad. Recursos Humanos tiene que reducirla a hechos, personas implicadas y peticiones, hablar con el empleado antes de responder por escrito y cuidar qué datos pasaron por la herramienta.",
+    "descripcion": "Reduciendo cada queja a hechos, personas y petición, hablando con el empleado antes de responder y cuidando qué datos pasaron por la herramienta de IA.",
+    "linkedin": {
+      "texto": "Antes, poner una queja contra un jefe por escrito costaba semanas de dudas. Ahora cuesta diez minutos con un asistente de IA.\n\nEl texto llega impecable, con tono de abogado y citas a la normativa. Y Recursos Humanos tiende a reaccionar a eso: o lo trata como una amenaza legal, o sospecha que no es sincero.\n\nLas dos reacciones se equivocan por la misma razón.",
+      "hashtags": [
+        "IA",
+        "RecursosHumanos",
+        "Liderazgo"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Investigando los hechos que alega la queja, no el documento que la acompaña. Una queja escrita con IA llega más larga y con tono jurídico, pero eso no dice nada sobre su gravedad ni sobre su sinceridad. Recursos Humanos tiene que reducirla a hechos, personas implicadas y peticiones, hablar con el empleado antes de responder por escrito y cuidar qué datos pasaron por la herramienta."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante mucho tiempo, una queja interna por escrito era un paso que pocos daban. Un analista que sentía que su jefa lo dejaba fuera de los proyectos importantes, o una persona de operaciones que no entendía por qué su turno cambiaba cada semana, solía comentarlo con un compañero, quizá en la evaluación anual, y poco más. Escribirlo exigía ordenar los hechos, elegir las palabras y asumir que el documento quedaría en un expediente. Ese esfuerzo frenaba muchas quejas, también algunas que merecían llegar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hoy ese freno es mucho más débil. Un empleado le cuenta su situación a un asistente de IA y recibe un escrito de cuatro páginas con cronología, referencias al reglamento interno, menciones a la normativa laboral y una lista de peticiones. Para el área de personas de una empresa mediana, el efecto se nota pronto: más quejas, más largas y con una apariencia de riesgo legal que antes tenían muy pocas. La pregunta para quien dirige Recursos Humanos es cómo atenderlas sin que la forma del documento decida cuánta atención recibe cada una, ni en qué sentido se resuelve."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Cómo gestiona Recursos Humanos las quejas internas redactadas con IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con el mismo criterio de siempre, aplicado a una unidad de trabajo distinta. El equipo deja de responder documentos y pasa a trabajar con una ficha por queja: qué hechos concretos se alegan, con fechas; quiénes están implicados; qué pide el empleado; y qué normas o políticas cita, comprobando que existan y que apliquen. Antes de contestar por escrito, alguien de Recursos Humanos se sienta con la persona y le pide que cuente el caso con sus palabras. Y la dirección mira las quejas por causa y por área, porque es la primera vez que ve problemas que antes se quedaban en el pasillo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las señales de que el área ya está reaccionando a la forma y no al fondo:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Cada queja que menciona la ley laboral se deriva al abogado externo, aunque describa un desacuerdo de horarios.",
+          "Las respuestas de la empresa se alargan para rebatir punto por punto un texto que el empleado no escribió solo.",
+          "Algún responsable comenta, a veces en voz alta, que «esto lo escribió ChatGPT» como si eso restara valor a lo que se cuenta.",
+          "Los mandos empiezan a evitar las conversaciones difíciles por miedo a que cualquier frase termine citada en un escrito."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La forma",
+        "texto": "El documento ya no dice nada sobre la gravedad ni sobre la sinceridad de la queja"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Empecemos por las dos lecturas equivocadas, porque aparecen a la vez. La primera trata el escrito como una amenaza: si suena a abogado, se responde como a un abogado, con distancia y con asesoría externa. La segunda lo trata como algo poco auténtico: si lo escribió una máquina, quizá el empleado está exagerando o alguien lo está empujando. Las dos cometen el mismo error. Le atribuyen al texto una información que ya no contiene."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un asistente de IA redacta con el mismo tono firme una queja por acoso y una queja porque la oficina está fría. Ordena por apartados, cita normas con aparente precisión y propone peticiones que el empleado quizá ni había pensado. A veces acierta con la norma. Otras veces mezcla legislación de otro país o atribuye a un reglamento obligaciones que no tiene. Lo que determina la gravedad de una queja interna son los hechos que describe, y esos hechos son los mismos si el empleado los cuenta en cuatro líneas o en cuatro páginas."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La relación",
+        "texto": "Una queja interna se resuelve con la persona, porque al día siguiente sigue en su puesto"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aquí está la diferencia con una reclamación de un cliente. El cliente que reclama puede irse a la competencia; el empleado que se queja vuelve el lunes a la misma mesa, con el mismo jefe y los mismos compañeros. Una respuesta escrita, larga y defensiva, puede cerrar el expediente y a la vez dejar roto un equipo. Por eso el paso más útil es también el más sencillo: una conversación en la que la persona explique qué pasó, qué le preocupa de verdad y qué espera que cambie."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una queja de seis peticiones redactada por un asistente: cambio de jefe, compensación económica, disculpa formal, revisión de la evaluación, teletrabajo y formación. En la conversación suele aparecer que lo que la persona quiere es una o dos de ellas, y que las demás las añadió la herramienta porque son las que suelen ir en un escrito así. Responder a las seis por escrito alarga el conflicto. Resolver bien las dos que importan lo cierra."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La gravedad de una queja está en los hechos que alega. Si la decide el tono del documento, la empresa reparte su atención según quién redacta mejor.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Los datos",
+        "texto": "Si la queja se escribió con IA, los datos de los compañeros ya pasaron por una herramienta externa"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay un tercer efecto que casi nadie mira. Para escribir su queja, el empleado probablemente pegó en un asistente público nombres de compañeros, correos internos, detalles de salud o conversaciones privadas. Lo hizo de buena fe, buscando ayuda, y no tiene sentido sancionar una queja por la herramienta con la que se escribió. Pero la empresa sí tiene que enterarse de que eso ocurre y decidir qué hace al respecto."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La respuesta razonable es de política y no de expediente. Si la empresa ofrece una herramienta de IA con datos protegidos, conviene decir que también sirve para preparar una queja. Si no la ofrece, la guía de uso de IA debería explicar, con ejemplos concretos, qué datos de terceros no se pegan en herramientas públicas."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El método",
+        "texto": "Cuatro pasos para que la queja se resuelva por los hechos y no por el texto"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Reducir cada queja a una ficha",
+            "definicion": "Hechos concretos con fecha, personas implicadas, peticiones y normas citadas. La ficha la valida una persona de Recursos Humanos, aunque la primera versión la prepare un modelo de IA."
+          },
+          {
+            "termino": "2. Hablar antes de escribir",
+            "definicion": "Una conversación con el empleado para que cuente el caso con sus palabras y diga qué peticiones le importan. Se deja constancia de lo hablado y se le comparte el resumen."
+          },
+          {
+            "termino": "3. Comprobar lo que se cita",
+            "definicion": "Contrastar las normas y políticas mencionadas con una lista corta que mantiene el área legal. Solo se escala a asesoría externa lo que aplica y es grave, como acoso, discriminación o represalias."
+          },
+          {
+            "termino": "4. Leer el aumento por causa y por área",
+            "definicion": "Cada trimestre, revisar qué motivos crecen y en qué equipos. Una concentración de quejas en un área suele hablar de un mando o de un proceso, no de una plantilla más conflictiva."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por tomar las quejas escritas de los últimos seis meses, reducirlas a ficha y compararlas con cómo se resolvió cada una. En una tarde se ve si las derivaciones a asesoría externa siguieron a la gravedad de los hechos o al tono del escrito, y qué causas se repiten en qué equipos."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Hay que tratar diferente una queja interna escrita con ChatGPT?",
+            "respuesta": "No en el fondo. Una queja interna escrita con IA se investiga con el mismo criterio que cualquier otra: qué hechos alega, quiénes están implicados y qué pide el empleado. Lo que sí conviene es reducir el escrito a una ficha antes de responder, comprobar las normas que cita y hablar con la persona, porque el texto suele incluir peticiones y referencias que añadió la herramienta."
+          },
+          {
+            "pregunta": "¿Puede la empresa rechazar una queja porque la escribió una IA?",
+            "respuesta": "No tiene sentido hacerlo. Un empleado tiene derecho a pedir ayuda para redactar, igual que antes podía pedírsela a un familiar, a un representante o a un abogado. Detectar si un texto lo escribió una IA no es fiable, y rechazar una queja por su forma deja sin investigar hechos que pueden ser graves y expone a la empresa a un problema mayor."
+          },
+          {
+            "pregunta": "¿Por qué aumentan las quejas internas cuando la plantilla usa IA?",
+            "respuesta": "Porque escribir una queja formal deja de costar esfuerzo y de dar miedo. Muchas personas que antes se quedaban en un comentario de pasillo ahora presentan un escrito completo en pocos minutos. Parte del aumento son quejas menores, pero otra parte son problemas reales que antes nunca llegaban a Recursos Humanos, por eso conviene analizarlas por causa y por área."
+          },
+          {
+            "pregunta": "¿Qué hacemos si el empleado puso datos de compañeros en una IA pública para escribir su queja?",
+            "respuesta": "No se sanciona la queja, porque el empleado buscaba ayuda de buena fe. Se investiga el fondo con normalidad y, por separado, se revisa la política de uso de IA: qué herramienta con datos protegidos ofrece la empresa y qué información de terceros no debe pegarse en herramientas públicas. Ese ajuste evita que vuelva a pasar sin castigar a quien se queja."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La plantilla va a seguir escribiendo sus quejas con IA, y cada vez lo hará mejor. Un área de personas que responde al documento verá crecer su carga y su gasto en asesoría sin entender por qué, y tensará relaciones que se podían arreglar con una conversación. Una que responde a los hechos tendrá, por primera vez, una lectura bastante fiel de lo que pasa dentro de sus equipos. ¿Sabe hoy su organización si sus quejas se resuelven por lo que cuentan o por cómo están escritas?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos cómo gestiona su organización las quejas internas",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "how-hr-should-handle-grievances-written-with-ai",
+    "titulo": "How should HR handle grievances written with AI?",
+    "entradilla": "By investigating the facts the grievance alleges, not the document it comes in. A grievance written with AI arrives longer and in a legal register, but that says nothing about how serious or how sincere it is. HR needs to reduce it to events, people involved and demands, talk to the employee before replying in writing, and look at what data went through the tool.",
+    "descripcion": "Reduce each grievance to events, people and asks, talk to the employee before replying, and look at what data went through the AI tool on the way in.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "By investigating the facts the grievance alleges, not the document it comes in. A grievance written with AI arrives longer and in a legal register, but that says nothing about how serious or how sincere it is. HR needs to reduce it to events, people involved and demands, talk to the employee before replying in writing, and look at what data went through the tool."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For a long time, a written internal complaint was a step few people took. An analyst who felt their manager kept them off the important projects, or someone in operations who could not work out why their shift changed every week, would usually mention it to a colleague, maybe raise it at the annual review, and leave it there. Writing it down meant putting the facts in order, choosing the words and accepting that the document would sit in a file. That effort held back a lot of complaints, including some that deserved to be heard."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That brake is much weaker now. An employee describes their situation to an AI assistant and gets back four pages with a timeline, references to the staff handbook, mentions of employment law and a list of demands. For the people team at a mid-sized company the effect shows up quickly: more grievances, longer ones, and an air of legal risk that used to attach to very few. The question for whoever runs HR is how to deal with them without letting the format of the document decide how much attention each one gets, or which way it goes."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "How should HR handle internal grievances written with AI?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "With the same judgement as always, applied to a different unit of work. The team stops answering documents and works from one summary per grievance: which specific events are alleged, with dates; who is involved; what the employee is asking for; and which rules or policies are cited, checking that they exist and apply. Before anything goes back in writing, someone from HR sits down with the person and asks them to tell the story in their own words. And leadership looks at grievances by cause and by team, because for the first time it is seeing problems that used to stay in the corridor."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Signs the team is already reacting to form rather than substance:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Every grievance that mentions employment law goes to outside counsel, even when it describes a disagreement about rotas.",
+          "The company's replies get longer as staff rebut point by point a text the employee did not write alone.",
+          "Someone senior remarks, sometimes out loud, that \"ChatGPT wrote this\", as if that made the account worth less.",
+          "Managers start avoiding difficult conversations for fear that any sentence will end up quoted in a written complaint."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Form",
+        "texto": "The document no longer tells you how serious or how sincere the grievance is"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Start with the two wrong readings, because they tend to show up together. The first treats the document as a threat: if it sounds like a lawyer, you answer it like a lawyer, at arm's length and through outside counsel. The second treats it as inauthentic: if a machine wrote it, perhaps the employee is exaggerating or someone is pushing them. Both make the same mistake. They read information into the text that it no longer carries."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "An AI assistant writes a harassment complaint and a complaint about the office being cold in the same firm tone. It sorts everything under headings, cites rules with apparent precision and suggests demands the employee may never have thought of. Sometimes it gets the rule right. Other times it mixes in another country's legislation or credits a policy with obligations it does not contain. What makes an internal grievance serious is the events it describes, and those events are the same whether the employee tells them in four lines or four pages."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The relationship",
+        "texto": "A grievance gets resolved with the person, because they are back at their desk the next day"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "This is where it differs from a customer complaint. A customer who complains can take their business elsewhere; an employee who raises a grievance is back on Monday at the same desk, with the same manager and the same colleagues. A long, defensive written reply can close the case and break a team in the process. That is why the most useful step is also the simplest: a conversation in which the person explains what happened, what is really bothering them and what they hope will change."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a grievance with six demands drafted by an assistant: a new manager, financial compensation, a formal apology, a review of the appraisal, remote working and training. In conversation it often turns out that the person really wants one or two of them, and the tool added the rest because they are what usually goes into a document like that. Answering all six in writing drags the dispute out. Resolving the two that matter properly ends it."
+      },
+      {
+        "tipo": "cita",
+        "texto": "How serious a grievance is depends on the facts it alleges. If the tone of the document decides, the company is handing out its attention according to who writes best.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Data",
+        "texto": "If the grievance was written with AI, colleagues' data has already been through an outside tool"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "There is a third effect almost nobody looks at. To write the grievance, the employee probably pasted colleagues' names, internal emails, health details or private conversations into a public assistant. They did it in good faith, looking for help, and there is no point penalising a grievance for the tool used to write it. But the company does need to know this is happening and decide what to do about it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The sensible response belongs in policy, not in the case file. If the company provides an AI tool with protected data, say that it can also be used to prepare a grievance. If it does not, the AI use guidance should explain, with concrete examples, which third-party information does not go into public tools."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The method",
+        "texto": "Four steps so grievances are settled on the facts, not the text"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Reduce each grievance to a summary",
+            "definicion": "Specific events with dates, people involved, demands and rules cited. Someone in HR signs off the summary, even if an AI model prepares the first draft."
+          },
+          {
+            "termino": "2. Talk before you write",
+            "definicion": "A conversation with the employee so they can tell the story in their own words and say which demands matter to them. Keep a record of what was discussed and share the summary with them."
+          },
+          {
+            "termino": "3. Check what is cited",
+            "definicion": "Compare the rules and policies mentioned against a short list kept by legal. Only what applies and is serious, such as harassment, discrimination or retaliation, goes to outside counsel."
+          },
+          {
+            "termino": "4. Read the increase by cause and by team",
+            "definicion": "Every quarter, look at which causes are growing and in which teams. A cluster of grievances in one area usually points to a manager or a process, not to a more combative workforce."
+          }
+        ]
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start by taking the written grievances from the last six months, reducing each to a summary and comparing it with how it was resolved. In an afternoon you can see whether referrals to outside counsel followed the seriousness of the facts or the tone of the document, and which causes keep coming up in which teams."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Should a grievance written with ChatGPT be handled differently?",
+            "respuesta": "Not on the substance. An internal grievance written with AI is investigated on the same basis as any other: what events are alleged, who is involved and what the employee wants. What does help is reducing the document to a summary before replying, checking the rules it cites and talking to the person, because the text often includes demands and references the tool added."
+          },
+          {
+            "pregunta": "Can a company reject a grievance because AI wrote it?",
+            "respuesta": "There is no good reason to. Employees are entitled to help with their writing, just as they could always ask a relative, a representative or a lawyer. Detecting whether AI wrote a text is unreliable, and rejecting a grievance on its form leaves potentially serious facts uninvestigated and exposes the company to a bigger problem."
+          },
+          {
+            "pregunta": "Why do internal grievances go up when staff use AI?",
+            "respuesta": "Because writing a formal complaint stops being hard and stops being intimidating. Many people who used to stop at a remark in the corridor now submit a full document in a few minutes. Some of the increase is minor grievances, but some is real problems that never used to reach HR, so it is worth analysing them by cause and by team."
+          },
+          {
+            "pregunta": "What if the employee put colleagues' data into a public AI tool to write the grievance?",
+            "respuesta": "Do not penalise the grievance, because the employee was looking for help in good faith. Investigate the substance as normal and, separately, review the AI use policy: which tool with protected data the company provides and which third-party information should not go into public tools. That fixes the problem going forward without punishing the person who complained."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Staff will keep writing their grievances with AI, and they will get better at it. A people team that answers the document will watch its workload and its legal spend grow without understanding why, and will strain relationships that a conversation could have fixed. One that answers the facts will have, for the first time, a fairly faithful picture of what is going on inside its teams. Does your organisation know today whether its grievances are settled on what they say or on how they are written?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's look at how your organisation handles grievances",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
