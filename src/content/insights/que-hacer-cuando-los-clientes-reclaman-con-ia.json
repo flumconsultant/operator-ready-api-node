@@ -7,10 +7,10 @@
   "es": {
     "slug": "que-hacer-cuando-los-clientes-reclaman-con-ia",
     "titulo": "¿Qué hacer si los clientes reclaman con IA?",
-    "entradilla": "Separar la reclamación de la carta. Cuando los clientes escriben con IA, sube el volumen y sube la extensión, pero no necesariamente el número de problemas reales. El área de reclamaciones tiene que dejar de responder textos y empezar a extraer de cada uno tres cosas: qué hecho se reclama, qué pide el cliente y qué norma o condición invoca, comprobando que exista. Y tiene que leer el aumento como un dato: parte de lo que llega ahora son quejas legítimas que antes nadie se tomaba el trabajo de escribir.",
+    "entradilla": "Separar la reclamación de la carta. Cuando los clientes escriben con IA, sube el volumen y sube la extensión, pero no necesariamente el número de problemas reales. El área de reclamos tiene que dejar de responder textos y empezar a extraer de cada uno tres cosas: qué hecho se reclama, qué pide el cliente y qué norma o condición invoca, comprobando que exista. Y tiene que leer el aumento como un dato: parte de lo que llega ahora son quejas legítimas que antes nadie se tomaba el trabajo de escribir.",
     "descripcion": "Separa la reclamación de la carta: extrae el hecho, lo que pide el cliente y la norma que cita, comprueba que exista y responde al fondo, no a la forma.",
     "linkedin": {
-      "texto": "Escribir una reclamación formal antes costaba una tarde. Ahora cuesta un minuto.\n\nEl área de reclamaciones no está recibiendo más clientes enfadados. Está recibiendo los mismos problemas en un formato que cuesta el triple leer, y respondiendo a la forma en vez de al fondo.\n\nCómo reorganizar la cola para que el tono legal de la carta no decida el tiempo ni el resultado.",
+      "texto": "Escribir una reclamación formal antes costaba una tarde. Ahora cuesta un minuto.\n\nEl área de reclamos no está recibiendo más clientes enfadados. Está recibiendo los mismos problemas en un formato que cuesta el triple leer, y respondiendo a la forma en vez de al fondo.\n\nCómo reorganizar la cola para que el tono legal de la carta no decida el tiempo ni el resultado.",
       "hashtags": [
         "IA",
         "AtencionAlCliente",
@@ -20,20 +20,20 @@
     "bloques": [
       {
         "tipo": "entradilla",
-        "texto": "Separar la reclamación de la carta. Cuando los clientes escriben con IA, sube el volumen y sube la extensión, pero no necesariamente el número de problemas reales. El área de reclamaciones tiene que dejar de responder textos y empezar a extraer de cada uno tres cosas: qué hecho se reclama, qué pide el cliente y qué norma o condición invoca, comprobando que exista. Y tiene que leer el aumento como un dato: parte de lo que llega ahora son quejas legítimas que antes nadie se tomaba el trabajo de escribir."
+        "texto": "Separar la reclamación de la carta. Cuando los clientes escriben con IA, sube el volumen y sube la extensión, pero no necesariamente el número de problemas reales. El área de reclamos tiene que dejar de responder textos y empezar a extraer de cada uno tres cosas: qué hecho se reclama, qué pide el cliente y qué norma o condición invoca, comprobando que exista. Y tiene que leer el aumento como un dato: parte de lo que llega ahora son quejas legítimas que antes nadie se tomaba el trabajo de escribir."
       },
       {
         "tipo": "parrafo",
-        "texto": "Durante años, el esfuerzo de escribir funcionó como un filtro silencioso. Un cliente molesto con un cobro de su banco o con el rechazo de un siniestro tenía que sentarse, ordenar los hechos, buscar la cláusula y redactar algo que se entendiera. Muchos lo dejaban en una llamada al centro de atención o, directamente, no hacían nada. Las reclamaciones escritas que llegaban eran pocas, venían de clientes muy decididos y casi siempre tenían un problema concreto detrás."
+        "texto": "Durante años, el esfuerzo de escribir funcionó como un filtro silencioso. Un cliente molesto con un cobro de su banco o con el rechazo de un siniestro tenía que sentarse, ordenar los hechos, buscar la cláusula y redactar algo que se entendiera. Muchos lo dejaban en una llamada al centro de atención o, directamente, no hacían nada. Los reclamos escritos que llegaban eran pocos, venían de clientes muy decididos y casi siempre tenían un problema concreto detrás."
       },
       {
         "tipo": "parrafo",
-        "texto": "Ese filtro ya no existe. Hoy cualquier cliente le cuenta su caso a un asistente de IA en dos frases y recibe una carta de tres páginas, con tono jurídico, referencias a la normativa de protección al consumidor y una petición de indemnización. Para el área de reclamaciones de una aseguradora, un banco o una empresa de servicios regulados, la consecuencia es inmediata: más expedientes, más largos y con una apariencia de riesgo legal que antes solo tenían unos pocos. La pregunta para quien dirige la operación es cómo atender esa cola sin que el formato de la carta decida cuánto tiempo y cuánto dinero se le dedica a cada caso."
+        "texto": "Ese filtro ya no existe. Hoy cualquier cliente le cuenta su caso a un asistente de IA en dos frases y recibe una carta de tres páginas, con tono jurídico, referencias a la normativa de protección al consumidor y una petición de indemnización. Para el área de reclamos de una aseguradora, un banco o una empresa de servicios regulados, la consecuencia es inmediata: más expedientes, más largos y con una apariencia de riesgo legal que antes solo tenían unos pocos. La pregunta para quien dirige la operación es cómo atender esa cola sin que el formato de la carta decida cuánto tiempo y cuánto dinero se le dedica a cada caso."
       },
       {
         "tipo": "subtitulo",
         "antetitulo": "La respuesta",
-        "texto": "¿Qué hacemos cuando los clientes nos escriben con IA y se disparan las reclamaciones?"
+        "texto": "¿Qué hacemos cuando los clientes nos escriben con IA y se disparan los reclamos?"
       },
       {
         "tipo": "parrafo",
@@ -63,7 +63,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "Piensa en el comité que revisa cada mes las reclamaciones de una aseguradora. Si solo mira el número total, ve una curva que sube y concluye que tiene un problema de reputación. Si lo mira por causa, puede descubrir que el aumento se concentra en dos o tres motivos concretos, como los plazos de pago de un tipo de siniestro o una cláusula de exclusión que nadie entiende al contratar."
+        "texto": "Piensa en el comité que revisa cada mes los reclamos de una aseguradora. Si solo mira el número total, ve una curva que sube y concluye que tiene un problema de reputación. Si lo mira por causa, puede descubrir que el aumento se concentra en dos o tres motivos concretos, como los plazos de pago de un tipo de siniestro o una cláusula de exclusión que nadie entiende al contratar."
       },
       {
         "tipo": "subtitulo",
@@ -94,7 +94,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "Las referencias normativas merecen un paso propio. Un equipo de reclamaciones de una empresa regulada conoce las cinco o seis normas que aparecen casi siempre. Una lista corta, mantenida por jurídico, con esas normas y lo que realmente dicen sobre cada producto, permite que el gestor compruebe en minutos si lo citado existe y si aplica."
+        "texto": "Las referencias normativas merecen un paso propio. Un equipo de reclamos de una empresa regulada conoce las cinco o seis normas que aparecen casi siempre. Una lista corta, mantenida por jurídico, con esas normas y lo que realmente dicen sobre cada producto, permite que el gestor compruebe en minutos si lo citado existe y si aplica."
       },
       {
         "tipo": "subtitulo",
@@ -118,20 +118,20 @@
           },
           {
             "termino": "4. Leer el aumento por causa",
-            "definicion": "Cada mes, el comité revisa qué causas crecen y no solo cuántas reclamaciones llegan. Las que suben son problemas del producto o del proceso que antes no se veían."
+            "definicion": "Cada mes, el comité revisa qué causas crecen y no solo cuántos reclamos llegan. Las que suben son problemas del producto o del proceso que antes no se veían."
           }
         ]
       },
       {
         "tipo": "destacado",
         "antetitulo": "Por dónde empezar",
-        "texto": "Yo empezaría por tomar las últimas cincuenta reclamaciones escritas, reducirlas a ficha y compararlas con lo que se decidió en cada una. En pocas horas se ve si las compensaciones siguieron al hecho o al tono, cuántas derivaciones a jurídico eran innecesarias y qué normas se citan mal una y otra vez."
+        "texto": "Yo empezaría por tomar los últimos cincuenta reclamos escritos, reducirlos a ficha y compararlos con lo que se decidió en cada uno. En pocas horas se ve si las compensaciones siguieron al hecho o al tono, cuántas derivaciones a jurídico eran innecesarias y qué normas se citan mal una y otra vez."
       },
       {
         "tipo": "faq",
         "items": [
           {
-            "pregunta": "¿Por qué aumentan las reclamaciones cuando los clientes usan IA?",
+            "pregunta": "¿Por qué aumentan los reclamos cuando los clientes usan IA?",
             "respuesta": "Porque escribir una reclamación formal deja de costar esfuerzo. Antes, muchos clientes molestos se quedaban en una llamada o no hacían nada; ahora un asistente de IA les redacta una carta completa en un minuto. Parte del aumento son quejas débiles, pero otra parte son quejas fundadas que antes nunca llegaban por escrito, y conviene analizarlas por causa."
           },
           {
@@ -150,11 +150,11 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "Los clientes van a seguir escribiendo con IA, y cada año lo harán mejor. Una empresa que responde a la forma verá crecer el costo de su área de reclamaciones sin saber por qué, y repartirá compensaciones según quién redacta mejor. Una que responde al fondo tendrá, por primera vez, una lectura bastante completa de lo que molesta a sus clientes. ¿Sabe hoy su organización si sus compensaciones siguen al hecho o al tono de la carta?"
+        "texto": "Los clientes van a seguir escribiendo con IA, y cada año lo harán mejor. Una empresa que responde a la forma verá crecer el costo de su área de reclamos sin saber por qué, y repartirá compensaciones según quién redacta mejor. Una que responde al fondo tendrá, por primera vez, una lectura bastante completa de lo que molesta a sus clientes. ¿Sabe hoy su organización si sus compensaciones siguen al hecho o al tono de la carta?"
       },
       {
         "tipo": "cta",
-        "texto": "Revisemos cómo atiende su operación las reclamaciones",
+        "texto": "Revisemos cómo atiende su operación los reclamos",
         "destino": "/es/contacto"
       }
     ]
