@@ -7,7 +7,7 @@
   "es": {
     "slug": "que-pasa-con-la-relacion-con-los-clientes-cuando-atiende-un-agente-de-ia",
     "titulo": "¿Qué pasa con el cliente si lo atiende una IA?",
-    "entradilla": "La relación con el cliente no se deteriora en las conversaciones que el agente de IA resuelve bien, sino en las que no puede resolver y en todo lo que la empresa deja de escuchar. Sustituir la atención humana ahorra en los contactos fáciles y traslada el riesgo a los difíciles, que son justo los que deciden si el cliente se queda.",
+    "entradilla": "La lealtad del cliente aguanta cuando el agente de IA resuelve lo sencillo y se pierde cuando algo sale mal y nadie se hace cargo. Sustituir la atención humana ahorra en los contactos fáciles y traslada el riesgo a los difíciles, que son justo los que deciden si el cliente se queda. A eso se suma todo lo que la empresa deja de escuchar.",
     "descripcion": "La relación se resiente en los casos que el agente no resuelve y en lo que la empresa deja de escuchar. Qué decidir antes de sustituir la atención humana.",
     "linkedin": {
       "texto": "Un agente de IA que resuelve bien casi todos los contactos puede deteriorar igual la relación con el cliente.\n\nLa lealtad no se gana en la consulta del estado de un pedido. Se gana o se pierde el día del cobro duplicado, y en ese caso el tablero de contención suele confundir al cliente que se rindió con un caso resuelto.\n\nTres decisiones que conviene tomar antes de sustituir la atención humana.",
@@ -24,7 +24,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "La respuesta corta a la pregunta es esta. La relación con el cliente no se deteriora en las conversaciones que el agente resuelve bien, sino en las que no puede resolver y en todo lo que la empresa deja de oír. Sustituir la atención humana ahorra en los contactos fáciles y traslada el riesgo a los difíciles. Si nadie lo diseña, la empresa se entera tarde, porque la métrica con la que mide el cambio confunde al cliente que se rindió con un caso resuelto."
+        "texto": "Cuando una empresa sustituye la atención humana por agentes de IA, la lealtad del cliente se mantiene en los contactos sencillos y se debilita en los que salen mal, si el cliente no encuentra a nadie que se haga cargo. El deterioro es lento: el cliente deja de reclamar, compara ofertas y se va en la siguiente renovación. Si nadie lo diseña, la empresa se entera tarde, porque la métrica con la que mide el cambio confunde al cliente que se rindió con un caso resuelto."
       },
       {
         "tipo": "subtitulo",
@@ -129,7 +129,7 @@
         "items": [
           {
             "pregunta": "¿Qué pasa con la relación con los clientes cuando una empresa sustituye la atención humana por agentes de IA?",
-            "respuesta": "En los contactos sencillos y repetidos, como consultas de saldo o cambios de plan, la relación no suele resentirse y el cliente gana rapidez. El deterioro aparece en los casos que salen mal, como un cobro erróneo o un servicio interrumpido, si el cliente no consigue que alguien se haga cargo. También aparece cuando la empresa deja de escuchar lo que los clientes cuentan, porque nadie lee de forma agrupada lo que el agente atiende."
+            "respuesta": "La lealtad se mantiene en lo sencillo y se pierde en lo que sale mal. En los contactos repetidos, como consultas de saldo o cambios de plan, la relación no suele resentirse y el cliente gana rapidez. El deterioro aparece en los casos que salen mal, como un cobro erróneo o un servicio interrumpido, si el cliente no consigue que alguien se haga cargo. También aparece cuando la empresa deja de escuchar lo que los clientes cuentan, porque nadie lee de forma agrupada lo que el agente atiende."
           },
           {
             "pregunta": "¿Qué casos de atención al cliente no conviene dejar solo a un agente de IA?",
@@ -155,7 +155,7 @@
   "en": {
     "slug": "what-happens-to-customer-relationships-when-ai-agents-handle-service",
     "titulo": "What Happens to Customers When AI Handles Service?",
-    "entradilla": "Customer relationships do not erode in the conversations an AI agent handles well. They erode in the ones it cannot handle, and in everything the company stops hearing. Replacing human service saves money on the easy contacts and moves the risk onto the hard ones, which are exactly the ones that decide whether a customer stays.",
+    "entradilla": "Customer loyalty holds when an AI agent settles the simple things, and it breaks when something goes wrong and nobody takes ownership. Replacing human service saves money on the easy contacts and moves the risk onto the hard ones, which are exactly the ones that decide whether a customer stays. On top of that comes everything the company stops hearing.",
     "descripcion": "Relationships suffer in the cases the agent cannot resolve and in what the company stops hearing. What to decide before replacing human service with AI.",
     "bloques": [
       {
@@ -168,7 +168,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "So the short answer is this. Customer relationships do not erode in the conversations the agent handles well, but in the ones it cannot handle and in everything the company stops hearing. Replacing human service saves on the easy contacts and shifts the risk to the hard ones. If nobody designs for that, the company finds out late, because the metric it uses to track the change cannot tell a customer who gave up from a case that was resolved."
+        "texto": "When a company replaces human service with AI agents, customer loyalty holds on the simple contacts and weakens on the ones that go wrong, if the customer cannot find anyone to take ownership. The damage is slow: the customer stops complaining, compares offers and leaves at the next renewal. If nobody designs for that, the company finds out late, because the metric it uses to track the change cannot tell a customer who gave up from a case that was resolved."
       },
       {
         "tipo": "subtitulo",
@@ -273,7 +273,7 @@
         "items": [
           {
             "pregunta": "What happens to customer relationships when a company replaces human service with AI agents?",
-            "respuesta": "For simple, repeated contacts such as balance checks or plan changes, the relationship rarely suffers and customers get faster answers. The damage shows up in cases that go wrong, such as a billing error or a service outage, when the customer cannot get anyone to take ownership. It also shows up when the company stops hearing what customers say, because nobody reads what the agent handles in aggregate."
+            "respuesta": "Loyalty holds on the simple things and is lost on the ones that go wrong. For repeated contacts such as balance checks or plan changes, the relationship rarely suffers and customers get faster answers. The damage shows up in cases that go wrong, such as a billing error or a service outage, when the customer cannot get anyone to take ownership. It also shows up when the company stops hearing what customers say, because nobody reads what the agent handles in aggregate."
           },
           {
             "pregunta": "Which customer service cases should not be left to an AI agent alone?",
