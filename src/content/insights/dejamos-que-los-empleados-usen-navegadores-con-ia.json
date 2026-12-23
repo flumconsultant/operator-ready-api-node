@@ -1,0 +1,291 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-23",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "dejamos-que-los-empleados-usen-navegadores-con-ia",
+    "titulo": "¿Dejamos usar navegadores con IA como Comet?",
+    "entradilla": "Sí para leer y resumir en un navegador que la empresa administra, y no, por ahora, para que la IA actúe sola en sistemas donde el empleado ya inició sesión. La decisión se toma por lo que el asistente puede hacer con esa sesión abierta. Una lista de productos prohibidos envejece en meses: Atlas, el navegador de OpenAI, ya no existe, y sus funciones siguen disponibles en otros lugares.",
+    "descripcion": "Sí para leer y resumir en un navegador administrado. No, por ahora, para que la IA actúe sola en sistemas donde el empleado ya inició sesión.",
+    "linkedin": {
+      "texto": "Muchas empresas prohibieron los navegadores con IA por su nombre. Uno de los más conocidos, Atlas, ya cerró. Sus funciones siguen disponibles en otra aplicación y en una extensión.\n\nLa lista de productos vetados envejece en meses. Lo que permanece es el riesgo: un asistente que actúa con la sesión abierta del empleado, y con todos sus permisos.\n\nTres niveles de permiso para decidir qué se autoriza, qué se prueba y qué se bloquea.",
+      "hashtags": [
+        "IA",
+        "Ciberseguridad",
+        "Gobierno"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Sí para leer y resumir en un navegador que la empresa administra, y no, por ahora, para que la IA actúe sola en sistemas donde el empleado ya inició sesión. La decisión se toma por lo que el asistente puede hacer con esa sesión abierta. Una lista de productos prohibidos envejece en meses: Atlas, el navegador de OpenAI, ya no existe, y sus funciones siguen disponibles en otros lugares."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El navegador es la herramienta de trabajo que menos se discute en un comité. En él viven el correo, el CRM, el portal del banco, la nómina y el sistema de compras, y durante años bastó con mantenerlo actualizado. Era una ventana: mostraba lo que la persona pedía y hacía lo que la persona pulsaba."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los navegadores con IA cambian esa relación. Comet, de Perplexity, o los asistentes que se han ido incorporando a los navegadores de siempre pueden leer la página que está abierta, resumirla y, en su modo más avanzado, abrir pestañas, llenar formularios y completar una tarea. Para un empleado que carga facturas en un portal todos los martes, la oferta es muy atractiva. Para quien responde por la seguridad, la pregunta es qué se está autorizando exactamente cuando se dice que sí."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Debe una empresa permitir que sus empleados usen navegadores con IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Conviene permitirlos por niveles. Leer y resumir contenido se puede autorizar pronto, siempre que sea en un navegador administrado, con cuenta corporativa y con condiciones de datos revisadas. Actuar en sitios donde nadie inició sesión se puede probar con un grupo pequeño. Actuar dentro del correo, del banco o del sistema de gestión se mantiene bloqueado hasta que exista un caso concreto, con dueño y con registro de lo que hace el asistente. Y el navegador que un empleado instala por su cuenta, con su cuenta personal, queda fuera."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La postura más conocida es más estricta. En diciembre de 2025, Gartner recomendó a las empresas bloquear todos los navegadores con IA por el momento, en un informe dirigido a responsables de seguridad. Fuente: The Register, 8 de diciembre de 2025. Como punto de partida es razonable, sobre todo para una organización con poca tolerancia al riesgo. Como política permanente se queda corta, y vale la pena entender por qué."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Los permisos",
+        "texto": "Un asistente en el navegador hereda todo lo que el empleado puede hacer"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Cuando una empresa conecta un agente a su sistema de compras, normalmente le crea un acceso: puede consultar pedidos, quizá crear borradores, y alguien decidió esos límites. En el navegador esa decisión no ocurre. El asistente trabaja dentro de la sesión de la persona, así que alcanza lo mismo que ella. Si una analista de tesorería puede consultar saldos, dar de alta proveedores y preparar pagos, su asistente tiene delante las tres cosas, aunque ella solo le haya pedido un resumen de saldos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay además un problema de rastro. Para el sistema de destino, lo que hizo el asistente puede verse igual que lo que hizo la analista: mismo usuario, misma computadora, misma hora. Si dentro de tres meses auditoría pregunta quién cambió la cuenta bancaria de un proveedor, la respuesta será un nombre que quizá no tocó ese dato. Por eso la autorización depende de los sistemas que cada puesto tiene abiertos, y el mismo navegador puede ser aceptable en diseño e inaceptable en tesorería."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El contenido",
+        "texto": "Una página web puede darle instrucciones al asistente, y eso todavía no está resuelto"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un modelo de lenguaje recibe como texto tanto lo que le pide el empleado como lo que encuentra en la página. Eso permite esconder órdenes en un correo, en un documento o en un comentario, y que el asistente las tome por buenas. Imagina que alguien de compras le pide resumir la propuesta de un proveedor y que el documento incluye, en letra invisible, la indicación de reenviar los últimos correos a otra dirección. La persona no vio nada raro. El asistente sí lo leyó."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los propios fabricantes lo reconocen. OpenAI describió este tipo de ataque como un desafío de seguridad abierto en el que espera seguir trabajando durante años. Fuente: OpenAI, publicación sobre la protección de Atlas, diciembre de 2025. La consecuencia práctica es clara: ninguna compra elimina ese riesgo, y lo que la empresa sí controla es el daño posible. Un asistente engañado que solo puede leer una página pública produce un mal resumen. Uno que puede enviar correos produce un incidente."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Un navegador con IA es tan peligroso como la sesión que encuentra abierta. Lo que se autoriza es el alcance del asistente, y la marca viene después.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La lista",
+        "texto": "Prohibir por nombre de producto caduca antes que la propia política"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El caso de Atlas lo muestra bien. OpenAI lo presentó en octubre de 2025, anunció su retiro en julio de 2026 y lo cerró el 9 de agosto. Sus funciones pasaron a la aplicación de escritorio de ChatGPT y a una extensión para Chrome. Fuente: Centro de ayuda de OpenAI, 2026. Una empresa que escribió «prohibido usar Atlas» tiene hoy una norma que nadie incumple y una extensión sobre la que no dice nada."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Al mismo tiempo, la capacidad llega a los navegadores que la empresa ya usa. Google documenta controles para que el administrador decida si Gemini puede actuar en páginas web desde Chrome y en qué direcciones se permite o se bloquea. Fuente: Ayuda de Chrome Enterprise. Bloquear instaladores deja de ser suficiente cuando la función viene dentro de una actualización. Hay que revisar extensiones, aplicaciones de escritorio y configuración del navegador corporativo como una sola cosa."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco",
+        "texto": "Tres niveles de permiso ordenan la decisión, sea cual sea el producto"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Leer",
+            "definicion": "El asistente resume, compara o traduce la página abierta. Se autoriza en el navegador administrado y con cuenta corporativa, dejando fuera los sitios con datos sensibles, como nómina, salud o expedientes de clientes."
+          },
+          {
+            "termino": "2. Actuar sin sesión",
+            "definicion": "El asistente navega y completa tareas en sitios públicos: buscar tarifas, reunir catálogos, comparar condiciones. Se prueba con un grupo con nombre y apellido y una lista corta de direcciones permitidas."
+          },
+          {
+            "termino": "3. Actuar con sesión",
+            "definicion": "El asistente opera en sistemas donde la persona ya entró. Bloqueado de partida. Se abre caso por caso, con un responsable, confirmación humana antes de enviar, pagar o borrar, y registro que distinga al asistente de la persona."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El tercer nivel merece una pregunta adicional. Si un equipo necesita que la IA opere cada semana en el sistema de compras, es probable que el navegador sea el camino equivocado. Esa tarea ya es un proceso, y se resuelve mejor con un agente que tenga identidad propia, permisos acotados y pruebas. La petición del empleado sigue siendo valiosa, porque señala dónde hay trabajo manual que vale la pena rediseñar."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por un inventario de una semana: qué navegadores, extensiones y aplicaciones de escritorio con IA están instalados y qué áreas los usan. Con eso se apaga la capacidad de actuar en los puestos de finanzas, personas y administración de sistemas, y se pregunta a los demás qué tarea intentaban resolver."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es seguro usar Comet u otro navegador con IA en la empresa?",
+            "respuesta": "Depende de lo que pueda hacer y de los sistemas que el empleado tenga abiertos. Usarlo para resumir páginas públicas tiene un riesgo acotado si la cuenta es corporativa y el navegador está administrado. Dejar que actúe dentro del correo, del banco o del sistema de gestión expone a la empresa a que una página manipulada le dé instrucciones con los permisos del empleado, por eso conviene bloquearlo de partida."
+          },
+          {
+            "pregunta": "¿ChatGPT Atlas sigue disponible para empresas?",
+            "respuesta": "No. OpenAI retiró Atlas y dejó de funcionar el 9 de agosto de 2026, según su centro de ayuda. Las funciones de navegación pasaron a la aplicación de escritorio de ChatGPT y a una extensión para Chrome. Si la política interna menciona solo Atlas, hay que actualizarla para cubrir la aplicación y la extensión."
+          },
+          {
+            "pregunta": "¿Qué diferencia hay entre un navegador con IA y usar ChatGPT en una pestaña?",
+            "respuesta": "En una pestaña, la IA ve lo que el empleado decide pegar o subir. Un navegador con IA puede leer la página abierta y, si tiene activado el modo de actuar, pulsar botones y llenar formularios con la sesión de la persona. El primer caso es sobre todo un riesgo de datos que salen. El segundo añade el riesgo de acciones que nadie quiso hacer."
+          },
+          {
+            "pregunta": "¿Basta con bloquear los navegadores con IA desde el área de sistemas?",
+            "respuesta": "Es un buen primer paso, pero cubre solo una parte. Las mismas funciones llegan como extensiones, como aplicaciones de escritorio y dentro de navegadores que la empresa ya tiene aprobados. El bloqueo funciona mejor si se combina con la configuración del navegador corporativo, una regla escrita por niveles de permiso y una alternativa autorizada para las tareas de lectura, que son las más frecuentes."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los productos de esta categoría van a seguir cambiando de nombre, de dueño y de lugar. Una política escrita por niveles de permiso aguanta esos cambios, y permite decir que sí a lo sencillo sin abrir la puerta a lo que todavía nadie sabe controlar. Si mañana el navegador que su empresa ya aprobó empieza a actuar por su cuenta, ¿quién en su organización se enteraría, y quién tendría que haberlo autorizado?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Definamos qué puede hacer la IA en los navegadores de su empresa",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "should-we-let-employees-use-ai-browsers",
+    "titulo": "Should we let employees use AI browsers like Comet?",
+    "entradilla": "Yes for reading and summarising in a browser the company manages, and not yet for letting AI act on its own in systems where the employee is already signed in. Decide on what the assistant can do with that open session. A list of banned products goes stale in months: Atlas, OpenAI's browser, is already gone, and what it did is still available elsewhere.",
+    "descripcion": "Yes for reading and summarising in a managed browser. Not yet for letting AI act alone in systems where the employee is already signed in.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Yes for reading and summarising in a browser the company manages, and not yet for letting AI act on its own in systems where the employee is already signed in. Decide on what the assistant can do with that open session. A list of banned products goes stale in months: Atlas, OpenAI's browser, is already gone, and what it did is still available elsewhere."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The browser is the work tool that gets the least airtime in a leadership meeting. Email, the CRM, the bank portal, payroll and purchasing all live inside it, and for years keeping it patched was enough. It was a window: it showed what the person asked for and did what the person clicked."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "AI browsers change that relationship. Perplexity's Comet, and the assistants now being added to the browsers everyone already has, can read the open page, summarise it and, in their most advanced mode, open tabs, fill in forms and finish a task. For someone who uploads invoices to a portal every Tuesday, that is a very attractive offer. For whoever answers for security, the question is what exactly is being authorised when the company says yes."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Should a company let its employees use AI browsers?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Allow them in tiers. Reading and summarising can be approved early, provided it happens in a managed browser, on a corporate account, under data terms someone has reviewed. Acting on sites where nobody is signed in can be piloted with a small group. Acting inside email, banking or the ERP stays blocked until there is a specific case with an owner and a record of what the assistant does. And the browser an employee installs on their own, with a personal account, stays out."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The best-known position is stricter. In December 2025 Gartner advised companies to block all AI browsers for now, in a report aimed at security leaders. Source: The Register, 8 December 2025. As a starting point that is reasonable, especially for an organisation with little appetite for risk. As a permanent policy it falls short, and it is worth understanding why."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Permissions",
+        "texto": "An assistant in the browser inherits everything the employee can do"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "When a company connects an agent to its purchasing system, it usually sets up access for it: the agent can look up orders, perhaps create drafts, and somebody chose those limits. In the browser nobody makes that choice. The assistant works inside the person's session, so it reaches whatever they reach. If a treasury analyst can check balances, add suppliers and prepare payments, their assistant has all three in front of it, even if the only request was a summary of balances."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "There is also a problem with the trail. To the system on the other end, what the assistant did can look identical to what the analyst did: same user, same computer, same time. If audit asks three months from now who changed a supplier's bank details, the answer will be the name of someone who may never have touched them. So approval depends on which systems each role has open, and the same browser can be acceptable in design and unacceptable in treasury."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Content",
+        "texto": "A web page can give the assistant instructions, and nobody has fixed that yet"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A language model receives the employee's request and the contents of the page in the same form: text. That makes it possible to hide orders in an email, a document or a comment and have the assistant treat them as genuine. Imagine someone in purchasing asks for a summary of a supplier's proposal, and the document contains, in invisible type, an instruction to forward the latest emails to another address. The person saw nothing odd. The assistant read it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The vendors say so themselves. OpenAI described this kind of attack as an open security challenge it expects to keep working on for years. Source: OpenAI, post on hardening Atlas, December 2025. The practical consequence is plain: no purchase removes the risk, and what the company does control is how much damage is possible. A fooled assistant that can only read a public page produces a bad summary. One that can send email produces an incident."
+      },
+      {
+        "tipo": "cita",
+        "texto": "An AI browser is as dangerous as the session it finds open. What you approve is the assistant's reach, and the brand comes second.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The list",
+        "texto": "A ban by product name expires before the policy does"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Atlas makes the point. OpenAI launched it in October 2025, announced its retirement in July 2026 and shut it down on 9 August. Its features moved to the ChatGPT desktop app and a Chrome extension. Source: OpenAI Help Center, 2026. A company that wrote \"Atlas is not allowed\" now has a rule nobody can break and an extension it says nothing about."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Meanwhile the capability is arriving in browsers the company already uses. Google documents controls that let an administrator decide whether Gemini can act on web pages from Chrome, and on which addresses that is allowed or blocked. Source: Chrome Enterprise Help. Blocking installers stops being enough once the feature ships inside an update. Extensions, desktop apps and the settings of the corporate browser need to be reviewed as one thing."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The framework",
+        "texto": "Three permission tiers settle the decision, whatever the product"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Read",
+            "definicion": "The assistant summarises, compares or translates the open page. Approved in the managed browser on a corporate account, leaving out sites with sensitive data such as payroll, health or client files."
+          },
+          {
+            "termino": "2. Act while signed out",
+            "definicion": "The assistant browses and completes tasks on public sites: finding rates, gathering catalogues, comparing terms. Piloted with a named group and a short list of permitted addresses."
+          },
+          {
+            "termino": "3. Act while signed in",
+            "definicion": "The assistant operates in systems the person has already entered. Blocked by default. Opened case by case, with an owner, human confirmation before anything is sent, paid or deleted, and a log that tells the assistant apart from the person."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The third tier deserves one more question. If a team needs AI to work in the purchasing system every week, the browser is probably the wrong route. That task is already a process, and it is better handled by an agent with its own identity, narrow permissions and proper testing. The employee's request is still valuable, because it shows where there is manual work worth redesigning."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with a one-week inventory: which AI browsers, extensions and desktop apps are installed, and which teams use them. With that in hand, switch off the ability to act for finance, HR and systems administrators, and ask everyone else what task they were trying to get done."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is it safe to use Comet or another AI browser at work?",
+            "respuesta": "It depends on what it can do and which systems the employee has open. Using it to summarise public pages carries limited risk if the account is corporate and the browser is managed. Letting it act inside email, banking or the ERP means a manipulated page could give it instructions that run with the employee's permissions, so that is best blocked by default."
+          },
+          {
+            "pregunta": "Is ChatGPT Atlas still available for companies?",
+            "respuesta": "No. OpenAI retired Atlas and it stopped working on 9 August 2026, according to its Help Center. The browsing features moved to the ChatGPT desktop app and a Chrome extension. If your internal policy only mentions Atlas, it needs updating to cover the app and the extension."
+          },
+          {
+            "pregunta": "How is an AI browser different from using ChatGPT in a tab?",
+            "respuesta": "In a tab, the AI sees what the employee chooses to paste or upload. An AI browser can read the open page and, if its acting mode is on, click buttons and fill in forms using the person's session. The first is mainly a risk of data leaving the company. The second adds the risk of actions nobody meant to take."
+          },
+          {
+            "pregunta": "Is it enough for IT to block AI browsers?",
+            "respuesta": "It is a good first step, but it covers only part of the problem. The same features arrive as extensions, as desktop apps and inside browsers the company has already approved. Blocking works better alongside corporate browser settings, a written rule based on permission tiers and an approved option for reading tasks, which are the most common."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Products in this category will keep changing name, owner and location. A policy written around permission tiers survives those changes, and lets the company say yes to the simple things without opening the door to what nobody yet knows how to control. If the browser your company already approved starts acting on its own tomorrow, who in your organisation would notice, and who should have authorised it?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's define what AI can do in your company's browsers",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
