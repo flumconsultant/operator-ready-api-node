@@ -1,0 +1,299 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-24",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "framework",
+  "es": {
+    "slug": "nos-compensa-montar-un-modelo-de-ia-en-servidores-propios",
+    "titulo": "¿Montar un modelo de IA en servidores propios?",
+    "entradilla": "Compensa en pocos casos: cuando hay datos que de verdad no pueden salir y, además, un volumen de trabajo constante que mantenga ocupados los equipos. Para el resto, un contrato empresarial bien configurado resuelve casi toda la preocupación por los datos con mucho menos esfuerzo. Traer el modelo a casa también trae a casa la seguridad, las actualizaciones y las averías.",
+    "descripcion": "Compensa si hay datos que no pueden salir y un volumen constante que ocupe los equipos. Si falta una de las dos, conviene un contrato bien configurado.",
+    "linkedin": {
+      "texto": "Muchas empresas quieren llevar la IA a sus propios servidores para que los datos no salgan.\n\nEl dato se queda dentro. También se quedan dentro la seguridad, las actualizaciones y la avería del domingo, que antes eran trabajo de un proveedor.\n\nUna escalera de control con cuatro peldaños para decidir hasta dónde subir, y con qué datos.",
+      "hashtags": [
+        "IA",
+        "Ciberseguridad",
+        "Tecnología"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Compensa en pocos casos: cuando hay datos que de verdad no pueden salir y, además, un volumen de trabajo constante que mantenga ocupados los equipos. Para el resto, un contrato empresarial bien configurado resuelve casi toda la preocupación por los datos con mucho menos esfuerzo. Traer el modelo a casa también trae a casa la seguridad, las actualizaciones y las averías."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La idea suele aparecer en la misma reunión. Alguien de legal pregunta adónde van los contratos que el equipo le pasa a la IA, nadie responde con seguridad, y sistemas propone descargar un modelo abierto e instalarlo en un servidor de la empresa. Técnicamente es posible. Hay modelos que se publican para que cualquiera los ejecute en sus equipos, y una prueba sencilla puede estar funcionando esa misma semana."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que complica la decisión es que la prueba responde una pregunta distinta de la que tiene el comité. Demuestra que el modelo funciona dentro. Queda por saber si la empresa quiere operar ese servicio durante años, con usuarios que dependen de él, y si el dato que le preocupa necesitaba realmente llegar tan lejos."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Nos compensa montar un modelo de IA en nuestros propios servidores?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Compensa cuando se cumplen dos condiciones a la vez. La primera es una restricción real sobre el dato: una ley, un contrato con un cliente o una operación sin conexión que impida enviarlo a un tercero, incluso con garantías. La segunda es una carga estable, con miles de documentos o consultas todos los días, que justifique tener equipos y personas dedicados. Si solo se cumple la primera, conviene un despliegue pequeño y limitado a ese dato. Si solo se cumple la segunda, es una decisión de costes y se compara como tal. Si no se cumple ninguna, el servidor propio sale caro y protege poco."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El dato",
+        "texto": "Buena parte del miedo a que los datos salgan se resuelve en el contrato"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "«Que los datos no salgan» junta tres temores que se resuelven de formas distintas: que el proveedor entrene con ellos, que los guarde y que estén en otro país. Conviene separarlos antes de comprar nada. OpenAI, por ejemplo, declara que por defecto no entrena sus modelos con los datos de sus productos empresariales ni de su API, que conserva los registros de control de abuso de la API hasta 30 días salvo excepciones, y que ofrece retención cero y elección de región a los clientes que cumplen sus requisitos. Fuente: OpenAI, documentación de privacidad empresarial y de la API, 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay dos detalles importantes en esa lista. La retención cero necesita aprobación previa y no cubre todas las funciones, así que hay que pedirla y comprobar qué queda fuera. Y nada de esto protege al empleado que pega el contrato en su cuenta personal. Piensa en un equipo legal que revisa contratos de proveedores: si hoy lo hace con cuentas gratuitas, pasar a una cuenta corporativa reduce el riesgo este mes. Un servidor propio lo haría cuando esté listo, y mientras tanto los contratos seguirían saliendo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La seguridad",
+        "texto": "Un servidor propio cambia de lugar el riesgo y lo pone a nombre de la empresa"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tener el modelo dentro da una sensación de control que hay que ganarse. En enero de 2026, SentinelLABS y Censys publicaron un estudio que encontró 175.108 equipos con Ollama, una herramienta muy usada para ejecutar modelos en local, accesibles desde internet en 130 países. Fuente: SentinelLABS, 29 de enero de 2026. Son equipos de todo tipo, muchos fuera de empresas, pero el mecanismo sirve de aviso: basta un cambio de configuración para que un servicio pensado para uso interno quede a la vista de cualquiera."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ocurre porque estas instalaciones suelen nacer como experimento. Alguien quiere que un compañero de otra sede pruebe el modelo, abre el acceso y el proyecto sigue adelante sin que seguridad lo revise. Además, el modelo es solo una pieza. Alrededor hay documentos indexados, un historial de preguntas y permisos. Si el asistente interno responde a cualquiera con la información de nómina, el dato nunca salió de la empresa y el problema es igual de serio. La protección de datos tampoco desaparece: el RGPD regula el tratamiento de datos personales, esté donde esté la máquina."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Un modelo en casa evita que el dato viaje. Que esté protegido depende de quién lo cuide todos los días.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El coste",
+        "texto": "El equipo propio se paga por hora encendida y la IA contratada, por uso"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un servidor con tarjetas gráficas cuesta lo mismo procesando facturas que esperando a que alguien pregunte. Imagina un asistente interno que la plantilla usa de nueve a seis, con un pico a media mañana. La empresa tiene que dimensionar el equipo para ese pico y luego pagarlo también de noche, los fines de semana y en agosto. Una clasificación de documentos que corre día y noche tiene el perfil contrario, y ahí la cuenta puede salir."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los cálculos publicados coinciden poco entre sí, porque cada uno supone un modelo, un precio y una carga distintos. Uno de OpenRouter muestra bien la dispersión: un modelo pequeño en una tarjeta alquilada puede empatar con poca carga, mientras que uno grande, en una de las configuraciones que analiza, no llega a empatar nunca frente a la API más barata con retención cero. El propio análisis deja fuera las horas de ingeniería y la capacidad de reserva, de modo que sus cifras son un mínimo. Fuente: OpenRouter, octubre de 2026. Conviene recordar que esa empresa vende acceso por API."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las horas de ingeniería son la partida que más se olvida. Alguien tiene que instalar parches, vigilar el servicio, probar cada versión nueva del modelo y responder cuando falle. Si ese alguien es una sola persona, la empresa cambió la dependencia de un proveedor por la dependencia de un empleado, que también se va de vacaciones."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco",
+        "texto": "La escalera de control: se sube un peldaño solo cuando el anterior no alcanza"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Cuenta empresarial",
+            "definicion": "Herramienta contratada por la empresa, con acceso corporativo y sin entrenamiento con sus datos. Alcanza para la mayor parte del trabajo de oficina y es lo primero que debe existir, porque retira las cuentas personales."
+          },
+          {
+            "termino": "2. API con condiciones reforzadas",
+            "definicion": "Retención limitada o nula, región elegida y contrato de tratamiento de datos. Encaja en procesos con datos de clientes, siempre que se confirme por escrito qué funciones quedan cubiertas."
+          },
+          {
+            "termino": "3. Modelo abierto en nube privada",
+            "definicion": "La empresa elige el modelo y lo ejecuta en capacidad alquilada, dentro de su propio entorno. Gana control sobre versiones y accesos sin comprar equipos, y ya necesita personas que lo operen."
+          },
+          {
+            "termino": "4. Servidor propio",
+            "definicion": "Equipos, modelo y operación dentro de la empresa. Se reserva para datos que no pueden llegar a un tercero o lugares sin conexión fiable, con un responsable, un suplente y un presupuesto de varios años."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La escalera se aplica a cada tipo de dato, y ahí está su utilidad. Una clínica puede redactar sus comunicaciones en el primer peldaño y dejar los historiales en el cuarto. Decidir un único peldaño para toda la organización obliga a pagar el nivel más alto por tareas que no lo necesitan, o a dejar el dato más delicado en el más bajo. Al subir también hay que volver a probar la calidad: un modelo que cabe en un servidor modesto puede rendir menos en la tarea concreta, y eso solo se sabe con casos reales de la empresa."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por una hoja con tres columnas: qué datos preocupan, qué norma o contrato impide enviarlos a un tercero y cuántas consultas al día generarían. Las filas con la segunda columna vacía se resuelven en los dos primeros peldaños. Las que queden son el tamaño real del proyecto."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es más seguro tener la IA en servidores propios que en la nube?",
+            "respuesta": "Solo si la empresa puede cuidarlos mejor que el proveedor. Un servidor propio evita enviar el dato a un tercero, pero deja en manos de la empresa los accesos, los parches, la vigilancia y la respuesta a incidentes. Sin un equipo que haga ese trabajo de forma continua, un servicio contratado con buenas condiciones suele ser la opción más prudente."
+          },
+          {
+            "pregunta": "¿Un modelo de IA local cumple automáticamente con el RGPD?",
+            "respuesta": "No. El RGPD se aplica al tratamiento de datos personales, con independencia de dónde esté el servidor. La empresa sigue necesitando una base legal, una finalidad definida, control de accesos, plazos de conservación y una forma de atender los derechos de las personas. Alojar el modelo dentro simplifica lo relativo a terceros y transferencias, y deja intacto el resto."
+          },
+          {
+            "pregunta": "¿Cuándo sale más barato un modelo propio que pagar una API?",
+            "respuesta": "Cuando la carga es alta y constante, el modelo necesario es relativamente pequeño y ya existe un equipo capaz de operarlo. Los equipos propios cuestan lo mismo ocupados que parados, así que el uso irregular juega en contra. La comparación tiene que incluir horas de ingeniería, capacidad de reserva, energía y renovación, además del precio de las tarjetas."
+          },
+          {
+            "pregunta": "¿Se puede combinar un modelo propio con IA contratada?",
+            "respuesta": "Sí, y suele ser la salida más razonable para una empresa con pocos datos muy sensibles. El modelo propio atiende esos datos y la carga estable, mientras que el resto va a un servicio contratado. Hace falta una regla clara que decida qué consulta va a cada sitio, aplicada por el sistema y no por la memoria de cada empleado."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para algunas organizaciones el servidor propio es la decisión correcta, y conviene que la tomen sabiendo que están creando un servicio y no comprando una máquina. Para las demás, el dinero rinde más en ordenar cuentas, contratos y permisos. Si mañana el modelo interno dejara de responder a las siete de la tarde, ¿a quién llamaría su empresa, y quién contestaría si esa persona no está?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Decidamos qué datos necesitan de verdad un modelo propio",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "should-we-run-an-ai-model-on-our-own-servers",
+    "titulo": "Should we run an AI model on our own servers?",
+    "entradilla": "It pays off in a few cases: when some data truly cannot leave and there is also a steady volume of work to keep the machines busy. For everyone else, a properly configured enterprise contract settles most of the worry about data for far less effort. Bringing the model in-house also brings in the security, the updates and the outages.",
+    "descripcion": "It pays when data truly can't leave and steady volume keeps the machines busy. If either is missing, a well-configured contract is the better option.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "It pays off in a few cases: when some data truly cannot leave and there is also a steady volume of work to keep the machines busy. For everyone else, a properly configured enterprise contract settles most of the worry about data for far less effort. Bringing the model in-house also brings in the security, the updates and the outages."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The idea tends to come up in the same meeting. Someone from legal asks where the contracts go once the team has fed them to the AI, nobody can say for certain, and IT suggests downloading an open model and installing it on a company server. Technically, that works. Some models are published so that anyone can run them on their own hardware, and a simple trial can be up within the week."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The trouble is that the trial answers a different question from the one in front of the leadership team. It shows that the model runs inside. It says nothing about whether the company wants to operate that service for years, with people depending on it, or whether the data in question ever needed to go that far."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Is it worth running an AI model on our own servers?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "It is worth it when two conditions hold together. The first is a real constraint on the data: a law, a client contract or an offline operation that rules out sending it to a third party, even with safeguards. The second is a steady load, thousands of documents or queries every day, that justifies dedicated machines and people. With only the first, build something small and limited to that data. With only the second, it is a cost decision and should be compared as one. With neither, your own server is expensive and protects very little."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The data",
+        "texto": "Much of the fear about data leaving is settled in the contract"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "\"Our data must not leave\" bundles three fears that have different fixes: that the provider trains on it, that the provider keeps it, and that it sits in another country. Pull them apart before buying anything. OpenAI, for example, states that by default it does not train on data from its business products or its API, that it keeps API abuse-monitoring logs for up to 30 days with some exceptions, and that it offers zero retention and a choice of region to customers who meet its requirements. Source: OpenAI, enterprise privacy and API documentation, 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Two details in that list matter. Zero retention needs prior approval and does not cover every feature, so you have to ask for it and check what is left out. And none of it protects the employee who pastes a contract into a personal account. Think of a legal team reviewing supplier contracts: if they are doing it on free accounts today, a corporate account lowers the risk this month. Your own server would do so once it is ready, and the contracts would keep leaving in the meantime."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Security",
+        "texto": "Your own server moves the risk and puts the company's name on it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Having the model inside gives a feeling of control that still has to be earned. In January 2026, SentinelLABS and Censys published a study that found 175,108 machines running Ollama, a popular tool for running models locally, reachable from the internet across 130 countries. Source: SentinelLABS, 29 January 2026. Those machines are of every kind, many of them outside companies, but the mechanism is a useful warning: one configuration change is enough to put a service meant for internal use in plain view."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "It happens because these installations usually start life as an experiment. Someone wants a colleague at another site to try the model, opens up access, and the project carries on without security ever looking at it. The model is also only one piece. Around it sit indexed documents, a history of questions and a set of permissions. If the internal assistant will share payroll details with anyone who asks, the data never left the building and the problem is just as serious. Data protection law does not go away either: the GDPR governs the processing of personal data, wherever the machine happens to be."
+      },
+      {
+        "tipo": "cita",
+        "texto": "An in-house model keeps the data from travelling. Whether it is protected depends on who looks after it every day.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Cost",
+        "texto": "You pay for your own machine by the hour it is on, and for hosted AI by use"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A server full of graphics cards costs the same whether it is processing invoices or waiting for a question. Imagine an internal assistant that staff use from nine to six, with a mid-morning peak. The company has to size the hardware for that peak and then pay for it at night, at weekends and through the holidays. A document-classification job that runs around the clock has the opposite profile, and there the sums can work."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Published calculations rarely agree, because each assumes a different model, price and load. One from OpenRouter shows the spread: a small model on a single rented card can break even at low load, while a large one, in one of the set-ups it examines, never breaks even against the cheapest API with zero retention. The analysis itself leaves out engineering time and spare capacity, so its figures are a floor. Source: OpenRouter, October 2026. Bear in mind that the company sells API access."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Engineering time is the line most often forgotten. Somebody has to patch the system, watch it, test each new version of the model and pick up when it fails. If that somebody is one person, the company has traded dependence on a supplier for dependence on an employee, who also takes holidays."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The framework",
+        "texto": "The ladder of control: climb a rung only when the one below falls short"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Enterprise account",
+            "definicion": "A tool the company pays for, with corporate sign-in and no training on its data. It covers most office work and has to come first, because it takes personal accounts out of the picture."
+          },
+          {
+            "termino": "2. API on stricter terms",
+            "definicion": "Limited or zero retention, a chosen region and a data processing agreement. It suits processes that handle customer data, as long as you have written confirmation of which features are covered."
+          },
+          {
+            "termino": "3. Open model in a private cloud",
+            "definicion": "The company picks the model and runs it on rented capacity inside its own environment. It gains control over versions and access without buying hardware, and it now needs people to run it."
+          },
+          {
+            "termino": "4. Your own server",
+            "definicion": "Hardware, model and operations all in-house. Keep it for data that cannot reach a third party or sites with no reliable connection, with an owner, a deputy and a budget that runs for several years."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The ladder is applied to each type of data, which is what makes it useful. A clinic can draft its communications on the first rung and keep patient records on the fourth. Picking one rung for the whole organisation means either paying top rate for tasks that do not need it or leaving the most delicate data at the bottom. Climbing also means testing quality again: a model that fits on a modest server may do worse at the specific task, and only real cases from your own business will tell you."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with a sheet of three columns: which data worries us, which rule or contract stops us sending it to a third party, and how many queries a day it would generate. Rows with an empty second column are settled on the first two rungs. Whatever remains is the real size of the project."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is AI on our own servers safer than in the cloud?",
+            "respuesta": "Only if the company can look after them better than the provider would. Your own server avoids sending data to a third party, but it leaves access, patching, monitoring and incident response with you. Without a team doing that work continuously, a hosted service on good terms is usually the more prudent choice."
+          },
+          {
+            "pregunta": "Does a local AI model automatically comply with the GDPR?",
+            "respuesta": "No. The GDPR applies to the processing of personal data regardless of where the server is. The company still needs a legal basis, a defined purpose, access control, retention periods and a way to handle people's rights. Hosting the model yourself simplifies the questions about third parties and transfers, and leaves the rest untouched."
+          },
+          {
+            "pregunta": "When is running your own model cheaper than paying for an API?",
+            "respuesta": "When the load is high and constant, the model you need is fairly small and you already have a team able to run it. Your own hardware costs the same busy or idle, so irregular use works against you. The comparison has to include engineering time, spare capacity, energy and replacement as well as the price of the cards."
+          },
+          {
+            "pregunta": "Can we combine our own model with hosted AI?",
+            "respuesta": "Yes, and it is often the most sensible route for a company with a small amount of very sensitive data. Your own model handles that data and the steady load, while everything else goes to a hosted service. You need a clear rule for which query goes where, enforced by the system rather than left to each employee's memory."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For some organisations their own server is the right decision, and they should make it knowing that they are setting up a service, with everything that involves, rather than buying a machine. For the others, the money goes further when spent on sorting out accounts, contracts and permissions. If the internal model stopped answering at seven tomorrow evening, who would your company call, and who would pick up if that person were away?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's work out which data really needs its own model",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
