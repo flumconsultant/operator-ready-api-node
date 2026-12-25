@@ -1,0 +1,325 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-25",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "value-adoption",
+  "formato": "field-note",
+  "es": {
+    "slug": "para-que-usa-de-verdad-la-ia-un-equipo-de-finanzas",
+    "titulo": "¿Para qué usa de verdad la IA un área de finanzas?",
+    "entradilla": "Sobre todo para buscar información interna, procesar facturas, detectar movimientos raros y redactar el primer borrador de los informes. Son tareas menos vistosas que las de una demo y comparten una condición: alguien puede comprobar el resultado contra una factura, un saldo o una norma. Donde esa comprobación no existe, el uso tarda mucho más en asentarse.",
+    "descripcion": "Para buscar información interna, procesar facturas, detectar anomalías y redactar borradores. Se asienta donde el resultado se puede comprobar.",
+    "linkedin": {
+      "texto": "La demo de IA para finanzas suele enseñar un asistente que predice la caja del próximo trimestre.\n\nEl uso que sobrevive al tercer cierre es más modesto: leer facturas, buscar una política, señalar un asiento raro. Lo que separa a unos de otros es si alguien puede comprobar la respuesta antes de firmarla.\n\nTres preguntas para saber qué caso de uso merece llegar al próximo cierre.",
+      "hashtags": [
+        "IA",
+        "Finanzas",
+        "CFO"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Sobre todo para buscar información interna, procesar facturas, detectar movimientos raros y redactar el primer borrador de los informes. Son tareas menos vistosas que las de una demo y comparten una condición: alguien puede comprobar el resultado contra una factura, un saldo o una norma. Donde esa comprobación no existe, el uso tarda mucho más en asentarse."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las demostraciones para directores financieros se parecen mucho entre sí. Alguien escribe «¿por qué cayó el margen en marzo?» y la pantalla devuelve una explicación con gráfico. La pregunta es buena y la respuesta suena bien. Luego llega el cierre de verdad, con una factura sin orden de compra, un proveedor duplicado y una filial que manda su archivo tarde, y ese asistente ayuda poco."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Mientras tanto, otros usos avanzan sin que nadie los presente en un comité. Conviene mirar cuáles son y por qué se quedan, porque de ahí sale un criterio útil para decidir el siguiente."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Para qué está usando de verdad la IA un equipo de finanzas?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Gartner preguntó en 2025 a 183 directores financieros y responsables sénior del área. El 59 % dijo que su función ya usaba IA, casi igual que el año anterior. Entre quienes la usaban, el primer caso era la gestión del conocimiento, con un 49 %, seguido de la automatización de cuentas por pagar, con un 37 %, y de la detección de errores y anomalías, con un 34 %. Fuente: Gartner, 18 de noviembre de 2025."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Traducido al trabajo diario, se ve así:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Encontrar qué dice la política de viajes o el contrato de un proveedor sin escribirle a tres personas.",
+          "Leer una factura, extraer sus datos y proponer la cuenta contable.",
+          "Señalar un pago repetido o un importe que se sale de lo habitual antes de que se apruebe.",
+          "Redactar el primer comentario de desviaciones, que después corrige quien conoce el negocio."
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El último punto no aparece entre los tres primeros de esa encuesta. Lo incluyo porque es uno de los usos que más recomiendan las guías para equipos de contabilidad, y porque cumple la misma condición que los demás."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Lo que se queda",
+        "texto": "Se asienta el uso que alguien puede comprobar en menos tiempo del que tardaría en hacerlo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una analista de cuentas por pagar con doscientas facturas pendientes. La IA propone proveedor, importe, impuesto y cuenta. Ella tiene la factura al lado, así que confirma una línea correcta en segundos y ve enseguida una equivocada. Cada corrección le enseña además en qué proveedores falla la herramienta. A las pocas semanas sabe dónde confiar y dónde mirar dos veces."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ese aprendizaje es lo que convierte una prueba en costumbre, y necesita dos cosas: volumen y un comprobante cercano. La búsqueda interna también las tiene, siempre que la respuesta enlace al documento original. Un borrador de comentarios las tiene si las cifras vienen del sistema contable y la IA solo pone las palabras."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Lo que se atasca",
+        "texto": "La previsión luce más en la demo y tarda más en demostrar que sirve"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En otra encuesta, hecha a 160 responsables financieros entre enero y abril de 2026, Gartner encontró que la extracción de datos, la automatización de cobros y pagos y la creación de informes suelen dar retorno en nueve o diez meses. Las aplicaciones más complejas, como la previsión o la generación de análisis, suelen necesitar más desarrollo antes de rendir. Fuente: Gartner, 24 de septiembre de 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El mecanismo se entiende con un ejemplo. Si la IA lee mal una factura, se sabe hoy. Si se equivoca en la caja de junio, se sabe en junio, y para entonces han cambiado los precios, un cliente grande pagó tarde y nadie puede separar el error del modelo de lo que pasó en el mercado. Con una lección al trimestre, el equipo tarda en saber si puede fiarse. Muchos vuelven entonces a su hoja de cálculo, que al menos saben explicar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Al asistente que contesta preguntas sobre los números le pasa algo parecido por otra razón. Si comercial y finanzas calculan el margen de forma distinta, la IA elegirá una de las dos versiones y la dirá con total seguridad. La discusión que la empresa tenía pendiente sigue ahí, ahora con una tercera cifra sobre la mesa."
+      },
+      {
+        "tipo": "cita",
+        "texto": "En finanzas, la IA se queda donde una persona puede demostrar que la respuesta es correcta antes de firmarla.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Quien revisa",
+        "texto": "El tiempo ganado depende del criterio de quien revisa"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un estudio de Jung Ho Choi, de Stanford, y Chloe Xie, del MIT, analizó datos de 79 empresas pequeñas y medianas que trabajaban con software contable con IA. Encontró un cierre mensual 7,5 días más corto y tiempo que pasaba de la carga de datos a tareas de más valor. Fuente: Choi y Xie, «Human + AI in Accounting», Journal of Accounting Research, junio de 2026. El resultado describe a esas empresas y no sirve como previsión para la suya, pero lo que cuenta sobre las personas es muy útil."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los contadores del estudio intervenían sobre todo cuando la herramienta mostraba poca confianza en su propia respuesta. Y en un experimento aparte, la IA mejoraba la clasificación en promedio, aunque apoyarse en sus recomendaciones menos consensuadas podía aumentar el riesgo de error. Es decir, la ganancia viene de saber cuándo no hacerle caso. Ese criterio lo tiene quien ha cerrado muchos meses, y por eso quitar a esa persona de la revisión para ahorrar horas suele ser mala cuenta."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El criterio",
+        "texto": "Tres preguntas separan un caso de uso de una demostración"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. ¿Contra qué se comprueba?",
+            "definicion": "Tiene que haber una factura, un saldo, un contrato o una norma que diga si la respuesta es correcta. Si solo se puede juzgar porque suena razonable, el control es la intuición de quien lee."
+          },
+          {
+            "termino": "2. ¿Cuándo se sabe si falló?",
+            "definicion": "Cuanto antes aparece el error, antes aprende el equipo. Un uso que se corrige el mismo día madura rápido. Uno que se corrige al trimestre necesita más paciencia y un presupuesto que la aguante."
+          },
+          {
+            "termino": "3. ¿Quién firma?",
+            "definicion": "Un asiento propuesto por la IA es un asiento de la empresa desde que se contabiliza. Debe haber una persona con nombre que lo aprueba, y un registro de qué propuso la herramienta y qué se cambió."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las tres preguntas no descartan la previsión. Ayudan a ponerla en su sitio: se puede dejar correr en paralelo con el método actual durante varios cierres, comparar los dos contra lo que ocurrió y decidir con esa evidencia. Mientras tanto, las tareas comprobables ya están liberando horas."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por el último cierre. Pide al equipo que anote qué tareas hizo con IA, contra qué comprobó cada resultado y cuántas veces tuvo que corregirlo. Esa hoja dice más sobre el siguiente paso que cualquier catálogo de casos de uso."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Cuáles son los usos más comunes de la IA en finanzas?",
+            "respuesta": "Según una encuesta de Gartner de 2025 a 183 responsables financieros, los más frecuentes entre quienes ya usan IA son la gestión del conocimiento, la automatización de cuentas por pagar y la detección de errores y anomalías. En la práctica significa buscar políticas y contratos, procesar facturas y señalar pagos sospechosos antes de aprobarlos."
+          },
+          {
+            "pregunta": "¿Puede la IA hacer sola el cierre contable?",
+            "respuesta": "No conviene plantearlo así. La IA puede clasificar movimientos, proponer conciliaciones, señalar diferencias y redactar comentarios, y eso acorta partes del cierre. Las estimaciones, los ajustes con criterio y la aprobación final deben quedar en una persona identificada, porque la empresa responde por sus cuentas aunque el asiento lo haya propuesto una herramienta."
+          },
+          {
+            "pregunta": "¿Sirve la IA para hacer previsiones de caja?",
+            "respuesta": "Puede servir, pero cuesta más demostrarlo. El error de una previsión se conoce semanas o meses después y se mezcla con cambios del mercado. Lo prudente es ejecutarla en paralelo con el método actual durante varios cierres, comparar ambas con el resultado real y usarla para decidir solo cuando haya mostrado que acierta más."
+          },
+          {
+            "pregunta": "¿Cuánto tarda la IA en dar retorno en un área de finanzas?",
+            "respuesta": "Gartner sitúa en nueve o diez meses el retorno habitual de usos sencillos como extraer datos, automatizar cobros y pagos o crear informes, según una encuesta publicada en septiembre de 2026. Los usos más complejos suelen tardar más. El plazo de cada empresa depende de su volumen, del estado de sus datos y del tiempo que dedique a revisar."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un director financiero que ordena su cartera con este criterio probablemente tenga menos que enseñar en la próxima presentación y más horas disponibles en el próximo cierre. De los usos de IA que hoy tiene su equipo, ¿en cuántos podría alguien explicarle a un auditor cómo se comprobó la respuesta?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué usos de IA merecen quedarse en su cierre",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "what-do-finance-teams-actually-use-ai-for",
+    "titulo": "What do finance teams actually use AI for?",
+    "entradilla": "Mostly to find internal information, process invoices, spot odd transactions and write the first draft of reports. These jobs are less eye-catching than the ones in a demo, and they share one condition: somebody can check the result against an invoice, a balance or a rule. Where no such check exists, the use takes far longer to settle in.",
+    "descripcion": "To find internal information, process invoices, spot anomalies and draft reports. AI settles in where someone can check the result.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Mostly to find internal information, process invoices, spot odd transactions and write the first draft of reports. These jobs are less eye-catching than the ones in a demo, and they share one condition: somebody can check the result against an invoice, a balance or a rule. Where no such check exists, the use takes far longer to settle in."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Demos aimed at CFOs look much alike. Someone types \"why did margin fall in March?\" and the screen returns an explanation with a chart. It is a good question and the answer sounds right. Then the real close arrives, with an invoice that has no purchase order, a duplicated supplier and a subsidiary that sends its file late, and that assistant is not much help."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Meanwhile, other uses move ahead without anyone presenting them to the board. It is worth looking at which ones they are and why they stick, because they offer a sound way to choose the next one."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "What are finance teams really using AI for, beyond the demos?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In 2025 Gartner surveyed 183 CFOs and senior finance leaders. Some 59% said their function was already using AI, almost unchanged from the year before. Among those users, knowledge management came first at 49%, followed by accounts payable automation at 37% and error and anomaly detection at 34%. Source: Gartner, 18 November 2025."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "On an ordinary working day, that looks like this:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Finding out what the travel policy or a supplier contract says without emailing three people.",
+          "Reading an invoice, pulling out the data and suggesting the ledger account.",
+          "Flagging a repeated payment or an unusual amount before it is approved.",
+          "Drafting the first version of the variance commentary, for someone who knows the business to correct."
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The last item is not in that survey's top three. I include it because guides for accounting teams recommend it so often, and because it meets the same condition as the others."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What sticks",
+        "texto": "A use sticks when checking it takes less time than doing it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Think of an accounts payable analyst with two hundred invoices waiting. The AI suggests supplier, amount, tax and account. She has the invoice beside her, so she confirms a correct line in seconds and spots a wrong one straight away. Each correction also teaches her which suppliers trip the tool up. Within a few weeks she knows where to trust it and where to look twice."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That learning is what turns a trial into a habit, and it needs two things: volume, and evidence close at hand. Internal search has both, provided the answer links to the original document. Draft commentary has both if the figures come from the accounting system and the AI only supplies the words."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What stalls",
+        "texto": "Forecasting shines in the demo and takes longer to prove itself"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In a separate survey of 160 senior finance leaders, run between January and April 2026, Gartner found that data extraction, payables and receivables automation and report creation generally pay back within nine to ten months. More complex applications, such as forecasting or generating insight, usually need more development first. Source: Gartner, 24 September 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "An example shows why. If the AI misreads an invoice, you know today. If it gets June's cash position wrong, you know in June, by which time prices have moved, a large customer has paid late and nobody can separate the model's error from what happened in the market. At one lesson a quarter, the team is slow to learn whether it can rely on the tool. Many go back to their spreadsheet, which they can at least explain."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The assistant that answers questions about the numbers runs into similar trouble for a different reason. If sales and finance calculate margin differently, the AI will pick one version and state it with complete confidence. The argument the company had been putting off is still there, now with a third figure on the table."
+      },
+      {
+        "tipo": "cita",
+        "texto": "In finance, AI stays where a person can show the answer is right before signing it.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The reviewer",
+        "texto": "The time you gain depends on the judgement of whoever reviews"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A study by Jung Ho Choi of Stanford and Chloe Xie of MIT analysed data from 79 small and mid-sized firms working with AI-based accounting software. It found a monthly close 7.5 days shorter, and time moving from data entry to higher-value work. Source: Choi and Xie, \"Human + AI in Accounting\", Journal of Accounting Research, June 2026. The result describes those firms and is no forecast for yours, but what it says about people is very useful."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The accountants in the study stepped in mainly when the tool showed low confidence in its own answer. In a separate experiment, AI improved classification on average, yet relying on its non-consensus recommendations could raise the risk of error. The gain, in other words, comes from knowing when to overrule it. That judgement belongs to people who have closed a lot of months, which is why taking them out of the review to save hours tends to be a false economy."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The test",
+        "texto": "Three questions separate a use case from a demo"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. What do you check it against?",
+            "definicion": "There has to be an invoice, a balance, a contract or a rule that says whether the answer is right. If all you can say is that it sounds reasonable, your control is the reader's intuition."
+          },
+          {
+            "termino": "2. When do you find out it was wrong?",
+            "definicion": "The sooner the error shows, the sooner the team learns. A use corrected the same day matures quickly. One corrected each quarter needs more patience, and a budget to match."
+          },
+          {
+            "termino": "3. Who signs?",
+            "definicion": "An entry suggested by AI is the company's entry once it is posted. A named person has to approve it, with a record of what the tool proposed and what was changed."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "None of this rules forecasting out. It puts it in its place: run it alongside the current method for several closes, compare both with what actually happened, and decide on that evidence. The checkable tasks can be freeing up hours in the meantime."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with the last close. Ask the team to write down which tasks they did with AI, what they checked each result against and how often they had to correct it. That sheet will tell you more about the next step than any catalogue of use cases."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What are the most common uses of AI in finance?",
+            "respuesta": "According to a 2025 Gartner survey of 183 finance leaders, the most frequent among those already using AI are knowledge management, accounts payable automation, and error and anomaly detection. In practice that means searching policies and contracts, processing invoices and flagging suspicious payments before they are approved."
+          },
+          {
+            "pregunta": "Can AI run the month-end close on its own?",
+            "respuesta": "It is better not to set that as the goal. AI can classify transactions, suggest reconciliations, flag differences and draft commentary, and that shortens parts of the close. Estimates, judgement-based adjustments and final approval should stay with a named person, because the company answers for its accounts even when a tool proposed the entry."
+          },
+          {
+            "pregunta": "Is AI any good for cash flow forecasting?",
+            "respuesta": "It can be, but it is harder to prove. A forecasting error only surfaces weeks or months later, mixed up with changes in the market. The prudent route is to run it alongside your current method for several closes, compare both with the actual result, and base decisions on it only once it has shown it is more accurate."
+          },
+          {
+            "pregunta": "How long does AI take to pay back in a finance team?",
+            "respuesta": "Gartner puts the usual payback for simpler uses such as data extraction, payables and receivables automation or report creation at nine to ten months, in a survey published in September 2026. More complex uses generally take longer. Your own timeline depends on volume, the state of your data and the time you devote to review."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A CFO who sorts the portfolio this way will probably have less to show at the next presentation and more hours to spare at the next close. Of the AI uses your team has today, for how many could someone explain to an auditor how the answer was checked?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's review which AI uses deserve a place in your close",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
