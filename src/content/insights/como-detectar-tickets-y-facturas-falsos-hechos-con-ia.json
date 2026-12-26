@@ -1,0 +1,331 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-26",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "como-detectar-tickets-y-facturas-falsos-hechos-con-ia",
+    "titulo": "¿Cómo detectar tickets falsos hechos con IA?",
+    "entradilla": "Comprobando que la compra existió, porque la imagen del ticket ya no lo demuestra. Un gasto real deja rastro fuera de las manos de quien lo presenta: un cargo en una tarjeta, un comprobante registrado por el emisor, un viaje aprobado. Si ninguno de esos rastros aparece, hay que preguntar antes de reembolsar.",
+    "descripcion": "Comprobando el gasto y no la imagen: el pago, el emisor y el viaje dejan un rastro que un ticket inventado no tiene. Cuatro controles por capas.",
+    "linkedin": {
+      "texto": "Durante años, la foto de un ticket bastó para que una empresa devolviera el dinero.\n\nHoy esa foto se fabrica con una frase. Mirarla con más atención ayuda poco, y sospechar de toda la plantilla sale caro. Lo que sigue siendo difícil de inventar es el rastro que deja una compra real.\n\nCuatro controles para comprobar un gasto sin depender de su imagen.",
+      "hashtags": [
+        "IA",
+        "Finanzas",
+        "ControlInterno"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Comprobando que la compra existió, porque la imagen del ticket ya no lo demuestra. Un gasto real deja rastro fuera de las manos de quien lo presenta: un cargo en una tarjeta, un comprobante registrado por el emisor, un viaje aprobado. Si ninguno de esos rastros aparece, hay que preguntar antes de reembolsar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las notas de gastos funcionan con un acuerdo antiguo. La persona adelanta el dinero, guarda el ticket, lo fotografía y la empresa se lo devuelve. Quien aprueba mira la imagen, ve un restaurante, una fecha y un total razonable, y firma. Falsificar ese papel siempre fue posible, pero exigía cierta habilidad y un rato de trabajo, y eso frenaba a casi todo el mundo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ese freno desapareció. Cualquiera puede pedirle a un generador de imágenes un ticket arrugado, con su logotipo, sus impuestos y una mancha de café. El control que la empresa tenía escrito, «adjuntar comprobante», se sigue cumpliendo al pie de la letra y ya no comprueba nada."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Cómo detectamos los tickets y facturas falsos hechos con IA en las notas de gastos?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Cambiando lo que se revisa. En lugar de preguntar si la imagen parece auténtica, se pregunta si el gasto ocurrió, y eso se contesta con datos que no aporta la persona que cobra. En la práctica son tres comprobaciones:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "El pago: hay un cargo por ese importe, en esa fecha y en ese comercio.",
+          "El emisor: el negocio existe y, si emite comprobantes electrónicos, ese comprobante consta como válido.",
+          "El contexto: la persona estaba en esa ciudad, por un motivo de trabajo que alguien conocía."
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La mayoría de las empresas ya tiene esos datos. Suelen estar repartidos entre el banco, la agencia de viajes, la agenda y el programa de gastos, y nadie los cruza."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El tamaño del problema",
+        "texto": "El fraude en gastos ya era lento de descubrir antes de que la IA lo abaratara"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La asociación internacional de examinadores de fraude, ACFE, estudia cada dos años casos reales de fraude cometido por empleados. En su edición de 2026, los reembolsos de gastos aparecen en el 13 % de los casos, con una pérdida mediana de 36.000 dólares y unos 18 meses de duración antes de que alguien los descubra. Fuente: ACFE, Occupational Fraud 2026: A Report to the Nations."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Año y medio es mucho tiempo para algo que pasa por una aprobación cada mes. Se explica por el tamaño de cada pieza. Una cena de 60 dólares no llama la atención de nadie, y quien aprueba tiene otras cuarenta líneas delante y una reunión en diez minutos. El daño está en la repetición, y la repetición no se ve mirando tickets de uno en uno."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sobre esa base llega la IA. En una encuesta a 2.000 profesionales de Estados Unidos y Reino Unido, el 34 % admitió haber generado con IA algún recibo falso para un gasto de trabajo. Fuente: Emburse, encuesta realizada por Atomik Research, junio de 2026. Conviene leer el dato con cautela, porque Emburse vende software de gastos y la encuesta recoge lo que la gente declara. Aun con ese descuento, describe una conducta que ya no es rara."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Por qué no basta con mirar",
+        "texto": "Un detector de imágenes da una sospecha, y para rechazar un gasto hace falta una prueba"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La primera reacción suele ser comprar una herramienta que reconozca imágenes generadas. Puede ayudar a ordenar la cola de revisión, y tiene dos límites. El primero es técnico: algunos generadores dejan una marca en los datos internos del archivo, pero esa marca se pierde si alguien fotografía la pantalla y sube la foto. El segundo es de gestión. Si la herramienta señala como falso un ticket auténtico, la empresa habrá acusado a una persona honesta con un porcentaje como único argumento."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "También hay falsificaciones sin mala fe. Piensa en alguien que perdió el recibo de un taxi y lo recrea con IA para que el sistema le deje enviar la nota. El viaje fue real y el documento es falso. Un detector trata ese caso igual que una cena inventada. El cargo en la tarjeta los distingue en un minuto."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Un ticket dice lo que alguien quiere cobrar. Un cargo, un emisor y un viaje dicen lo que pasó.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El control por capas",
+        "texto": "Cuatro capas dejan pocos gastos que dependan solo de una foto"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El orden importa. Cada capa reduce lo que llega a la siguiente, de modo que la revisión humana se concentra en pocos casos y ninguna exige empezar comprando software."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Reducir los reembolsos",
+            "definicion": "Vuelos y hoteles se pagan de forma centralizada y los gastos frecuentes van con tarjeta de empresa. Así el dato del pago llega del banco. Para comidas menores, un importe fijo por día evita pedir tickets, previa consulta de su tratamiento fiscal en cada país."
+          },
+          {
+            "termino": "2. Pedir la prueba del pago",
+            "definicion": "Cuando alguien adelanta dinero, el reembolso por encima de cierto importe se acompaña del cargo correspondiente. Basta esa línea, con el resto de movimientos personales tapados. Los pagos en efectivo quedan como excepción, con un tope y un motivo."
+          },
+          {
+            "termino": "3. Verificar al emisor",
+            "definicion": "Donde hay factura electrónica, el comprobante se puede consultar en la administración tributaria. En Perú, por ejemplo, la SUNAT ofrece una consulta pública de validez con los datos del documento. Conviene hacerlo con todas las facturas de importe alto y con una muestra del resto."
+          },
+          {
+            "termino": "4. Buscar el patrón",
+            "definicion": "Una vez al mes, alguien de finanzas mira los gastos por persona y por comercio: importes justo por debajo del límite, el mismo local en ciudades distintas, numeraciones repetidas, fechas en que la persona estaba de vacaciones. Una hoja de cálculo alcanza para empezar."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Queda un hueco que hay que conocer. El cargo en la tarjeta demuestra que hubo una compra, y no dice si fue una cena con un cliente o un cumpleaños familiar. Eso solo lo puede juzgar el jefe directo, que sabe quién visitaba a quién. Por eso su aprobación debería responder a una sola pregunta, si ese gasto tenía sentido para el trabajo, y dejar la autenticidad del documento a los otros controles."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La conversación",
+        "texto": "La regla tiene que ser clara antes del primer caso, porque después parece una persecución"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Imagina que finanzas encuentra tres tickets dudosos de una misma persona. Si la política solo dice «adjuntar comprobante», empieza una discusión sobre qué estaba permitido. Es mejor escribir dos frases ahora: que recrear o alterar un comprobante está prohibido, aunque el gasto sea real, y que quien pierda un ticket puede declararlo sin castigo, con un formulario corto y la prueba del pago. La segunda frase quita la excusa más común para romper la primera."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Y cuando aparezca una duda, el primer paso es pedir el cargo. Muchos casos se cierran ahí. Los que no se cierran pasan a Recursos Humanos y a asesoría laboral con hechos comprobables, que es muy distinto de llegar con una captura marcada como sospechosa."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por el último trimestre. Separa los gastos reembolsados que solo tienen una imagen como respaldo, sin cargo de empresa ni comprobante electrónico. Suma cuánto dinero representan y quién los aprobó. Esa cifra es tu exposición real, y dice qué capa conviene poner primero."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Cómo saber si un ticket está hecho con IA?",
+            "respuesta": "Mirarlo no basta, porque las imágenes generadas ya imitan arrugas, sombras y logotipos. Hay señales útiles, como sumas que no cuadran, impuestos mal calculados o direcciones inexistentes, pero solo levantan una sospecha. La comprobación fiable es buscar el cargo en la tarjeta, verificar al emisor y confirmar que la persona estaba allí por trabajo."
+          },
+          {
+            "pregunta": "¿Sirven los detectores de imágenes para revisar notas de gastos?",
+            "respuesta": "Sirven para decidir qué revisar primero, no para rechazar un gasto por sí solos. Pueden fallar cuando alguien fotografía una pantalla o cuando el archivo pierde sus datos internos, y también pueden señalar un ticket auténtico. Antes de negar un reembolso o abrir un expediente, la empresa necesita una comprobación independiente, como el cargo bancario."
+          },
+          {
+            "pregunta": "¿Qué hacemos si un empleado presenta un ticket falso?",
+            "respuesta": "Primero, pedir la prueba del pago y escuchar la explicación, porque puede ser un recibo perdido y recreado de un gasto real. Si el gasto no existió, conviene conservar los documentos, revisar los reembolsos anteriores de esa persona y consultar a Recursos Humanos y a asesoría laboral antes de sancionar. La respuesta debe apoyarse en una política que ya estuviera comunicada."
+          },
+          {
+            "pregunta": "¿Cómo controla los gastos una empresa pequeña sin comprar software?",
+            "respuesta": "Con tres medidas: pagar vuelos, hoteles y gastos frecuentes con medios de la empresa, pedir el cargo bancario en los reembolsos que superen cierto importe y revisar una vez al mes los gastos por persona en una hoja de cálculo. Con eso, pocos gastos dependen solo de una foto, y la revisión se concentra en ellos."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una empresa que comprueba el gasto puede permitirse confiar en su gente, porque la confianza deja de ser el único control. Si mañana desapareciera la foto del ticket de su proceso, ¿con qué demostraría su equipo de finanzas que el gasto ocurrió?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué controles de su operación dependen todavía de una imagen",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "how-to-detect-ai-generated-fake-receipts-and-invoices",
+    "titulo": "How do you catch AI-generated fake receipts?",
+    "entradilla": "By checking that the purchase happened, because a picture of the receipt no longer shows it did. A real expense leaves a trail the claimant does not control: a card charge, a document the issuer has registered, an approved trip. If none of those turns up, ask before you reimburse.",
+    "descripcion": "Check the expense, not the image. The payment, the issuer and the trip leave a trail an invented receipt does not have. Four layers of control.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "By checking that the purchase happened, because a picture of the receipt no longer shows it did. A real expense leaves a trail the claimant does not control: a card charge, a document the issuer has registered, an approved trip. If none of those turns up, ask before you reimburse."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Expense claims run on an old bargain. You pay up front, keep the receipt, photograph it, and the company pays you back. The approver glances at the image, sees a restaurant, a date and a sensible total, and signs. Faking that slip of paper was always possible, but it took some skill and a bit of time, and that was enough to put most people off."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That deterrent has gone. Anyone can ask an image generator for a crumpled receipt, complete with logo, tax lines and a coffee stain. The control written into the policy, \"attach a receipt\", is still being followed to the letter, and it no longer checks anything."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "How do we detect AI-generated receipts and invoices in expense claims?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "By changing what gets reviewed. Stop asking whether the image looks authentic and ask whether the expense took place, using data that does not come from the person being paid. In practice that means three checks:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "The payment: there is a charge for that amount, on that date, at that merchant.",
+          "The issuer: the business exists and, where it issues electronic invoices, this one is on record as valid.",
+          "The context: the person was in that city, for a work reason somebody knew about."
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Most companies already hold this data. It tends to be scattered across the bank, the travel agency, the calendar and the expense tool, and nobody puts it side by side."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The size of it",
+        "texto": "Expense fraud was slow to surface even before AI made it cheap"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Every two years the Association of Certified Fraud Examiners studies real cases of fraud committed by employees. In its 2026 edition, expense reimbursement schemes appear in 13% of cases, with a median loss of $36,000 and around 18 months before anyone finds them. Source: ACFE, Occupational Fraud 2026: A Report to the Nations."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Eighteen months is a long time for something that goes through approval every month. The size of each item explains it. A $60 dinner catches nobody's eye, and the approver has forty more lines to get through and a meeting in ten minutes. The damage is in the repetition, and you cannot see repetition by looking at receipts one at a time."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "AI arrives on top of that. In a survey of 2,000 professionals in the United States and the United Kingdom, 34% admitted to having used AI to generate a fake receipt for a business expense. Source: Emburse, survey conducted by Atomik Research, June 2026. Read the figure with care: Emburse sells expense software, and the survey records what people say they did. Even allowing for that, it describes behaviour that is no longer unusual."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Why looking harder falls short",
+        "texto": "An image detector gives you a suspicion, and refusing a claim takes evidence"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The first instinct is to buy a tool that recognises generated images. It can help you sort the review queue, and it has two limits. The first is technical: some generators leave a marker in the file's metadata, but the marker is lost as soon as someone photographs the screen and uploads the photo. The second is about management. If the tool flags a genuine receipt as fake, the company has accused an honest person with a probability score as its only argument."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Some fakes are made without bad intent, too. Think of someone who lost a taxi receipt and recreated it with AI so the system would accept the claim. The ride was real and the document is false. A detector treats that case exactly like an invented dinner. The card charge tells them apart in a minute."
+      },
+      {
+        "tipo": "cita",
+        "texto": "A receipt says what someone wants to be paid. A charge, an issuer and a trip say what happened.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Layered control",
+        "texto": "Four layers leave few expenses resting on a photo alone"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The order matters. Each layer cuts down what reaches the next, so human review is spent on a handful of cases, and none of them requires you to start by buying software."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Reimburse less",
+            "definicion": "Pay for flights and hotels centrally and put frequent expenses on a company card, so the payment data comes from the bank. For small meals, a fixed daily allowance removes the need for receipts, once you have checked how each country taxes it."
+          },
+          {
+            "termino": "2. Ask for proof of payment",
+            "definicion": "When someone pays out of pocket, claims above a set amount come with the matching charge. That single line is enough, with other personal transactions covered up. Cash stays an exception, with a cap and a stated reason."
+          },
+          {
+            "termino": "3. Verify the issuer",
+            "definicion": "Where electronic invoicing exists, the document can be looked up with the tax authority. In Peru, for instance, SUNAT offers a public validity check using the details on the document. Do it for every high-value invoice and for a sample of the rest."
+          },
+          {
+            "termino": "4. Look for the pattern",
+            "definicion": "Once a month, someone in finance reviews spending by person and by merchant: amounts just under the limit, the same venue in different cities, repeated receipt numbers, dates when the person was on holiday. A spreadsheet will do to begin with."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "One gap remains, and you should know about it. A card charge shows there was a purchase. It cannot say whether it was dinner with a client or a family birthday. Only the line manager can judge that, because they know who was visiting whom. So their approval should answer one question, whether the expense made sense for the job, and leave the authenticity of the document to the other controls."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The conversation",
+        "texto": "Set the rule before the first case, or it will feel like a witch hunt"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Suppose finance finds three doubtful receipts from the same person. If the policy only says \"attach a receipt\", you are in for an argument about what was allowed. Better to write two sentences now: that recreating or altering a receipt is forbidden, even when the expense is real, and that anyone who loses one can say so without penalty, using a short form and proof of payment. The second sentence takes away the most common excuse for breaking the first."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "When a doubt does come up, start by asking for the charge. Many cases end there. Those that do not can go to HR and employment counsel with facts that can be checked, which is a very different thing from turning up with a screenshot marked suspicious."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with the last quarter. Pull out the reimbursed expenses backed by nothing but an image, with no company charge and no electronic invoice. Add up how much money they represent and who approved them. That figure is your real exposure, and it tells you which layer to put in first."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "How can you tell if a receipt was made with AI?",
+            "respuesta": "Looking at it is not enough, because generated images now imitate creases, shadows and logos. There are useful signs, such as totals that do not add up, miscalculated tax or addresses that do not exist, but they only raise a suspicion. The reliable check is to find the card charge, verify the issuer and confirm the person was there for work."
+          },
+          {
+            "pregunta": "Do AI image detectors work for expense claims?",
+            "respuesta": "They help you decide what to review first, but they should not reject a claim on their own. They can miss a fake when someone photographs a screen or the file loses its metadata, and they can flag a genuine receipt. Before refusing a reimbursement or opening a case, the company needs independent evidence, such as the bank charge."
+          },
+          {
+            "pregunta": "What should we do if an employee submits a fake receipt?",
+            "respuesta": "First ask for proof of payment and hear the explanation, since it may be a lost receipt recreated for a real expense. If the expense never happened, keep the documents, review that person's earlier claims and speak to HR and employment counsel before taking disciplinary action. The response should rest on a policy that had already been communicated."
+          },
+          {
+            "pregunta": "How can a small company control expenses without buying software?",
+            "respuesta": "With three measures: pay for flights, hotels and frequent expenses through company accounts, ask for the bank charge on claims above a set amount, and review spending by person once a month in a spreadsheet. That leaves few expenses resting on a photo alone, and lets you concentrate the review on those."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A company that checks the expense can afford to trust its people, because trust is no longer the only control it has. If the photo of the receipt vanished from your process tomorrow, how would your finance team show that the expense took place?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's review which of your controls still depend on an image",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
