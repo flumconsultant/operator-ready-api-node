@@ -1,0 +1,325 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-27",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "agentic-work",
+  "formato": "framework",
+  "es": {
+    "slug": "que-hacer-si-se-cae-la-ia-de-la-que-dependen-los-procesos",
+    "titulo": "¿Qué hacer si se cae la IA de la empresa?",
+    "entradilla": "Decidir antes cuánto puede esperar cada proceso. Los que aguantan un día se dejan en cola. Los que aguantan unas horas necesitan una forma manual que alguien haya practicado. Solo los que no pueden parar justifican pagar un segundo proveedor, y suelen ser pocos.",
+    "descripcion": "Decide cuánto puede esperar cada proceso: unos van a cola, otros a mano y solo unos pocos justifican pagar un segundo proveedor de IA.",
+    "linkedin": {
+      "texto": "Cuando se cae un servicio de IA, la primera reacción es pedir un segundo proveedor para todo.\n\nSale caro, y deja sin responder lo que de verdad ordena el gasto: cuánto puede esperar cada proceso. Un resumen interno aguanta hasta mañana. Un cliente con un pago bloqueado, no.\n\nCómo separar lo que merece respaldo de lo que solo necesita una cola y un aviso.",
+      "hashtags": [
+        "IA",
+        "Operaciones",
+        "ContinuidadDeNegocio"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Decidir antes cuánto puede esperar cada proceso. Los que aguantan un día se dejan en cola. Los que aguantan unas horas necesitan una forma manual que alguien haya practicado. Solo los que no pueden parar justifican pagar un segundo proveedor, y suelen ser pocos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La IA entró en muchas empresas como una ayuda individual. Si el asistente no respondía, la persona escribía el correo por su cuenta y seguía con su día. Después esa misma tecnología pasó a clasificar solicitudes, leer facturas y contestar a clientes dentro de un proceso, y ahí una interrupción ya no la absorbe una persona. Se acumula en una cola que quizá nadie está mirando."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El 3 de septiembre de 2026 ChatGPT, Claude y Grok tuvieron interrupciones que se solaparon durante parte del día. Fuente: The Register, 3 de septiembre de 2026. El servicio volvió en cuestión de horas. Para quien redactaba una presentación fue una molestia. Para un proceso que dependía de uno de esos modelos, la pregunta era qué hacer con los casos que seguían entrando."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Qué hacemos si se cae la IA de la que dependen nuestros procesos?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que se haya decidido para cada proceso cuando todo funcionaba. Esa decisión sale de una sola pregunta, que contesta el responsable del proceso y no el área de tecnología: ¿cuánto tiempo puede estar parado antes de que el daño sea serio? Con esa respuesta, las primeras acciones del día de la caída son sencillas:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Confirmar que el servicio no responde y avisar a los equipos afectados, para que nadie pierda la mañana reintentando.",
+          "Pasar cada proceso al modo que ya tenía asignado: esperar, hacerlo a mano o cambiar de proveedor.",
+          "Anotar qué casos quedaron a medias, porque serán los difíciles cuando el servicio vuelva."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El punto de partida",
+        "texto": "Las empresas temen la caída y pocas saben qué procesos se llevaría por delante"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En un estudio con 1.000 altos ejecutivos, el 81 % dijo que una interrupción de siete días de su principal proveedor de IA sería grave o crítica, y solo el 9 % dijo entender muy bien sus dependencias de proveedores, modelos e infraestructura. Fuente: IBM Institute for Business Value, junio de 2026. IBM vende soluciones en este terreno y conviene leerlo con ese dato presente. Aun así, la distancia entre las dos cifras describe algo reconocible: se teme el problema en general y se desconoce en particular."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Se desconoce porque muchas dependencias no figuran en ningún contrato de IA. Imagina una empresa que contrató un programa de atención al cliente, otro de selección y otro de gastos. Los tres pueden usar por dentro el mismo modelo. En la lista de compras hay tres proveedores, y el día de la caída se comportan como uno solo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El límite del segundo proveedor",
+        "texto": "Un segundo proveedor sin probar es un gasto que tranquiliza y no un respaldo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tener otro proveedor es razonable en algunos procesos, pero no resuelve el problema por sí solo. La misma instrucción produce respuestas distintas en dos modelos. Un agente ajustado durante meses para clasificar reclamos con uno puede clasificar peor con otro, y el peor momento para descubrirlo es una tarde con la cola llena. También hace falta que el segundo proveedor esté autorizado a recibir esos datos, con su contrato firmado y su revisión de seguridad hecha."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Además, las caídas pueden coincidir, como ocurrió en septiembre. Y si los dos proveedores funcionan sobre la misma nube, una avería en esa nube puede afectar a ambos. Por eso el segundo proveedor sirve para los procesos que no pueden parar, siempre que se pruebe con casos reales cada cierto tiempo y que detrás quede todavía una salida manual."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El respaldo de un proceso se decide por el tiempo que puede esperar, no por lo avanzada que sea la IA que lo ejecuta.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco",
+        "texto": "Tres modos de respaldo bastan para ordenar casi todos los procesos"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los plazos cambian en cada empresa. Lo que se mantiene es el orden: se empieza por el modo más barato y solo se sube al siguiente cuando el responsable del proceso puede explicar qué daño causa esperar."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Esperar",
+            "definicion": "Para lo que aguanta un día o más: resúmenes internos, informes, clasificación de documentos sin fecha límite. Los casos se guardan en una cola y se procesan al volver el servicio. Cuesta casi nada, pero exige que la cola exista, que no pierda casos y que alguien vea cuánto crece."
+          },
+          {
+            "termino": "2. Hacerlo a mano",
+            "definicion": "Para lo que aguanta unas horas: facturas que vencen hoy, solicitudes con un plazo prometido. Hace falta una versión reducida del proceso, que cubra lo urgente y deje el resto, con las personas asignadas y los accesos activos. Importa porque a mano no se podrá atender todo el volumen."
+          },
+          {
+            "termino": "3. Cambiar de proveedor",
+            "definicion": "Para lo que no puede parar: un cliente con un pago bloqueado, un control que detiene la operación. El segundo proveedor ya está contratado, autorizado y probado con los mismos casos que el primero. Es el modo más caro, porque se mantiene todo el año para usarse unas pocas horas."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en un equipo de devoluciones. El agente que responde dudas generales puede dejar paso a un mensaje claro con un plazo de respuesta. El que propone reembolsos puede pasar a dos personas que atiendan primero los importes altos. El informe semanal de motivos espera. Es un solo equipo con tres procesos y dos modos distintos, y ninguno necesitó otro contrato."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La salida manual",
+        "texto": "El trabajo a mano solo funciona como respaldo si alguien lo sigue practicando"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Muchos planes terminan en la frase «se hará manualmente». Un año después de automatizar, esa frase puede ser falsa. Quien conocía las reglas cambió de puesto, la plantilla antigua ya no refleja la política vigente y el equipo se dimensionó para revisar excepciones, no para tramitar todo el volumen."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La forma de comprobarlo es ensayar. Una vez por trimestre, el equipo tramita a mano una muestra de casos durante una hora, sin la IA. Se ve enseguida cuántos salen, qué acceso falta y qué regla solo conocía el agente. Ese número, casos por hora y persona, dice cuánto trabajo urgente se puede sostener de verdad."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La vuelta",
+        "texto": "Cuando el servicio regresa empieza la parte que casi ningún plan recoge"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Al volver la IA, encuentra una cola de casos atrasados y otros que una persona ya resolvió. Si el sistema los procesa todos, un cliente puede recibir dos respuestas o un proveedor dos pagos. Por eso cada caso atendido a mano se marca en el mismo sistema que lee el agente, y la cola se libera por partes, con los pagos y los envíos revisados por una persona hasta comprobar que no hay duplicados."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría con una hoja de una página. Una fila por cada proceso que hoy usa IA y cuatro columnas: qué modelo hay debajo, cuánto puede esperar, qué modo le toca y quién lo activa. Las filas en las que nadie sepa contestar la segunda columna son las primeras que hay que hablar con el negocio."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué debe hacer una empresa cuando se cae ChatGPT u otro servicio de IA?",
+            "respuesta": "Confirmar la caída en la página de estado del proveedor, avisar a los equipos y pasar cada proceso al modo previsto: esperar en cola, hacerse a mano o cambiar a otro proveedor. También conviene registrar los casos que quedaron a medias. Si esos modos no estaban decididos, lo prudente es atender primero lo que afecta a clientes, pagos y plazos legales."
+          },
+          {
+            "pregunta": "¿Necesita mi empresa un segundo proveedor de IA por si falla el primero?",
+            "respuesta": "Solo para los procesos que no pueden parar unas horas sin un daño serio. En ellos, el segundo proveedor tiene que estar contratado, autorizado para recibir los datos y probado con casos reales, porque dos modelos responden distinto a la misma instrucción. Para el resto suele bastar con una cola de espera o con una versión manual reducida del proceso."
+          },
+          {
+            "pregunta": "¿Cómo se hace un plan de contingencia para la IA?",
+            "respuesta": "Se listan los procesos que usan IA, incluida la que viene dentro de programas de terceros, y se anota cuánto puede esperar cada uno. Después se asigna un modo de respaldo, una persona que lo activa y la forma de recuperar los casos atrasados. El plan se ensaya al menos una vez, porque los accesos y las reglas que faltan solo aparecen al probarlo."
+          },
+          {
+            "pregunta": "¿Responde el proveedor de IA por las pérdidas si el servicio se cae?",
+            "respuesta": "Depende del contrato, y hay que leerlo antes de necesitarlo. Conviene revisar si existe un compromiso de disponibilidad, si se aplica al plan contratado, qué compensación prevé y qué daños excluye. Es habitual que la compensación sea un crédito sobre la factura, que no cubre las ventas perdidas ni los plazos incumplidos. Esa diferencia la asume la empresa."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Una empresa que sabe cuánto puede esperar cada proceso gasta en respaldo donde hace falta y acepta con calma que lo demás se detenga unas horas. Si mañana a las diez dejara de responder el modelo que más usa su operación, ¿quién decidiría qué se hace primero, y con qué lista en la mano?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué procesos de su operación necesitan respaldo y cuáles pueden esperar",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "what-to-do-when-the-ai-your-processes-depend-on-goes-down",
+    "titulo": "What if the AI your business relies on goes down?",
+    "entradilla": "Decide in advance how long each process can wait. The ones that can hold for a day go into a queue. The ones that can hold for a few hours need a manual version somebody has practised. Only those that cannot stop justify paying for a second provider, and there are usually few of them.",
+    "descripcion": "Decide how long each process can wait. Some queue, some go manual, and only a few justify paying for a second AI provider.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Decide in advance how long each process can wait. The ones that can hold for a day go into a queue. The ones that can hold for a few hours need a manual version somebody has practised. Only those that cannot stop justify paying for a second provider, and there are usually few of them."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In many companies AI arrived as a personal aid. If the assistant was down, you wrote the email yourself and got on with your day. Then the same technology moved inside the process, sorting requests, reading invoices and answering customers. An interruption there is no longer absorbed by one person. It builds up in a queue that perhaps nobody is watching."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "On 3 September 2026, ChatGPT, Claude and Grok had outages that overlapped for part of the day. Source: The Register, 3 September 2026. Service was back within hours. For someone drafting a presentation it was an annoyance. For a process that ran on one of those models, the question was what to do with the cases that kept coming in."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "What do we do if the AI our processes depend on goes down?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Whatever you decided for each process while everything was working. That decision comes from a single question, and it belongs to the process owner rather than to IT: how long can this stop before the damage is serious? Once you have the answer, the first moves on the day are simple:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Confirm the service is down and tell the teams affected, so nobody spends the morning hitting retry.",
+          "Switch each process to the mode it was already assigned: wait, go manual or change provider.",
+          "Write down which cases were left half finished, because they will be the hard ones when service returns."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Where companies stand",
+        "texto": "Companies fear the outage, and few know which processes it would take with it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In a study of 1,000 senior executives, 81% said a seven-day outage at their main AI vendor would be severe or critical, and only 9% said they had an excellent understanding of their dependencies across vendors, models and infrastructure. Source: IBM Institute for Business Value, June 2026. IBM sells in this market, so read it with that in mind. Even so, the distance between the two figures is familiar: the problem is feared in general and unknown in detail."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "It stays unknown because many dependencies never appear in an AI contract. Imagine a company that bought one tool for customer service, another for hiring and a third for expenses. All three may run on the same underlying model. Procurement sees three suppliers. On the day of the outage they behave like one."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The limits of a second provider",
+        "texto": "An untested second provider buys peace of mind, and very little backup"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A second provider makes sense for some processes, but it does not settle the matter. The same instruction produces different answers on two models. An agent tuned for months to sort complaints on one may sort them worse on another, and an afternoon with a full queue is a bad time to find out. The second provider also has to be cleared to receive that data, with the contract signed and the security review done."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Outages can also coincide, as they did in September. And if both providers run on the same cloud, a fault in that cloud can reach both. So a second provider suits the processes that cannot stop, as long as you test it regularly with real cases and still keep a manual way out behind it."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Choose the backup for a process by how long it can wait, not by how advanced the AI running it is.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The framework",
+        "texto": "Three backup modes are enough to sort almost every process"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The time limits differ from company to company. The order does not: start with the cheapest mode, and move up only when the process owner can explain what harm waiting would do."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Wait",
+            "definicion": "For work that can hold for a day or more: internal summaries, reports, sorting documents with no deadline. Cases sit in a queue and run when service returns. It costs next to nothing, but the queue has to exist, it must not lose cases, and somebody has to see how fast it is growing."
+          },
+          {
+            "termino": "2. Go manual",
+            "definicion": "For work that can hold for a few hours: invoices due today, requests with a promised turnaround. You need a cut-down version of the process that covers what is urgent and leaves the rest, with people assigned and access working. That matters because you will not get through full volume by hand."
+          },
+          {
+            "termino": "3. Change provider",
+            "definicion": "For work that cannot stop: a customer with a blocked payment, a check that holds up the operation. The second provider is already contracted, cleared and tested on the same cases as the first. This is the most expensive mode, because you maintain it all year to use it for a few hours."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Think of a returns team. The agent that answers general questions can give way to a clear message with a response time. The one that proposes refunds can hand over to two people who take the large amounts first. The weekly report on return reasons waits. That is one team with three processes and two different modes, and none of them needed another contract."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The manual way out",
+        "texto": "Manual work only counts as a backup if somebody still practises it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Plenty of plans end with the words \"to be handled manually\". A year after automating, that may no longer be true. The person who knew the rules has changed jobs, the old template does not match current policy, and the team is now sized to review exceptions rather than to process the full load."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The way to find out is to rehearse. Once a quarter, the team works a sample of cases by hand for an hour, without the AI. You soon see how many get done, which access is missing and which rule only the agent knew. That number, cases per person per hour, tells you how much urgent work you can really sustain."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Coming back",
+        "texto": "When service returns, the part most plans leave out begins"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The AI comes back to a queue of overdue cases mixed with others a person has already closed. If the system runs them all, a customer may get two replies or a supplier two payments. So every case handled by hand is marked in the same system the agent reads, and the queue is released in batches, with a person checking payments and outgoing messages until it is clear nothing is being duplicated."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with a single page. One row for each process that uses AI today, and four columns: which model sits underneath, how long it can wait, which mode applies and who triggers it. The rows where nobody can fill in the second column are the first ones to take to the business."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What should a company do when ChatGPT or another AI service goes down?",
+            "respuesta": "Confirm the outage on the provider's status page, tell the teams affected and switch each process to its planned mode: wait in a queue, go manual or move to another provider. Keep a record of cases left half finished. If those modes were never decided, deal first with anything that touches customers, payments or legal deadlines."
+          },
+          {
+            "pregunta": "Do we need a second AI provider in case the first one fails?",
+            "respuesta": "Only for processes that cannot stop for a few hours without serious harm. For those, the second provider has to be contracted, cleared to receive the data and tested on real cases, because two models answer the same instruction differently. For everything else, a queue or a cut-down manual version of the process is usually enough."
+          },
+          {
+            "pregunta": "How do you write a contingency plan for AI?",
+            "respuesta": "List the processes that use AI, including AI built into third-party software, and note how long each one can wait. Then assign a backup mode, a person who triggers it and a way to clear the backlog afterwards. Rehearse the plan at least once, because missing access and forgotten rules only show up when you try it."
+          },
+          {
+            "pregunta": "Is the AI provider liable for our losses during an outage?",
+            "respuesta": "It depends on the contract, and the time to read it is before you need it. Check whether there is an uptime commitment, whether it applies to your plan, what compensation it offers and which losses it excludes. Compensation is commonly a credit against your bill, which does not cover lost sales or missed deadlines. Your company carries that difference."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A company that knows how long each process can wait spends on backup where it is needed, and can live with the rest stopping for a few hours. If the model your operation uses most stopped responding at ten tomorrow morning, who would decide what comes first, and what list would they be working from?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's work out which of your processes need backup and which can wait",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
