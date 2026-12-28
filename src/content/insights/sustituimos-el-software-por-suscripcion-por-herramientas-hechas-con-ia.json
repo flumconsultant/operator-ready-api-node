@@ -1,0 +1,317 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-28",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "value-adoption",
+  "formato": "framework",
+  "es": {
+    "slug": "sustituimos-el-software-por-suscripcion-por-herramientas-hechas-con-ia",
+    "titulo": "¿Cambiar el software de pago por uno propio con IA?",
+    "entradilla": "En algunos casos sí, y casi nunca en los sistemas principales. Conviene sustituir una suscripción cuando el equipo usa una parte pequeña de ella, esa parte cambia poco y la herramienta no guarda el registro oficial de nada. En el resto, la cuota paga un mantenimiento que la empresa tendría que asumir.",
+    "descripcion": "Sí, cuando se usa una parte pequeña y estable y la herramienta no guarda registros oficiales. En el resto, la cuota paga el mantenimiento.",
+    "linkedin": {
+      "texto": "Construir una herramienta con IA puede llevar una semana. Mantenerla dura mientras alguien la use.\n\nPor eso la comparación habitual engaña: pone la cuota anual del software frente al trabajo de crearlo, y deja fuera a quien lo arregla, lo actualiza y responde cuando falla.\n\nCuatro pruebas para decidir qué suscripciones se pueden cancelar y cuáles conviene renovar.",
+      "hashtags": [
+        "IA",
+        "Software",
+        "Estrategia"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "En algunos casos sí, y casi nunca en los sistemas principales. Conviene sustituir una suscripción cuando el equipo usa una parte pequeña de ella, esa parte cambia poco y la herramienta no guarda el registro oficial de nada. En el resto, la cuota paga un mantenimiento que la empresa tendría que asumir."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante años la respuesta fue sencilla. Hacer software propio era lento y caro, así que se pagaba una cuota por usuario y se aceptaba que la herramienta trajera muchas funciones que nadie iba a abrir. Con los asistentes de programación esa cuenta cambió. Una persona del equipo puede tener en pocos días una versión funcional de lo que la empresa lleva años alquilando, y la pregunta aparece en cuanto llega la siguiente renovación."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ya hay empresas que actúan en consecuencia. En la encuesta global de McKinsey, el 32 % de los participantes dijo que su organización había descartado comprar al menos un producto o una función de software porque pudo construirlo internamente con herramientas de programación con agentes. Fuente: McKinsey, «The state of AI in 2026», encuesta a 1.719 personas entre mayo y junio de 2026. Conviene leer bien el dato: habla de compras que no se hicieron. Cancelar algo que ya funciona es una decisión distinta, porque hay datos dentro, personas acostumbradas y procesos conectados."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Sustituimos el software que pagamos por suscripción por herramientas propias hechas con IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Herramienta por herramienta, y empezando por las periféricas. Plantearlo como una política general, a favor o en contra, lleva a errores en los dos sentidos: se siguen pagando licencias que un formulario resolvería, o se intenta reemplazar un sistema del que depende el cierre contable. Estas señales indican que una suscripción merece la revisión:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "El equipo usa dos o tres funciones y las demás no las ha abierto nunca.",
+          "Los datos salen cada semana a una hoja de cálculo porque la herramienta no se adapta al proceso.",
+          "La cuota sube por número de usuarios, aunque la mayoría solo entra a consultar.",
+          "Si la herramienta dejara de funcionar un día, el trabajo se retrasaría y nada más."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La cuenta que engaña",
+        "texto": "La cuota paga sobre todo el trabajo que nadie ve después de instalar"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La comparación que suele llegar al comité pone la cuota anual a un lado y los días de construcción al otro. Con esos dos números, construir gana casi siempre. Falta lo que ocurre a partir del segundo mes: corregir errores, aplicar parches de seguridad, hacer copias, gestionar accesos, atender dudas y adaptar la herramienta cada vez que cambia un sistema al que está conectada. Con una suscripción, la mayor parte de ese trabajo la hace el proveedor y su coste se reparte entre todos sus clientes."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Imagina un área de operaciones que reemplaza su programa de aprobación de compras. La primera versión pide el importe, avisa al jefe y guarda la respuesta. Funciona. Después alguien se va de vacaciones y hace falta delegar la firma. Luego auditoría pide ver quién aprobó qué y cuándo. Más tarde cambia el directorio de empleados y los avisos dejan de llegar. Cada petición es razonable y pequeña, y juntas explican por qué el programa original tenía tantas pantallas."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La IA también abarata parte de ese mantenimiento, y es justo contarlo. Lo que no hace es decidir qué arreglo va primero, comprobar que el cambio no rompió otra cosa o contestar el teléfono cuando el equipo no puede trabajar. Para eso hace falta una persona con horas asignadas, y esas horas son el número que falta en la comparación."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Cancelar una suscripción es contratar a la propia empresa como proveedor de software.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco",
+        "texto": "Cuatro pruebas separan lo que se puede sustituir de lo que conviene renovar"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las pruebas van en este orden porque la primera descarta muchos casos sin necesidad de hacer números. Una herramienta es buena candidata cuando pasa las cuatro."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Registro",
+            "definicion": "Si la herramienta guarda la versión oficial de algo (la contabilidad, la nómina, los contratos, el historial de clientes), se queda. Importa porque un fallo ahí puede no verse durante meses, y reconstruir un dato perdido cuesta más que cualquier cuota."
+          },
+          {
+            "termino": "2. Uso",
+            "definicion": "Qué parte se usa de verdad, mirando los registros de actividad y no la opinión de quien la contrató. Si son dos o tres funciones, se puede reproducir solo eso. Si cada área usa una parte distinta, sustituirla equivale a construir varias herramientas."
+          },
+          {
+            "termino": "3. Cambio",
+            "definicion": "Con qué frecuencia cambian las reglas que aplica. Un tablero interno puede seguir igual dos años. Un programa que calcula impuestos cambia cuando cambia la norma, y alguien tendría que seguir esa norma y actualizarlo a tiempo."
+          },
+          {
+            "termino": "4. Dueño",
+            "definicion": "Quién la mantiene, con nombre, horas al mes y un sustituto. Si la respuesta es la persona que la construyó en sus ratos libres, la empresa cambia un proveedor con contrato por un empleado que puede irse."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con estas pruebas, los candidatos habituales se parecen entre sí: formularios de solicitud, tableros de seguimiento, avisos entre sistemas, pequeñas bases de consulta. El ERP, la nómina y la facturación quedan fuera desde la primera. El CRM suele quedar fuera también, aunque a veces sí se puede sustituir un complemento que se paga aparte."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La vía intermedia",
+        "texto": "Muchas veces basta con construir alrededor del sistema y pagar menos por él"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Entre renovar todo y cancelar todo hay una opción que se discute poco. El sistema principal se mantiene como registro, y las pantallas o informes que el equipo necesita se construyen encima, leyendo sus datos. Piensa en un programa de gestión de proyectos con cientos de usuarios que solo entran a ver el estado de una entrega. Un tablero propio les da esa vista, y las licencias se reducen a quienes de verdad editan. Antes hay que leer el contrato, porque algunos proveedores limitan o cobran el acceso indirecto a los datos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Tener una alternativa viable también cambia la conversación de la renovación. Un prototipo que cubre lo que el equipo usa, junto con los datos de uso, permite pedir menos licencias o un plan inferior con argumentos concretos. En ocasiones ese es todo el ahorro que hacía falta, y se consigue sin mantener nada nuevo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El cambio",
+        "texto": "La suscripción se cancela al final, cuando la herramienta propia ya aguantó un ciclo completo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El calendario del contrato empuja a hacerlo al revés: vence en marzo, así que en marzo se apaga. Es más seguro que las dos convivan durante un ciclo entero del proceso, con su cierre de mes, sus excepciones y sus ausencias. En ese tiempo se comprueba que los resultados coinciden, se exporta el historial en un formato legible y se confirma que alguien distinto del autor puede arreglar un fallo. Si no hay tiempo para eso antes del vencimiento, suele compensar negociar una prórroga corta."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Yo empezaría por las suscripciones que vencen en los próximos seis meses. Pásalas por las cuatro pruebas y elige una sola, la más periférica de las que las superen. Anota durante un trimestre las horas que consume mantener su reemplazo. Con ese dato propio, la segunda decisión ya no depende de lo que prometa nadie."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Puede una empresa reemplazar su software por suscripción con herramientas hechas con IA?",
+            "respuesta": "Sí, en herramientas periféricas de las que usa pocas funciones, como formularios, tableros internos o avisos entre sistemas. La condición es que no guarden el registro oficial de nada y que tengan una persona asignada para mantenerlas. En sistemas como la contabilidad, la nómina o la facturación el riesgo suele superar al ahorro, y conviene renovarlos."
+          },
+          {
+            "pregunta": "¿Cuánto cuesta mantener una herramienta propia hecha con IA?",
+            "respuesta": "Depende de cuántos sistemas conecta, cuántas personas la usan y con qué frecuencia cambian sus reglas. La cuenta debe incluir las horas de quien corrige errores y atiende dudas, el alojamiento, la seguridad, las copias y el consumo de IA si la herramienta la usa al funcionar. La forma más fiable de saberlo es medir esas horas durante un trimestre en una herramienta pequeña."
+          },
+          {
+            "pregunta": "¿Qué software no conviene sustituir por uno propio?",
+            "respuesta": "El que guarda registros oficiales, el que aplica normas que cambian y el que detiene la operación si falla. Ahí entran normalmente el ERP, la contabilidad, la nómina, la facturación y las herramientas de seguridad. En esos casos la cuota cubre actualizaciones y soporte que una empresa mediana difícilmente puede igualar con su equipo."
+          },
+          {
+            "pregunta": "¿En qué se diferencia esto de decidir si comprar o construir?",
+            "respuesta": "En que aquí ya existe algo que funciona. Al comprar o construir se parte de cero, mientras que al sustituir hay que sumar la migración de los datos, el cambio de hábitos y el riesgo de perder funciones que alguien usaba sin que se supiera. Por eso la herramienta nueva tiene que ser claramente mejor en coste total, y no solo más barata de crear."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ahora que construir cuesta menos, lo escaso es la atención para sostener lo construido. Cada herramienta propia ocupa una parte de ella, y esa parte deja de estar disponible para lo que distingue a la empresa. De las suscripciones que vencen este semestre, ¿cuál estaría dispuesto tu equipo a mantener durante los próximos tres años?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué suscripciones puede sustituir su empresa y cuáles conviene renovar",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "should-we-replace-saas-subscriptions-with-tools-built-with-ai",
+    "titulo": "Should we replace our SaaS with AI-built tools?",
+    "entradilla": "Sometimes, and almost never for your core systems. Replacing a subscription makes sense when the team uses a small part of it, that part rarely changes, and the tool does not hold the official record of anything. Everywhere else, the fee is paying for upkeep your company would have to take on.",
+    "descripcion": "Yes, when you use a small, stable part of a tool that holds no official records. Otherwise the fee is paying for upkeep you would inherit.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Sometimes, and almost never for your core systems. Replacing a subscription makes sense when the team uses a small part of it, that part rarely changes, and the tool does not hold the official record of anything. Everywhere else, the fee is paying for upkeep your company would have to take on."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For years this was an easy call. Writing your own software was slow and expensive, so you paid per user and accepted a product full of features nobody would open. Coding assistants have changed the sums. Someone on the team can have a working version of a tool you have rented for years within days, and the question comes up as soon as the next renewal lands."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Some companies are already acting on it. In McKinsey's global survey, 32% of respondents said their organization had decided against buying at least one software product or feature because it could build the functionality in-house with agentic coding tools. Source: McKinsey, \"The state of AI in 2026\", a survey of 1,719 people run in May and June 2026. Read the figure carefully: it counts purchases that never happened. Cancelling something that already works is a different decision, because there is data inside it, people are used to it and other processes connect to it."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Should we replace the software we subscribe to with our own tools built with AI?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Decide tool by tool, starting at the edges. A blanket policy, for or against, goes wrong in both directions: you keep paying for licences a simple form could replace, or you try to rebuild a system the monthly close depends on. These are the signs that a subscription deserves a second look:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "The team uses two or three features and has never opened the rest.",
+          "Data goes out to a spreadsheet every week because the tool does not fit the process.",
+          "The bill grows with every user, although most of them only log in to look something up.",
+          "If the tool went down for a day, work would run late and nothing worse would happen."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The misleading sum",
+        "texto": "Most of the fee pays for work nobody sees after installation"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The comparison that reaches the leadership team usually has the annual fee on one side and the days needed to build on the other. On those two numbers, building nearly always wins. What is missing is everything from the second month on: fixing bugs, applying security patches, running backups, managing access, answering questions and adapting the tool whenever a connected system changes. With a subscription, the vendor does most of that and spreads the cost across all its customers."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Imagine an operations team that replaces its purchase approval software. Version one asks for the amount, notifies the manager and stores the answer. It works. Then someone goes on holiday and approvals need to be delegated. Then audit wants to see who approved what, and when. Later the staff directory changes and the notifications stop arriving. Each request is small and reasonable, and together they explain why the original product had so many screens."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "To be fair, AI makes some of that upkeep cheaper too. It does not decide which fix comes first, check that a change has not broken something else, or pick up the phone when the team cannot work. That takes a person with hours set aside for it, and those hours are the number missing from the comparison."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Cancel a subscription and you have hired your own company as the software vendor.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The framework",
+        "texto": "Four tests separate what you can replace from what you should renew"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The order matters, because the first test rules out many cases before anyone opens a spreadsheet. A tool is a good candidate when it passes all four."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Record",
+            "definicion": "If the tool holds the official version of something (the books, payroll, contracts, customer history), it stays. A fault there can go unnoticed for months, and rebuilding lost data costs more than any fee."
+          },
+          {
+            "termino": "2. Usage",
+            "definicion": "How much of it people really use, judged by activity logs rather than by whoever bought it. If it is two or three features, you can rebuild just those. If every department uses a different part, replacing it means building several tools."
+          },
+          {
+            "termino": "3. Change",
+            "definicion": "How often the rules inside it change. An internal dashboard may stay the same for two years. Software that calculates tax changes whenever the law does, and somebody would have to track the law and update the tool in time."
+          },
+          {
+            "termino": "4. Owner",
+            "definicion": "Who maintains it, by name, with monthly hours and a stand-in. If the answer is the person who built it in their spare time, you are trading a vendor under contract for an employee who may leave."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Run the tests and the usual candidates look alike: request forms, tracking dashboards, alerts between systems, small reference databases. The ERP, payroll and invoicing drop out at the first test. The CRM usually does too, although an add-on you pay for separately may be fair game."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The middle path",
+        "texto": "Often it is enough to build around the system and pay less for it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Between renewing everything and cancelling everything sits an option that gets little airtime. Keep the main system as the record, and build the screens or reports the team needs on top of it, reading its data. Think of a project management product with hundreds of users who only log in to check a delivery status. Your own dashboard gives them that view, and paid seats shrink to the people who edit. Read the contract first, because some vendors restrict or charge for indirect access to the data."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A workable alternative also changes the renewal conversation. A prototype that covers what the team uses, backed by usage data, gives you concrete grounds to ask for fewer seats or a lower tier. Sometimes that is all the saving you needed, and you get it with nothing new to maintain."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The switch",
+        "texto": "Cancel last, once your own tool has survived a full cycle"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The contract calendar pushes you to do it backwards: it expires in March, so it gets switched off in March. It is safer to run both through one whole cycle of the process, including a month-end, the exceptions and the absences. Use that time to check that results match, export the history in a readable format, and confirm that someone other than the author can fix a fault. If there is no room for that before the expiry date, a short extension is usually worth negotiating."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "I would start with the subscriptions that expire in the next six months. Put them through the four tests and pick just one, the most peripheral of those that pass. For a quarter, write down the hours it takes to maintain its replacement. With that number of your own, the second decision no longer rests on anybody's promises."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Can a company replace its SaaS subscriptions with tools built with AI?",
+            "respuesta": "Yes, for peripheral tools where it uses only a few features, such as forms, internal dashboards or alerts between systems. They should not hold the official record of anything, and each needs a named person to maintain it. For accounting, payroll or invoicing, the risk usually outweighs the saving and renewing is the better choice."
+          },
+          {
+            "pregunta": "How much does it cost to maintain an internal tool built with AI?",
+            "respuesta": "It depends on how many systems it connects to, how many people use it and how often its rules change. Count the hours spent fixing bugs and answering questions, plus hosting, security, backups and AI usage if the tool calls a model when it runs. The most reliable way to find out is to log those hours for a quarter on one small tool."
+          },
+          {
+            "pregunta": "Which software should we not replace with our own?",
+            "respuesta": "Anything that holds official records, applies rules that change, or stops the operation when it fails. That normally covers the ERP, accounting, payroll, invoicing and security tools. For these, the fee buys updates and support that a mid-sized company would struggle to match with its own team."
+          },
+          {
+            "pregunta": "How is this different from a build versus buy decision?",
+            "respuesta": "Something that works is already in place. Build versus buy starts from zero, while a replacement adds data migration, changed habits and the risk of losing features somebody relied on without anyone knowing. So the new tool has to be clearly better on total cost, and being cheaper to create is not enough."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Now that building costs less, the scarce thing is the attention needed to keep what you have built running. Every tool of your own takes a share of it, and that share is no longer available for the work that sets the company apart. Of the subscriptions expiring in the next six months, which one would your team be willing to maintain for the next three years?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's work out which subscriptions you can replace and which to renew",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
