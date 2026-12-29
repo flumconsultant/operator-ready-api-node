@@ -1,0 +1,317 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-29",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "executive-brief",
+  "es": {
+    "slug": "podemos-usar-en-la-empresa-modelos-de-ia-chinos-como-deepseek",
+    "titulo": "¿Podemos usar DeepSeek en la empresa?",
+    "entradilla": "Depende de por dónde entre. La aplicación y la API de DeepSeek guardan los datos en China, y ahí no debería ir información de clientes ni de la empresa. El mismo modelo ejecutado en una infraestructura que la empresa controla es una opción razonable para tareas acotadas, siempre que se pruebe antes.",
+    "descripcion": "La aplicación, no con datos de la empresa. El modelo abierto en infraestructura propia, sí, con pruebas. Cómo decidir según la vía por la que entra.",
+    "linkedin": {
+      "texto": "Prohibir DeepSeek en la empresa suele dejar abierta la puerta que menos se vigila: el software de terceros que ya funciona sobre un modelo chino.\n\nEl nombre del modelo dice poco sobre el riesgo. Importa más dónde se ejecuta, quién guarda los datos y qué se le permite hacer.\n\nTres vías de entrada, y qué decidir en cada una.",
+      "hashtags": [
+        "IA",
+        "Ciberseguridad",
+        "Gobierno"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Depende de por dónde entre. La aplicación y la API de DeepSeek guardan los datos en China, y ahí no debería ir información de clientes ni de la empresa. El mismo modelo ejecutado en una infraestructura que la empresa controla es una opción razonable para tareas acotadas, siempre que se pruebe antes."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La pregunta suele llegar al comité desde dos lados a la vez. El equipo técnico propone un modelo chino porque es abierto, rinde bien y cuesta poco. Seguridad pide bloquearlo porque ha leído que varios gobiernos lo restringen. Los dos tienen parte de razón, y la discusión se atasca porque cada uno está hablando de una cosa distinta con el mismo nombre."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "DeepSeek es una aplicación, es una API y es también un modelo que cualquiera puede descargar. Lo mismo ocurre con otros laboratorios chinos que publican sus modelos. Una política que solo diga «permitido» o «prohibido» mezcla situaciones con riesgos muy diferentes. La decisión se ordena cuando se pregunta primero por la vía de entrada y después por la nacionalidad del modelo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Podemos usar en la empresa modelos de IA chinos como DeepSeek?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sí en unos casos y no en otros, y la diferencia está en quién ejecuta el modelo. Hay tres vías, y cada una pide una respuesta propia:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. La aplicación o la API del laboratorio",
+            "definicion": "La empresa envía sus textos a los servidores de DeepSeek. Mi recomendación es no usarla con datos personales, de clientes o confidenciales, y bloquear las cuentas personales en los equipos de trabajo."
+          },
+          {
+            "termino": "2. El modelo abierto en una infraestructura elegida por la empresa",
+            "definicion": "El modelo se descarga y funciona en servidores propios o en un proveedor de nube con contrato. Es viable para tareas acotadas, después de evaluarlo como cualquier otro componente de software externo."
+          },
+          {
+            "termino": "3. El modelo dentro de una herramienta de terceros",
+            "definicion": "La empresa contrata un programa y ese programa usa por debajo un modelo chino. Aquí la decisión es de compras: preguntar qué modelo hay, dónde se ejecuta y con qué condiciones."
+          }
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Primera vía",
+        "texto": "En la aplicación, el problema es el lugar donde quedan los datos"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La propia compañía lo escribe: para prestar el servicio, recoge, procesa y almacena los datos personales directamente en la República Popular China. Fuente: política de privacidad de DeepSeek, consultada en diciembre de 2026. Para una empresa sujeta al RGPD eso significa una transferencia internacional que tendría que justificar. En enero de 2025 la autoridad italiana de protección de datos ordenó limitar el tratamiento de los datos de usuarios de su país."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una analista de compras que pega tres ofertas de proveedores para que la herramienta las compare. Lo hace desde una cuenta personal y tarda dos minutos. La empresa acaba de enviar precios y condiciones de terceros a un servicio con el que no tiene contrato, en una jurisdicción que nadie evaluó. Con otra aplicación gratuita el descuido sería parecido. Lo que se agrava aquí es la dificultad de reclamar o de comprobar qué pasó después."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Segunda vía",
+        "texto": "Descargar el modelo resuelve dónde están los datos y deja pendiente cómo se comporta"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "DeepSeek publica varios de sus modelos con licencia MIT, que permite el uso comercial. Ejecutado en una infraestructura propia, el modelo no necesita enviar las consultas a su creador. Ese es un argumento sólido, y explica por qué bloquear el nombre completo puede cerrar una opción útil. Conviene leer la licencia de cada versión, porque no todas llevan la misma."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que viaja con el archivo es el comportamiento. El centro de estándares de IA del gobierno de Estados Unidos descargó y evaluó tres modelos de DeepSeek en sus propios servidores. Los agentes construidos sobre el más seguro de ellos fueron, de media, doce veces más propensos que los modelos estadounidenses de frontera a obedecer instrucciones maliciosas escondidas en el material que procesaban. También encontró respuestas alineadas con la censura china dentro del propio modelo. Fuente: CAISI, NIST, septiembre de 2025."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El dato hay que leerlo con cuidado. Lo publica un organismo de un país que compite con China en este terreno, y se refiere a versiones que ya tienen sucesoras. En la misma evaluación, un modelo abierto estadounidense también falló en algunas pruebas. Lo que sí deja es un criterio práctico: resumir documentos internos y operar un agente con acceso al correo son decisiones distintas. En el primer caso, un error se ve en un texto. En el segundo, una instrucción escondida en un mensaje puede acabar en un envío que nadie pidió."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El origen de un modelo es una pregunta de la evaluación. Dónde se ejecuta y qué puede tocar son las que deciden.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Tercera vía",
+        "texto": "El modelo chino puede estar ya dentro de un software que la empresa paga"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esta es la vía que menos se revisa. En marzo de 2026, Cursor, una herramienta de programación estadounidense, presentó un modelo propio sin mencionar que partía de Kimi, del laboratorio chino Moonshot AI. Lo descubrieron desarrolladores externos, y la compañía reconoció que debió decirlo desde el principio. Fuente: TechCrunch, 22 de marzo de 2026. El uso estaba autorizado y el modelo se ejecutaba a través de un proveedor de infraestructura estadounidense, de modo que el caso no prueba ninguna fuga de datos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Lo que muestra es el mecanismo. Los modelos abiertos se usan como materia prima, y quien vende el producto final no siempre lo cuenta. Una empresa puede tener una prohibición firmada por dirección y, al mismo tiempo, un equipo trabajando a diario sobre lo que prohibió. Si además un cliente o una administración pública exige por contrato excluir cierta tecnología, no saberlo es un incumplimiento posible."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La regla",
+        "texto": "Una buena política aprueba combinaciones de dato, lugar y permiso"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con las tres vías separadas, la política cabe en una página y sirve para modelos de cualquier país. Antes de autorizar uno, yo pediría cuatro respuestas por escrito:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Qué datos va a recibir, y si hay entre ellos datos personales o información de clientes.",
+          "Dónde se ejecuta, quién opera esa infraestructura y qué contrato la cubre.",
+          "Qué puede hacer además de contestar: leer correos, consultar sistemas, enviar, pagar o borrar.",
+          "Qué contratos o normas del sector limitan el uso de tecnología de un origen determinado."
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La cuarta respuesta puede cerrar el asunto por sí sola. Quien vende a gobiernos, a defensa o a infraestructuras críticas encontrará restricciones que pesan más que cualquier prueba técnica. Para el resto, el ahorro tiene que compararse con el coste completo, que incluye probar el modelo, vigilarlo y explicarlo cada vez que un cliente pregunte."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Pregunta esta semana a los proveedores de software que incluyen IA qué modelo usan, dónde se ejecuta y si avisan cuando lo cambian. Es un correo de tres líneas. Las respuestas, y sobre todo los silencios, dirán si la política que está a punto de escribirse describe lo que ya ocurre."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es seguro usar DeepSeek en una empresa?",
+            "respuesta": "La aplicación y la API no son adecuadas para datos personales, de clientes o confidenciales, porque la compañía declara que los almacena en China. El modelo abierto ejecutado en una infraestructura controlada por la empresa evita ese envío. Aun así necesita pruebas de seguridad, sobre todo si va a actuar sobre otros sistemas y no solo a redactar o resumir."
+          },
+          {
+            "pregunta": "¿Si instalo DeepSeek en mis servidores, los datos van a China?",
+            "respuesta": "Un modelo descargado y ejecutado en servidores propios no necesita enviar las consultas a su creador. Hay que comprobar que las herramientas que lo rodean tampoco lo hagan y limitar su salida a internet. Lo que sí conserva es su forma de responder, incluidos sesgos y debilidades de seguridad, así que hay que evaluarlo antes de usarlo."
+          },
+          {
+            "pregunta": "¿Cómo sé si un software que ya usamos funciona con un modelo chino?",
+            "respuesta": "Preguntándolo por escrito al proveedor, porque muchas veces no aparece en la pantalla ni en la publicidad del producto. Conviene pedir el nombre del modelo base, el lugar donde se ejecuta, la lista de subencargados que tratan los datos y el compromiso de avisar antes de cambiarlo. Esa cláusula puede añadirse en la siguiente renovación."
+          },
+          {
+            "pregunta": "¿Debería la empresa prohibir todos los modelos de IA chinos?",
+            "respuesta": "Tiene sentido si un contrato, un regulador o un cliente público lo exige. En los demás casos, una prohibición general bloquea usos de bajo riesgo y no detecta los modelos integrados en productos de terceros. Suele funcionar mejor bloquear las aplicaciones de consumo y evaluar los modelos abiertos según el dato, el lugar de ejecución y los permisos."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los modelos abiertos van a seguir entrando en productos de todo tipo, y su origen será cada vez más difícil de ver desde fuera. Por eso la capacidad que conviene construir es la de saber qué se ejecuta y con qué datos. Si un cliente importante preguntara mañana qué modelos tocan su información, ¿cuánto tardaría su empresa en contestar?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos qué modelos usa ya su empresa y con qué datos",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-our-company-use-chinese-ai-models-like-deepseek",
+    "titulo": "Can Our Company Use DeepSeek?",
+    "entradilla": "It depends on how it gets in. DeepSeek's app and API store data in China, and neither customer nor company information belongs there. The same model running on infrastructure you control is a reasonable option for narrow tasks, provided you test it first.",
+    "descripcion": "Not the app, if company data is involved. The open model on infrastructure you control, yes, once tested. How to decide by the route it comes in.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "It depends on how it gets in. DeepSeek's app and API store data in China, and neither customer nor company information belongs there. The same model running on infrastructure you control is a reasonable option for narrow tasks, provided you test it first."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The question tends to reach the leadership team from two directions at once. Engineering proposes a Chinese model because it is open, capable and cheap. Security wants it blocked because several governments have restricted it. Both have a point, and the discussion stalls because they are using one name for different things."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "DeepSeek is an app, an API and a model anyone can download. The same goes for other Chinese labs that publish their models. A policy that says only \"allowed\" or \"banned\" lumps together situations with very different risks. The decision gets easier once you ask about the route in first, and the model's nationality second."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Can our company use Chinese AI models like DeepSeek?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In some cases yes, in others no, and the difference is who runs the model. There are three routes in, and each calls for its own answer:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. The lab's own app or API",
+            "definicion": "Your text goes to DeepSeek's servers. My advice is to keep personal, customer and confidential data out of it, and to block personal accounts on work devices."
+          },
+          {
+            "termino": "2. The open model on infrastructure you choose",
+            "definicion": "The model is downloaded and runs on your own servers or with a cloud provider under contract. This is workable for narrow tasks, once it has been assessed like any other outside software component."
+          },
+          {
+            "termino": "3. The model inside someone else's product",
+            "definicion": "You buy a tool, and the tool runs on a Chinese model underneath. This one is a procurement decision: ask which model it is, where it runs and on what terms."
+          }
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Route one",
+        "texto": "With the app, the problem is where the data ends up"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The company says so itself: to provide its services, it directly collects, processes and stores personal data in the People's Republic of China. Source: DeepSeek privacy policy, consulted in December 2026. For a business under GDPR, that is an international transfer it would have to justify. In January 2025 the Italian data protection authority ordered limits on the processing of Italian users' data."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a purchasing analyst who pastes in three supplier bids and asks for a comparison. It is a personal account and it takes two minutes. The company has just sent third-party prices and terms to a service it has no contract with, in a jurisdiction nobody assessed. The same slip with another free app would be similar. What makes it worse here is how hard it would be to seek redress, or even to find out what happened next."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Route two",
+        "texto": "Downloading the model settles where the data sits, and leaves open how it behaves"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "DeepSeek releases several of its models under the MIT license, which allows commercial use. Running on your own infrastructure, the model has no need to send queries back to its maker. That is a solid argument, and it is why blocking the name outright can close off a useful option. Read the license for each version, because they are not all the same."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What travels with the file is the behavior. The US government's center for AI standards downloaded three DeepSeek models and evaluated them on its own servers. Agents built on the most secure of the three were, on average, twelve times likelier than US frontier models to follow malicious instructions planted in the material they were processing. It also found responses shaped by Chinese censorship inside the model itself. Source: CAISI, NIST, September 2025."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Read that finding with care. It comes from an agency of a country competing with China in this field, and it covers versions that have since been succeeded. In the same evaluation, an open US model also failed some of the tests. What it does give you is a practical test: summarizing internal documents and running an agent with access to email are different decisions. In the first, a mistake shows up in a text. In the second, an instruction hidden in a message can end in something being sent that nobody asked for."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Where a model comes from is one question in the assessment. Where it runs and what it can touch are the ones that decide it.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Route three",
+        "texto": "A Chinese model may already be inside software you pay for"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "This is the route that gets the least scrutiny. In March 2026 Cursor, a US coding tool, launched a model of its own without mentioning that it started from Kimi, made by the Chinese lab Moonshot AI. Outside developers spotted it, and the company acknowledged it should have said so from the start. Source: TechCrunch, March 22, 2026. The use was authorized and the model ran through a US infrastructure provider, so the case is not evidence of any data leak."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What it shows is the mechanism. Open models are used as raw material, and whoever sells the finished product does not always say so. A company can have a ban signed by its leadership and, at the same time, a team working every day on the very thing it banned. If a customer or a public body also requires certain technology to be excluded by contract, not knowing becomes a possible breach."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The rule",
+        "texto": "A good policy approves combinations of data, location and permission"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Once the three routes are separated, the policy fits on a page and works for models from any country. Before authorizing one, I would ask for four answers in writing:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "What data it will receive, and whether that includes personal data or customer information.",
+          "Where it runs, who operates that infrastructure and which contract covers it.",
+          "What it can do besides answer: read email, query systems, send, pay or delete.",
+          "Which contracts or sector rules restrict technology from a given origin."
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The fourth answer can settle the matter on its own. Anyone selling to governments, defense or critical infrastructure will run into restrictions that outweigh any technical test. For everyone else, the savings have to be set against the full cost, which includes testing the model, monitoring it and explaining it every time a customer asks."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "This week, ask the vendors whose software includes AI which model they use, where it runs and whether they tell you when it changes. It is a three-line email. The answers, and especially the silences, will tell you whether the policy you are about to write describes what is already happening."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is DeepSeek safe to use in a business?",
+            "respuesta": "The app and the API are not suitable for personal, customer or confidential data, because the company states that it stores data in China. Running the open model on infrastructure you control avoids that transfer. It still needs security testing, especially if it will act on other systems and not just draft or summarize."
+          },
+          {
+            "pregunta": "If I run DeepSeek on my own servers, does data go to China?",
+            "respuesta": "A model downloaded and run on your own servers has no need to send queries to its maker. Check that the tools around it do not do so either, and restrict its access to the internet. What it does keep is the way it responds, including biases and security weaknesses, so assess it before putting it to work."
+          },
+          {
+            "pregunta": "How do I know if software we already use runs on a Chinese model?",
+            "respuesta": "Ask the vendor in writing, because it often appears neither on screen nor in the product's marketing. Request the name of the base model, where it runs, the list of subprocessors handling your data and a commitment to notify you before it changes. That clause can be added at the next renewal."
+          },
+          {
+            "pregunta": "Should a company ban all Chinese AI models?",
+            "respuesta": "It makes sense when a contract, a regulator or a public-sector customer requires it. Otherwise a blanket ban blocks low-risk uses and misses the models built into third-party products. It usually works better to block the consumer apps and assess open models by the data involved, where they run and what they are permitted to do."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Open models will keep finding their way into products of every kind, and their origin will be harder and harder to see from outside. The capability worth building is knowing what is running, and on what data. If a major customer asked tomorrow which models touch their information, how long would your company take to answer?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's map which models your company already uses, and with what data",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
