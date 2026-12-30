@@ -1,0 +1,351 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-30",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "operating-model",
+  "formato": "perspective",
+  "es": {
+    "slug": "podemos-grabar-como-trabajan-los-empleados-para-entrenar-a-la-ia",
+    "titulo": "¿Grabar a los empleados para entrenar a la IA?",
+    "entradilla": "Se puede grabar una tarea concreta, con personas que saben para qué se hace y qué pasará después con su puesto. Capturar de forma continua lo que hace toda la plantilla es otra cosa: en Europa tiene un encaje legal muy difícil, y además recoge clics cuando lo que la IA necesita aprender es el criterio.",
+    "descripcion": "Una tarea acotada y con acuerdo, sí. La captura continua de toda la plantilla, no: es difícil de justificar y enseña poco. Qué decidir antes de grabar.",
+    "linkedin": {
+      "texto": "Para que un agente aprenda un proceso, alguien tiene que enseñárselo. Muchas empresas están a punto de pedírselo a la persona cuyo puesto va a cambiar.\n\nLa grabación recoge los clics. El criterio solo lo cuenta quien confía en lo que pasará después, y esa conversación suele llegar tarde.\n\nCuatro acuerdos que conviene cerrar antes de grabar la primera pantalla.",
+      "hashtags": [
+        "IA",
+        "Personas",
+        "Operaciones"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Se puede grabar una tarea concreta, con personas que saben para qué se hace y qué pasará después con su puesto. Capturar de forma continua lo que hace toda la plantilla es otra cosa: en Europa tiene un encaje legal muy difícil, y además recoge clics cuando lo que la IA necesita aprender es el criterio."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La idea aparece en cuanto un proyecto de agentes se pone serio. El equipo técnico descubre que el procedimiento escrito no coincide con lo que se hace, y alguien propone el atajo: instalar un programa que registre pantallas, teclas y clics durante unas semanas y dejar que el modelo aprenda de ahí. Parece eficiente, porque nadie tiene que documentar nada."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Pero la persona que se sienta delante de esa pantalla entiende la situación mejor que nadie. Le están pidiendo que enseñe su trabajo a un sistema que hará una parte de él. Si la empresa no le ha dicho qué pasa después, lo va a deducir por su cuenta, y esa deducción decide la calidad de lo que se graba."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Podemos grabar cómo trabajan los empleados para entrenar a la IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sí, cuando la grabación se parece a una clase: una tarea elegida, un rato acotado, alguien que sabe que está enseñando y un destino conocido para el material. Cuando se parece a una cámara encendida todo el día, mi recomendación es no hacerlo, aunque la herramienta lo permita y el proveedor lo presente como una simple recogida de datos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay señales de que un proyecto ya se ha deslizado de lo primero a lo segundo:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Se graba a todo un departamento porque es más fácil que elegir qué tarea interesa.",
+          "El aviso a la plantilla habla de «mejorar las herramientas» y no menciona que el objetivo es automatizar.",
+          "Nadie sabe decir cuándo termina la captura ni quién borra el material.",
+          "Un responsable pregunta si, ya que existen los datos, podría ver quién trabaja más despacio."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Un caso público",
+        "texto": "La captura masiva crea un archivo que después hay que proteger"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En abril de 2026 se supo que Meta instalaba en los ordenadores de sus empleados en Estados Unidos un programa que registraba movimientos de ratón, clics y teclas, con capturas ocasionales de pantalla, para entrenar a sus modelos. La compañía explicó que los modelos fallan en cosas tan básicas como elegir una opción en un menú desplegable, y que los datos no se usarían para otro fin. Fuente: Reuters, abril de 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hubo una petición interna para detenerlo, firmada por más de mil empleados. En junio la empresa pausó el programa, después de que datos sensibles recogidos por él quedaran accesibles para toda la plantilla. Meta dijo que no tenía indicios de accesos indebidos y que lo detenía mientras investigaba. Fuente: Reuters y Quartz, junio de 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El caso interesa por el mecanismo. Una pantalla de trabajo muestra el sistema que se quiere enseñar y, al lado, el correo de un cliente, una nómina abierta o un mensaje personal. Quien lo captura todo se queda también con eso, y tiene que custodiarlo. Si a una empresa con esos recursos técnicos se le complicó, una mediana debería preguntarse para qué quiere ese archivo."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco legal",
+        "texto": "En Europa, la firma del empleado rara vez resuelve el problema"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La primera reacción suele ser pedir un consentimiento. Las autoridades europeas de protección de datos llevan años advirtiendo de que en el trabajo casi nunca sirve como base legal, porque quien depende de un salario difícilmente puede negarse con libertad. El mismo documento advierte contra los programas que registran teclas o capturan pantallas, y considera muy improbable que tengan base legal. Fuente: Dictamen 2/2017 del Grupo de Trabajo del Artículo 29."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ese dictamen pensaba en la vigilancia, no en entrenar modelos, así que no cierra la discusión. Sí marca el listón: habrá que demostrar que la captura es necesaria y que no existía una forma menos invasiva de conseguir lo mismo. En España, además, la ley orgánica de protección de datos pide que los representantes de los trabajadores participen al fijar los criterios de uso de los dispositivos digitales. En cada país cambia el detalle, y el área legal tiene que entrar antes de elegir la herramienta."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El problema de fondo",
+        "texto": "La grabación enseña los clics, y el valor del proceso está en las excepciones"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una persona que revisa devoluciones. En la pantalla se ve que abre el pedido, mira la fecha y aprueba. Lo que no se ve es que ha reconocido a un cliente que devuelve siempre el mismo artículo, o que sabe que ese almacén registra las entradas con dos días de retraso. El modelo aprende que se aprueba. La razón por la que se aprobó se queda fuera."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para capturar esa razón hace falta que la persona la explique, y explicar es voluntario. Quien cree que está preparando su propia salida cumplirá con el procedimiento oficial mientras se graba y se guardará los atajos. No hace falta mala intención: es lo que haría cualquiera que no sabe qué le espera. La empresa acabará con muchas horas de material y un agente que falla justo en los casos difíciles."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Se puede grabar a una persona sin su confianza. Lo que no se puede grabar así es lo que sabe.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El acuerdo",
+        "texto": "Quien enseña a la IA tiene que conocer el trato antes de empezar"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yo cerraría cuatro puntos por escrito, y los contaría en persona a quienes van a participar. Si dirección no puede responder a alguno, todavía no toca grabar."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Qué se captura y qué queda fuera",
+            "definicion": "Una tarea, unas aplicaciones y unas sesiones con principio y fin. Correo, mensajería y datos de clientes se excluyen o se sustituyen por casos de prueba. Quien graba pulsa el botón y puede pararlo."
+          },
+          {
+            "termino": "2. Para qué se usa y para qué no",
+            "definicion": "El material sirve para construir y probar el agente. Queda prohibido usarlo para evaluar, comparar o sancionar a nadie, y esa prohibición también obliga al proveedor."
+          },
+          {
+            "termino": "3. Qué pasa con el puesto",
+            "definicion": "Qué parte del trabajo se automatiza, qué parte se queda y qué hará la persona con el tiempo que se libera. Si la respuesta incluye una reducción de plantilla, hay que decirlo antes de pedir ayuda."
+          },
+          {
+            "termino": "4. Qué recibe quien enseña",
+            "definicion": "Horas reservadas para hacerlo, reconocimiento en su evaluación y un papel posterior, como revisar las excepciones del agente. Enseñar es trabajo adicional y conviene tratarlo así."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El tercer punto es el que más se esquiva. A veces dirección no lo sabe todavía, y entonces lo honesto es decir eso mismo y poner fecha a la respuesta. Prometer que nada va a cambiar para conseguir las grabaciones funciona una sola vez. El siguiente equipo al que se le pida lo mismo ya sabrá cómo terminó."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Cuándo no hacerlo",
+        "texto": "Hay casos en los que grabar es la peor manera de aprender el proceso"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Si el trabajo trata datos de salud, conflictos laborales o información muy sensible de clientes, el riesgo pesa más que el aprendizaje. Si el proceso está mal diseñado, la grabación enseñará a la IA a repetir los rodeos. Y si los sistemas ya guardan un registro de cada operación, buena parte de lo que se busca está ahí, sin mirar la pantalla de nadie. Una conversación de una hora sobre diez casos difíciles suele aportar lo que falta."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Elige una sola tarea y pide a dos personas que la conocen bien que expliquen en voz alta diez casos reales con los datos ocultos, incluidos tres que salieron mal. Con eso se construye una primera versión y se ve qué falta. Si después hace falta grabar, ya se sabrá qué, a quién y durante cuánto tiempo."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es legal grabar la pantalla de los empleados para entrenar una IA?",
+            "respuesta": "Depende del país y del alcance. En Europa hay que tener una base legal, informar con claridad y demostrar que la captura es necesaria y proporcionada. Una sesión acotada sobre una tarea es más fácil de justificar que un registro continuo de teclas y pantallas, que las autoridades de protección de datos ven con mucha reserva. El área legal debe revisarlo antes de instalar nada."
+          },
+          {
+            "pregunta": "¿Basta con que el empleado firme un consentimiento?",
+            "respuesta": "En Europa, normalmente no. Las autoridades de protección de datos consideran que el consentimiento rara vez es libre en una relación laboral, porque negarse puede tener consecuencias. La empresa necesita apoyarse en otra base legal y explicar por qué la captura es necesaria. Aun así, conviene que la participación sea voluntaria en la práctica, porque de ella depende la calidad de lo que se aprende."
+          },
+          {
+            "pregunta": "¿Puede un empleado negarse a entrenar a la IA que hará su trabajo?",
+            "respuesta": "La respuesta legal cambia según el país, el contrato y el convenio, y hay que consultarla en cada caso. En la práctica, obligar sirve de poco: quien participa forzado mostrará el procedimiento oficial y callará las excepciones, que son lo más valioso. Es más útil explicar qué pasará con el puesto, ofrecer un papel posterior y empezar con quienes quieran participar."
+          },
+          {
+            "pregunta": "¿Cómo se enseña un proceso a un agente de IA sin grabar a la plantilla?",
+            "respuesta": "Con tres fuentes que casi siempre existen: los registros que ya guardan los sistemas, un conjunto de casos resueltos con los datos personales ocultos y conversaciones con quienes hacen el trabajo sobre los casos difíciles. Con eso se construye una primera versión y se prueba. La grabación queda para las tareas concretas en las que el detalle de la pantalla importa de verdad."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los agentes van a necesitar maestros durante bastante tiempo, y los mejores ya están en la empresa. Que quieran enseñar depende de lo que se les cuente antes. Si mañana su equipo de operaciones preguntara qué pasará con ellos cuando el agente aprenda, ¿tendría la dirección una respuesta que pueda dar en voz alta?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Definamos cómo enseñar sus procesos a la IA con el acuerdo de su equipo",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-we-record-employees-at-work-to-train-ai",
+    "titulo": "Can We Record Employees at Work to Train AI?",
+    "entradilla": "You can record a specific task, with people who know why it is being done and what happens to their job afterwards. Continuous capture of an entire workforce is a different matter: in Europe it is very hard to justify legally, and it collects clicks when what the AI needs to learn is judgment.",
+    "descripcion": "A defined task, by agreement, yes. Continuous capture of the whole workforce, no: it is hard to justify and teaches little. What to settle first.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "You can record a specific task, with people who know why it is being done and what happens to their job afterwards. Continuous capture of an entire workforce is a different matter: in Europe it is very hard to justify legally, and it collects clicks when what the AI needs to learn is judgment."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The idea comes up as soon as an agent project gets serious. The technical team finds that the written procedure doesn't match what people do, and someone suggests a shortcut: install software that logs screens, keys and clicks for a few weeks and let the model learn from that. It looks efficient, because nobody has to document anything."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The person sitting at that screen, though, understands the situation better than anyone. They are being asked to teach their work to a system that will take over part of it. If the company hasn't told them what comes next, they will work it out for themselves, and their conclusion will shape the quality of whatever gets recorded."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Can we record how employees work to train AI?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yes, when the recording resembles a lesson: a chosen task, a limited session, someone who knows they are teaching, and a known destination for the material. When it resembles a camera left running all day, my advice is not to do it, even if the tool allows it and the vendor describes it as simple data collection."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Some signs that a project has already slipped from the first into the second:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "A whole department is recorded because that is easier than choosing which task matters.",
+          "The notice to staff talks about \"improving our tools\" and never says the goal is automation.",
+          "Nobody can say when the capture ends or who deletes the material.",
+          "A manager asks whether, since the data exists, they could see who works more slowly."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "A public case",
+        "texto": "Mass capture creates an archive you then have to protect"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In April 2026 it emerged that Meta was installing software on its US employees' computers to log mouse movements, clicks and keystrokes, with occasional screenshots, to train its models. The company explained that models struggle with things as basic as picking an option from a dropdown menu, and said the data would not be used for any other purpose. Source: Reuters, April 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "More than a thousand employees signed an internal petition to stop it. In June the company paused the program, after sensitive data it had collected became accessible to the entire workforce. Meta said it had no indication of improper access and was pausing while it investigated. Source: Reuters and Quartz, June 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "What matters here is the mechanism. A work screen shows the system you want to teach and, right beside it, a customer's email, an open payslip or a personal message. Capture everything and you keep all of that too, along with the duty to look after it. If a company with those engineering resources ran into trouble, a midsize one should ask what it wants that archive for."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The legal frame",
+        "texto": "In Europe, an employee's signature rarely settles the matter"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The first instinct is usually to ask for consent. Europe's data protection authorities have warned for years that consent seldom works as a legal basis in employment, because someone who depends on a salary can hardly refuse freely. The same document cautions against software that logs keystrokes or captures screens, and considers it very unlikely to have a legal basis. Source: Article 29 Working Party, Opinion 2/2017."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That opinion had surveillance in mind, not model training, so it doesn't close the debate. It does set the bar: you will need to show that the capture is necessary and that no less intrusive route would have done the job. Spain's data protection law also calls for worker representatives to take part in setting the rules on the use of digital devices. The details vary by country, and legal needs to be in the room before the tool is chosen."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The underlying problem",
+        "texto": "A recording teaches the clicks, and the value of a process sits in its exceptions"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Think of someone who reviews returns. On screen you see them open the order, check the date and approve. What you don't see is that they recognized a customer who always sends back the same item, or that they know this warehouse logs arrivals two days late. The model learns that the return was approved. The reason it was approved never makes it in."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "To capture the reason, the person has to explain it, and explaining is voluntary. Someone who believes they are preparing their own exit will follow the official procedure while the recording runs and keep the shortcuts to themselves. It takes no ill will. Anyone unsure of what awaits them would do the same. The company ends up with many hours of footage and an agent that fails on exactly the hard cases."
+      },
+      {
+        "tipo": "cita",
+        "texto": "You can record a person without their trust. What you can't record that way is what they know.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The agreement",
+        "texto": "Whoever teaches the AI should know the deal before they start"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "I would settle four points in writing, and explain them in person to the people taking part. If leadership can't answer one of them, it is too early to record."
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. What is captured and what stays out",
+            "definicion": "One task, a set list of applications, and sessions with a beginning and an end. Email, messaging and customer data are excluded or replaced with test cases. The person recording presses the button and can stop it."
+          },
+          {
+            "termino": "2. What it is for, and what it is not for",
+            "definicion": "The material is used to build and test the agent. Using it to appraise, compare or discipline anyone is forbidden, and the vendor is bound by the same rule."
+          },
+          {
+            "termino": "3. What happens to the job",
+            "definicion": "Which part of the work is automated, which part stays, and what the person will do with the time that opens up. If the answer includes job cuts, say so before asking for help."
+          },
+          {
+            "termino": "4. What the teacher gets",
+            "definicion": "Protected hours to do it, recognition in their appraisal and a role afterwards, such as reviewing the agent's exceptions. Teaching is extra work and should be treated that way."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The third point is the one most often dodged. Sometimes leadership doesn't know yet, and the honest course is to say exactly that and commit to a date. Promising that nothing will change, just to get the recordings, works once. The next team you ask will already know how it ended."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "When not to",
+        "texto": "Sometimes recording is the worst way to learn a process"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "If the work involves health data, workplace disputes or highly sensitive customer information, the risk outweighs the learning. If the process is badly designed, the recording will teach the AI to repeat the detours. And if your systems already log every transaction, much of what you are after is there, without looking at anyone's screen. An hour's conversation about ten difficult cases will often supply the rest."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Pick a single task and ask two people who know it well to talk through ten real cases with the data masked, including three that went wrong. That is enough to build a first version and see what is missing. If you still need to record after that, you will know what, whom and for how long."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is it legal to record employees' screens to train AI?",
+            "respuesta": "It depends on the country and the scope. In Europe you need a legal basis, clear notice, and evidence that the capture is necessary and proportionate. A limited session on one task is easier to justify than continuous logging of keys and screens, which data protection authorities view with great reserve. Legal should review it before anything is installed."
+          },
+          {
+            "pregunta": "Is a signed consent form from the employee enough?",
+            "respuesta": "In Europe, usually not. Data protection authorities take the view that consent is rarely free in an employment relationship, because refusing may carry consequences. The company needs a different legal basis and has to explain why the capture is necessary. Participation should still be voluntary in practice, because the quality of what you learn depends on it."
+          },
+          {
+            "pregunta": "Can an employee refuse to train the AI that will do their job?",
+            "respuesta": "The legal answer varies by country, contract and collective agreement, so check it case by case. In practice, compulsion achieves little: someone taking part under pressure will show the official procedure and stay quiet about the exceptions, which are the most valuable part. It is more useful to explain what will happen to the job, offer a role afterwards and begin with those willing to take part."
+          },
+          {
+            "pregunta": "How do you teach an AI agent a process without recording staff?",
+            "respuesta": "Use three sources that nearly always exist: the logs your systems already keep, a set of resolved cases with personal data masked, and conversations about the difficult cases with the people who do the work. That is enough to build and test a first version. Save recording for the specific tasks where on-screen detail really matters."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Agents will need teachers for quite some time, and the best ones already work for you. Whether they want to teach depends on what they are told beforehand. If your operations team asked tomorrow what happens to them once the agent has learned, would leadership have an answer it could say out loud?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's work out how to teach your processes to AI with your team on board",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
