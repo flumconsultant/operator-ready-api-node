@@ -1,0 +1,325 @@
+{
+  "estado": "publicado",
+  "fecha": "2026-12-31",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "agentic-work",
+  "formato": "field-note",
+  "es": {
+    "slug": "que-hacer-cuando-el-proveedor-retira-el-modelo-de-ia",
+    "titulo": "¿Qué hacer si retiran el modelo de IA que usamos?",
+    "entradilla": "Tratarlo como una mudanza con fecha: saber qué procesos lo usan, pasar por el modelo nuevo un conjunto de casos ya resueltos y dejar que el responsable del proceso apruebe las diferencias. Con esos casos guardados, el cambio es un trabajo acotado. Sin ellos, la empresa descubre las diferencias cuando ya afectan a un cliente.",
+    "descripcion": "Localiza qué procesos lo usan, prueba el sustituto con casos ya resueltos y haz que el dueño del proceso apruebe las diferencias antes de la fecha.",
+    "linkedin": {
+      "texto": "El modelo de IA que sostiene un proceso tiene fecha de salida, y no la pone la empresa que lo usa.\n\nEl sustituto suele ser mejor en general. Eso no garantiza que decida igual en los casos de cada día, y muchas empresas no tienen por escrito qué era decidir bien.\n\nQué conviene guardar hoy para que el próximo cambio de modelo sea un trámite.",
+      "hashtags": [
+        "IA",
+        "Operaciones",
+        "AgentesDeIA"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Tratarlo como una mudanza con fecha: saber qué procesos lo usan, pasar por el modelo nuevo un conjunto de casos ya resueltos y dejar que el responsable del proceso apruebe las diferencias. Con esos casos guardados, el cambio es un trabajo acotado. Sin ellos, la empresa descubre las diferencias cuando ya afectan a un cliente."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un programa de gestión puede funcionar diez años con pocos cambios, y muchas empresas organizaron su tecnología con esa expectativa. Un proceso montado sobre un modelo de IA tiene otra vida. El proveedor publica versiones nuevas, deja de recomendar las anteriores y, un día, las apaga. El proceso sigue siendo de la empresa, pero una de sus piezas tiene un calendario ajeno."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El aviso suele llegar como un correo técnico con un nombre de versión y una fecha. Parece un asunto de sistemas: se cambia una línea de configuración y listo. La parte técnica a veces es así de corta. Lo que lleva tiempo es responder si el proceso seguirá decidiendo como la empresa quiere, y esa respuesta no la tiene el equipo de sistemas."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Qué hacemos cuando el proveedor retira el modelo de IA?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Usar el plazo para comparar, y no solo para conectar el sustituto. El trabajo útil consiste en poner los dos modelos delante de los mismos casos mientras ambos existen. Después de la retirada ya no hay con qué comparar, salvo los registros que se hayan guardado. Hay señales de que una empresa va a llegar tarde:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "El aviso llegó al buzón de quien contrató la cuenta, que ya no trabaja en el proyecto.",
+          "Nadie puede decir qué procesos usan ese modelo sin preguntar a tres equipos.",
+          "La prueba prevista para el sustituto es escribirle unas cuantas preguntas y ver si contesta bien.",
+          "El responsable del proceso se enterará del cambio cuando ya esté hecho."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El calendario",
+        "texto": "La retirada se anuncia, pero el plazo es más corto que muchos proyectos internos"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un ejemplo público ayuda a medirlo. Anthropic, el fabricante de Claude, se compromete a avisar con al menos 60 días antes de retirar un modelo publicado. Con Claude Sonnet 4.5 avisó el 30 de septiembre de 2026 y lo retiró el 30 de noviembre. Desde ese momento, las peticiones a un modelo retirado fallan. Fuente: documentación de Anthropic sobre retirada de modelos, consultada en diciembre de 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Dos meses bastan si el trabajo previo está hecho. Se quedan cortos cuando hay que localizar los usos, conseguir horas de quien conoce el proceso, pasar una revisión de seguridad y esperar al siguiente comité. La misma documentación advierte de que algunas plataformas en la nube que ofrecen esos modelos fijan sus propias fechas. Por eso hay que mirar el calendario de quien presta el servicio contratado, y no solo el del fabricante."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Queda un caso menos visible: el modelo que va dentro de un programa de terceros. Ahí el aviso lo recibe el proveedor del programa, que decide el cambio y puede que lo cuente en una nota de versión, o que no lo cuente. Conviene pedirle por escrito que avise antes de sustituir el modelo y que deje un periodo para probar."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El problema de fondo",
+        "texto": "Un modelo mejor en general puede ser peor en su proceso"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en un agente que lee reclamos y decide cuáles pasan a una persona. Durante meses, el equipo ajustó sus instrucciones hasta que enviaba a revisión los casos correctos. Esas instrucciones se escribieron para corregir las manías de un modelo concreto. El nuevo tiene otras. Puede que entienda mejor los textos largos y que, a la vez, siga al pie de la letra una regla que el anterior interpretaba con holgura."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El resultado es que el agente responde con buena redacción y el reparto cambia. Pasan más casos a revisión y el equipo se satura, o pasan menos y un reclamo serio se resuelve solo. Ninguna de las dos cosas produce un error en pantalla. Se nota semanas después, en una cola que crece o en un cliente que vuelve a escribir."
+      },
+      {
+        "tipo": "cita",
+        "texto": "El modelo lo pone el proveedor. La definición de lo que es una buena decisión la tiene que poner la empresa.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Lo que hay que conservar",
+        "texto": "Los casos resueltos valen más que las instrucciones que se escribieron para el modelo anterior"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las instrucciones habrá que retocarlas en cada cambio. Lo que sirve de un modelo al siguiente es la prueba de que el proceso funciona. Yo guardaría cuatro cosas por cada proceso con IA, en un lugar que pertenezca a la empresa y no a la cuenta del proveedor:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. La ficha de uso",
+            "definicion": "Qué modelo y qué versión usa el proceso, en qué plataforma, quién es su responsable y a qué buzón llegan los avisos. Mejor un buzón de equipo que el de una persona. Sin esta ficha, buena parte del plazo se va en averiguar a quién le afecta."
+          },
+          {
+            "termino": "2. Los casos de referencia",
+            "definicion": "Una muestra de casos reales, con los datos personales ocultos y la respuesta que el negocio da por buena. Debe incluir los difíciles y los que ya salieron mal, porque en los fáciles casi todos los modelos coinciden."
+          },
+          {
+            "termino": "3. La tolerancia acordada",
+            "definicion": "Qué diferencias se aceptan y cuáles detienen el cambio. Una redacción distinta puede dar igual. Un reembolso aprobado que antes se rechazaba, no. Lo decide quien responde por el proceso, y antes de ver los resultados."
+          },
+          {
+            "termino": "4. El motivo de cada ajuste",
+            "definicion": "Por qué se añadió cada regla a las instrucciones. Así se distingue la que recoge una política de la empresa, que se queda, de la que corregía un defecto del modelo anterior, que quizá ahora estorba."
+          }
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El cambio",
+        "texto": "El sustituto entra primero a mirar y después a decidir"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con esas piezas, el orden es sencillo. Primero se pasan los casos de referencia por el modelo nuevo, con las instrucciones tal como están, y se separan las diferencias que importan. Luego se ajusta lo necesario y se repite la prueba completa, porque arreglar un caso puede estropear otro."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Después, durante unos días, el modelo nuevo recibe los mismos casos que el actual sin que sus respuestas lleguen a nadie. Una persona revisa solo los desacuerdos. Algunos serán errores del nuevo y otros mostrarán que el anterior llevaba meses equivocándose, que también es una información valiosa. Cuando el responsable aprueba, el cambio se hace por partes y con margen antes de la fecha, para poder volver atrás mientras el modelo antiguo siga disponible."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "No todos los procesos merecen este recorrido. Un asistente que resume actas internas se puede cambiar tras una revisión breve. El esfuerzo se reserva para lo que mueve dinero, afecta a un cliente o deja una decisión que alguien tendrá que explicar. También es buen momento para preguntarse si algún proceso debería dejar de existir en vez de mudarse."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Elige el proceso con IA que más daño haría si decidiera distinto mañana. Pide a su responsable treinta casos ya resueltos, diez de ellos difíciles, con la respuesta correcta al lado. Es un número para arrancar, no una muestra estadística. Si reunirlos cuesta más de una semana, ya sabes qué habría pasado con el aviso del proveedor encima de la mesa."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Qué pasa cuando un proveedor retira un modelo de IA?",
+            "respuesta": "El modelo deja de estar disponible en la fecha anunciada y los procesos que lo llaman pueden dejar de funcionar. Según el servicio contratado, las peticiones fallan o la plataforma pasa a otra versión. Ambas situaciones exigen preparación: la primera detiene el proceso y la segunda puede cambiar sus decisiones sin que nadie lo note."
+          },
+          {
+            "pregunta": "¿Con cuánta antelación avisan de la retirada de un modelo de IA?",
+            "respuesta": "Depende del proveedor, del tipo de modelo y de la plataforma. Anthropic, por ejemplo, se compromete a avisar con al menos 60 días para sus modelos publicados, según su documentación de diciembre de 2026. Las versiones preliminares pueden tener condiciones distintas. Conviene consultar la página de retiradas del servicio que se tiene contratado y registrar un buzón de equipo para los avisos."
+          },
+          {
+            "pregunta": "¿Basta con cambiar el nombre del modelo por el que recomienda el proveedor?",
+            "respuesta": "Técnicamente a veces basta, pero no demuestra que el proceso siga funcionando igual. Dos modelos pueden responder distinto a la misma instrucción, aunque el nuevo sea mejor en general. Antes de cambiarlo hay que pasar por él casos ya resueltos, comparar las respuestas y pedir al responsable del proceso que apruebe las diferencias."
+          },
+          {
+            "pregunta": "¿Podemos evitar que nos retiren el modelo usando uno abierto?",
+            "respuesta": "Un modelo abierto instalado en servidores propios no se apaga por decisión del fabricante, así que la empresa controla la fecha del cambio. A cambio asume los servidores, la seguridad y el mantenimiento, y con el tiempo también querrá actualizarlo. Los casos de prueba siguen haciendo falta. Compensa cuando hay más razones para tenerlo en casa, no solo por evitar una retirada."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un proceso con IA va a cambiar de modelo varias veces a lo largo de su vida, y conviene presupuestarlo como mantenimiento desde el primer día. La empresa que conserva sus casos resueltos puede además aprovechar un modelo mejor cuando aparece, sin esperar a que la obliguen. Si el aviso llegara este lunes, ¿quién en su organización podría demostrar que el modelo nuevo decide tan bien como el que se va?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Preparemos sus procesos con IA para el próximo cambio de modelo",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "what-to-do-when-your-ai-provider-retires-a-model",
+    "titulo": "What if your AI provider retires your model?",
+    "entradilla": "Treat it as a move with a fixed date. Find out which processes use the model, run a set of already resolved cases through its replacement, and have the process owner sign off on the differences. With those cases on file, the switch is a contained piece of work. Without them, you find the differences once a customer has felt them.",
+    "descripcion": "Find which processes use it, test the replacement on cases you have already resolved, and have the process owner approve the differences in time.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Treat it as a move with a fixed date. Find out which processes use the model, run a set of already resolved cases through its replacement, and have the process owner sign off on the differences. With those cases on file, the switch is a contained piece of work. Without them, you find the differences once a customer has felt them."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A back-office system can run for ten years with few changes, and many companies organized their technology around that expectation. A process built on an AI model lives differently. The provider releases new versions, stops recommending the old ones and, one day, switches them off. The process still belongs to you, but one of its parts runs on somebody else's calendar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Notice tends to arrive as a technical email with a version name and a date. It looks like a job for IT: change one line of configuration and move on. The technical part is sometimes that short. What takes time is establishing whether the process will still make the decisions the business wants, and IT doesn't hold that answer."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "What do we do when a provider retires the AI model we built on?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Spend the notice period comparing, as well as connecting the replacement. The useful work is putting both models in front of the same cases while both still exist. After retirement there is nothing left to compare against except whatever records you kept. A few signs that a company is going to be late:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "The notice went to the inbox of whoever opened the account, and they have since left the project.",
+          "Nobody can say which processes use the model without asking three teams.",
+          "The planned test for the replacement is to type in a few questions and see if the answers look right.",
+          "The process owner will hear about the change once it is done."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The calendar",
+        "texto": "Retirement is announced, but the notice is shorter than many internal projects"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A public example gives a sense of scale. Anthropic, the maker of Claude, commits to at least 60 days' notice before it retires a publicly released model. For Claude Sonnet 4.5, notice went out on September 30, 2026 and the model was retired on November 30. Once a model is retired, requests to it fail. Source: Anthropic's model deprecation documentation, consulted in December 2026."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Two months is enough if the groundwork is in place. It runs short when you have to track down every use, get hours from the people who know the process, clear a security review and wait for the next committee. The same documentation warns that some cloud platforms offering these models set their own dates. Check the calendar of whoever provides the service you pay for, as well as the model maker's."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "One case is harder to see: the model inside someone else's software. There, the software vendor gets the notice and makes the switch. You may read about it in a release note, or you may not. Ask for a written commitment to tell you before the model is replaced and to leave you time to test."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The underlying problem",
+        "texto": "A model that is better overall can be worse at your process"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Think of an agent that reads complaints and decides which ones go to a person. Over several months, the team tuned its instructions until the right cases were being escalated. Those instructions were written around the quirks of one particular model. The new one has different quirks. It may handle long messages better and, at the same time, apply to the letter a rule its predecessor read loosely."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The agent still writes well, but the split has moved. More cases go to review and the team is swamped, or fewer do and a serious complaint gets closed automatically. Neither one throws an error. You notice weeks later, in a queue that keeps growing or a customer who writes in again."
+      },
+      {
+        "tipo": "cita",
+        "texto": "The provider supplies the model. The definition of a good decision has to come from you.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What to keep",
+        "texto": "Resolved cases are worth more than the instructions you wrote for the old model"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Instructions will need rework at every switch. What carries over from one model to the next is the evidence that the process works. I would keep four things for each process that uses AI, somewhere the company owns, outside the provider's account:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. The usage record",
+            "definicion": "Which model and version the process uses, on which platform, who owns the process and which inbox receives notices. A team inbox beats a personal one. Without this record, much of the notice period goes on working out who is affected."
+          },
+          {
+            "termino": "2. The reference cases",
+            "definicion": "A sample of real cases with personal data masked and the answer the business considers right. Include the hard ones and the ones that have gone wrong before, because most models agree on the easy ones."
+          },
+          {
+            "termino": "3. The agreed tolerance",
+            "definicion": "Which differences are acceptable and which stop the switch. Different wording may not matter. Approving a refund that used to be declined does. The person accountable for the process decides, and does so before seeing the results."
+          },
+          {
+            "termino": "4. The reason for each adjustment",
+            "definicion": "Why each rule was added to the instructions. That lets you separate a rule that reflects company policy, which stays, from one that patched a flaw in the old model and may now get in the way."
+          }
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The switch",
+        "texto": "The replacement should watch first and decide later"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "With those pieces in hand, the order is simple. Run the reference cases through the new model with the instructions unchanged, and pull out the differences that matter. Adjust what needs adjusting, then repeat the whole test, because fixing one case can break another."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Next, for a few days, the new model receives the same cases as the current one, with its answers going nowhere. A person reviews only the disagreements. Some will be mistakes by the newcomer. Others will show that the old model had been getting something wrong for months, which is worth knowing too. Once the owner approves, switch in stages and well ahead of the date, so you can step back while the old model is still available."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Not every process deserves all this. An assistant that summarizes internal minutes can be moved after a brief check. Save the effort for whatever moves money, affects a customer or produces a decision someone will have to explain. It is also a good moment to ask whether a process should be closed down instead of moved."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Pick the AI process that would do the most harm if it decided differently tomorrow. Ask its owner for thirty resolved cases, ten of them hard, with the right answer beside each. That is a number to get going with, not a statistical sample. If gathering them takes more than a week, you know how the provider's notice would have gone."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "What happens when a provider retires an AI model?",
+            "respuesta": "The model stops being available on the announced date, and processes that call it may stop working. Depending on the service you use, requests fail or the platform moves you to another version. Both need preparation: the first halts the process, and the second can change its decisions without anyone noticing."
+          },
+          {
+            "pregunta": "How much notice do you get before an AI model is retired?",
+            "respuesta": "It depends on the provider, the type of model and the platform. Anthropic, for example, commits to at least 60 days for its publicly released models, according to its documentation as of December 2026. Preview versions may come with different terms. Check the retirement page of the service you pay for, and register a team inbox for notices."
+          },
+          {
+            "pregunta": "Can we just swap in the replacement the provider recommends?",
+            "respuesta": "Technically that is sometimes enough, but it doesn't show that the process still works the same way. Two models can respond differently to the same instruction, even when the new one is better overall. Before switching, run resolved cases through it, compare the answers and have the process owner approve the differences."
+          },
+          {
+            "pregunta": "Would an open model save us from forced retirements?",
+            "respuesta": "An open model running on your own servers can't be switched off by its maker, so you control the date of any change. In return you take on the servers, the security and the upkeep, and you will want to update it eventually. You still need the test cases. It makes sense when you have other reasons to run it in-house, beyond avoiding a retirement."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "An AI process will change models several times over its life, and that belongs in the maintenance budget from day one. A company that keeps its resolved cases can also take advantage of a better model when one appears, without waiting to be pushed. If the notice landed this Monday, who in your organization could show that the new model decides as well as the one on its way out?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's get your AI processes ready for the next model change",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
