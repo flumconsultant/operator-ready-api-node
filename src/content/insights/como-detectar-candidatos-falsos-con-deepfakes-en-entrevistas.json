@@ -1,0 +1,333 @@
+{
+  "estado": "publicado",
+  "fecha": "2027-01-01",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "field-note",
+  "es": {
+    "slug": "como-detectar-candidatos-falsos-con-deepfakes-en-entrevistas",
+    "titulo": "¿Cómo detectar candidatos falsos con deepfakes?",
+    "entradilla": "Comprobando que la persona entrevistada, la que firma el contrato y la que empieza a trabajar son la misma. Mirar mejor la pantalla ayuda poco, porque los defectos del vídeo falso cambian con cada versión. Lo que cuesta sostener es una identidad completa a lo largo de todo el proceso, y ahí es donde hay que mirar.",
+    "descripcion": "Comprobando que quien hizo la entrevista, quien firma y quien empieza a trabajar son la misma persona. Cuatro controles para una empresa mediana.",
+    "linkedin": {
+      "texto": "Una videollamada demuestra que alguien respondió bien. No demuestra quién era.\n\nSelección entrevista, administración recoge los documentos y sistemas entrega los accesos. Cada área hace bien su parte, y a menudo ninguna comprueba que las tres trataron con la misma persona.\n\nCuatro controles para cerrar ese hueco sin convertir la entrevista en un interrogatorio.",
+      "hashtags": [
+        "IA",
+        "RecursosHumanos",
+        "Ciberseguridad"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Comprobando que la persona entrevistada, la que firma el contrato y la que empieza a trabajar son la misma. Mirar mejor la pantalla ayuda poco, porque los defectos del vídeo falso cambian con cada versión. Lo que cuesta sostener es una identidad completa a lo largo de todo el proceso, y ahí es donde hay que mirar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Contratar a distancia ya es rutina para muchos puestos. Se publica la vacante, se hacen dos o tres entrevistas por vídeo, se firma en línea y se envía el equipo a una dirección. Es posible que nadie de la empresa haya estado nunca en la misma habitación que la persona contratada. Durante un tiempo eso importó poco, porque ver una cara y conversar con ella parecía suficiente."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hoy un candidato puede cambiar su cara y su voz durante una llamada, o pedir a otra persona que haga la entrevista en su lugar. El riesgo va más allá de contratar a alguien que no sabe hacer el trabajo: se entregan una cuenta, un equipo y acceso a los datos a alguien cuya identidad nadie conoce. Por eso la pregunta también le toca a quien dirige operaciones y a seguridad, aunque llegue por Recursos Humanos."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Cómo detectamos candidatos falsos en entrevistas por vídeo?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con una comprobación de identidad en un momento fijo del proceso, igual para todos los finalistas, y con una persona que compare las etapas entre sí. La entrevista sigue sirviendo para evaluar si alguien puede hacer el trabajo. Saber quién es requiere otro paso. Estas señales indican que ese paso todavía no existe:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Quien recibe a la persona el primer día no participó en ninguna entrevista y no tiene con quién comparar.",
+          "Las referencias se piden a los teléfonos y correos que dio el propio candidato.",
+          "El equipo se envía a una dirección distinta de la declarada y nadie pregunta por qué.",
+          "La cuenta nueva tiene todos los accesos del puesto desde la primera mañana."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Los trucos visuales",
+        "texto": "Las señales en la pantalla caducan y además acusan a inocentes"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Buena parte de los consejos que circulan son visuales: pedir que el candidato se pase la mano por delante de la cara, que gire la cabeza, que se levante. Algunos funcionan con ciertas herramientas. El problema es que cada uno describe un defecto de la tecnología de hoy, y los defectos se corrigen. Un control basado en ellos deja de servir sin avisar, y el equipo sigue confiando en él."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "También falla en la otra dirección. Una conexión lenta desfasa los labios y la voz. Una cámara barata deforma los bordes de la cara. Una persona nerviosa, o con una condición que afecta a su mirada o a su forma de hablar, puede parecer extraña en pantalla sin ocultar nada. Si la sospecha depende de la impresión de quien entrevista, se descarta a gente honesta por motivos que nadie sabría defender después."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El FBI ya advertía en enero de 2025 de que trabajadores informáticos norcoreanos usaban IA y cambio de rostro en entrevistas por vídeo para ocultar su identidad. Su recomendación fue verificar la identidad durante la selección, en la incorporación y a lo largo del empleo de cualquier trabajador remoto. En octubre de 2026 añadió que ningún indicador aislado basta para identificarlos de forma fiable. Fuente: avisos públicos del FBI I-012325-PSA e I-101326-PSA."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El problema de fondo",
+        "texto": "El fraude pasa por los huecos entre áreas, donde nadie compara"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en la contratación de una analista de datos en remoto. Selección habla con ella dos veces. Administración recibe una foto del documento y los datos bancarios. Sistemas crea la cuenta y envía el equipo. Su jefa la saluda el lunes, en una reunión con la cámara apagada porque la conexión va mal. Cada área cumplió su tarea, y nadie tenía el encargo de confirmar que las cuatro habían tratado con la misma persona."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ese reparto tenía sentido cuando la incorporación era presencial, porque la comparación ocurría sola: quien hizo la entrevista se cruzaba con la persona nueva en el pasillo. Al pasar el proceso a remoto, la empresa trasladó los trámites y perdió ese control, que no estaba escrito en ninguna parte. Recuperarlo exige ponerlo en el proceso con un responsable."
+      },
+      {
+        "tipo": "cita",
+        "texto": "La entrevista dice si alguien puede hacer el trabajo. Quién es esa persona hay que comprobarlo aparte.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El procedimiento",
+        "texto": "Cuatro controles hacen que la identidad tenga que sostenerse de principio a fin"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Ninguno es infalible por separado. Juntos obligan a quien suplanta a mantener la misma historia ante personas distintas, en momentos distintos y por canales que no controla. Yo los pondría en este orden:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Identidad antes de la oferta firme",
+            "definicion": "A cada finalista se le comprueba el documento en vivo, con una persona preparada para ello, con un servicio de verificación o en un encuentro presencial. Se hace al final porque pedir documentos a todos los que se postulan acumula datos personales que la empresa no necesita."
+          },
+          {
+            "termino": "2. Referencias por un canal propio",
+            "definicion": "Se llama al teléfono general de la empresa anterior o se escribe a una dirección que aparece en su web. Un teléfono facilitado por el candidato solo demuestra que alguien contesta. Los títulos se confirman con la institución que los emite."
+          },
+          {
+            "termino": "3. Un testigo de continuidad",
+            "definicion": "Una persona que estuvo en la entrevista participa, con cámara, en la primera reunión de trabajo y confirma que es la misma. Conviene que retome algo que se habló entonces: un proyecto, una decisión, una duda que quedó abierta."
+          },
+          {
+            "termino": "4. Accesos por etapas",
+            "definicion": "La cuenta nace con lo imprescindible y crece cuando la identidad está confirmada. El equipo se entrega en mano o con comprobación del documento, y un cambio de dirección o de cuenta bancaria se consulta antes de aceptarlo."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El cuarto control es el que más protege cuando los otros fallan. Si alguien pasa todos los filtros y su cuenta solo permite ver un entorno de formación, la empresa tiene un problema de contratación. Si esa misma cuenta abre la base de clientes, tiene un incidente de seguridad."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Los límites",
+        "texto": "Un control igual para todos protege también al candidato honesto"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La verificación se anuncia en la oferta y se aplica a todos los finalistas del mismo tipo de puesto. Pedirla solo a quien «parece raro», tiene acento o vive en otro país abre la puerta a discriminar. Anunciarla antes evita además que una persona honesta la viva como una acusación, y le da tiempo para pedir una alternativa si la necesita."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay una parte que conviene revisar con el área legal antes de empezar. Grabar entrevistas, guardar copias de documentos o usar reconocimiento facial implica tratar datos personales, a veces especialmente protegidos, y las reglas cambian según el país. A menudo basta con registrar quién hizo la comprobación, cuándo y con qué resultado, sin conservar la imagen."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Y si surge una duda, se trata como una duda. Se ofrece otro momento para verificar, con una persona diferente, y mientras tanto no se entregan accesos. Quien entrevistó no tiene que decidir en directo si está delante de un impostor."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Toma la última contratación remota y reconstruye quién vio a esa persona en cada etapa: entrevista, firma, entrega del equipo y primer día. Busca un solo nombre de tu empresa que aparezca en la primera y en la última. Si no lo hay, asigna ese papel en la próxima vacante. No requiere comprar nada."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Cómo saber si un candidato usa un deepfake en una entrevista por vídeo?",
+            "respuesta": "No hay una señal visual que lo demuestre con seguridad. Los desfases entre labios y voz o los bordes borrosos pueden deberse a una mala conexión, y las herramientas de suplantación corrigen sus defectos. Es más fiable comprobar la identidad en un paso aparte, verificar referencias por canales propios y confirmar que quien empieza a trabajar es quien hizo la entrevista."
+          },
+          {
+            "pregunta": "¿Hay que volver a las entrevistas presenciales?",
+            "respuesta": "No para todos los puestos. Un encuentro presencial al final del proceso es un control fuerte cuando el trabajo da acceso a dinero, datos de clientes o sistemas críticos. Para el resto puede bastar una verificación del documento en vivo, junto con accesos limitados durante las primeras semanas. Lo importante es decidirlo por tipo de puesto y no por la impresión que dé cada candidato."
+          },
+          {
+            "pregunta": "¿Usar IA para preparar la entrevista convierte a alguien en un candidato falso?",
+            "respuesta": "No. Una persona que usa un asistente para ordenar sus respuestas sigue siendo quien dice ser, y lo que hay que revisar en ese caso es cómo se evalúa. Un candidato falso oculta su identidad o envía a otra persona en su lugar. Son dos problemas distintos: el primero se resuelve cambiando la prueba y el segundo, verificando la identidad."
+          },
+          {
+            "pregunta": "¿Qué hacemos si descubrimos que ya contratamos a una persona falsa?",
+            "respuesta": "Tratarlo como un incidente de seguridad desde el primer momento. Seguridad suspende los accesos, conserva los registros y revisa qué información se consultó o se copió, mientras el área legal define la comunicación con la persona, las autoridades y los posibles afectados. Después conviene reconstruir en qué etapa se perdió la identidad y corregir ese paso para las siguientes contrataciones."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "La selección a distancia puede seguir siendo ágil con estos controles, porque casi todos recaen en los finalistas y en la primera semana. Lo que cambia es que alguien responde por la identidad de quien entra, igual que alguien responde por su contrato. En tu empresa, ¿quién podría asegurar hoy que la última persona contratada en remoto es la misma que hizo la entrevista?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Revisemos en qué punto de tu proceso de contratación se pierde la identidad",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "how-to-spot-fake-candidates-using-deepfakes-in-interviews",
+    "titulo": "How do you spot fake candidates using deepfakes?",
+    "entradilla": "By checking that the person you interviewed, the person who signs and the person who starts work are the same one. Staring harder at the screen helps little, because the flaws in fake video change with every release. What is hard to keep up is a whole identity across a whole hiring process, so that is the place to look.",
+    "descripcion": "Check that whoever interviewed, whoever signs and whoever starts work are the same person. Four controls a mid-sized company can run.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "By checking that the person you interviewed, the person who signs and the person who starts work are the same one. Staring harder at the screen helps little, because the flaws in fake video change with every release. What is hard to keep up is a whole identity across a whole hiring process, so that is the place to look."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Remote hiring is routine for many roles. You post the job, hold two or three video interviews, sign online and ship a laptop to an address. It is quite possible that nobody in the company has ever been in the same room as the new hire. For a while that mattered little, because seeing a face and talking to it felt like enough."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Today a candidate can change their face and voice during a call, or have somebody else sit the interview for them. The risk goes beyond hiring a person who can't do the job. You are handing an account, a machine and access to data to someone whose identity nobody knows. The question may land with HR, but it belongs to operations and security too."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "How do we detect fake candidates in video interviews?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "With an identity check at a fixed point in the process, the same for every finalist, and one person whose job is to compare the stages with each other. The interview is still good for judging whether someone can do the work. Knowing who they are takes a separate step. These are signs that the step doesn't exist yet:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Whoever welcomes the new hire on day one sat in on none of the interviews and has nobody to compare them with.",
+          "References are taken from phone numbers and emails the candidate supplied.",
+          "The laptop goes to a different address from the one on file, and nobody asks why.",
+          "The new account has every permission the role will ever need from the first morning."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Visual tricks",
+        "texto": "On-screen tells expire, and they point at innocent people"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Much of the advice in circulation is visual: ask the candidate to pass a hand in front of their face, turn their head, stand up. Some of it works against some tools. But each trick describes a flaw in today's technology, and flaws get fixed. A control built on them stops working without telling you, while the team goes on trusting it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "It fails in the other direction as well. A slow connection puts lips and voice out of step. A cheap camera smears the edges of a face. Someone who is nervous, or who has a condition that affects their gaze or speech, can look odd on screen while hiding nothing. If suspicion rests on the interviewer's impression, honest people get turned down for reasons nobody could defend later."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "In January 2025 the FBI was already warning that North Korean IT workers were using AI and face-swapping in video interviews to hide who they were. Its advice was to verify identity during hiring, at onboarding and throughout the employment of any remote worker. In October 2026 it added that no single indicator is enough to identify them reliably. Source: FBI public service announcements I-012325-PSA and I-101326-PSA."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The underlying problem",
+        "texto": "The fraud slips between departments, where nobody compares notes"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture hiring a remote data analyst. Recruiting talks to her twice. Administration receives a photo of her ID and her bank details. IT opens the account and ships the laptop. Her manager says hello on Monday, in a meeting with the camera off because the connection is poor. Every department did its job, and nobody had been asked to confirm that all four had dealt with the same person."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "That division of labor made sense when people started in an office, because the comparison happened by itself: the interviewer would run into the new hire in the corridor. When the process went remote, the paperwork moved across and that control was lost, since it had never been written down. Getting it back means putting it in the process, with an owner."
+      },
+      {
+        "tipo": "cita",
+        "texto": "An interview tells you whether someone can do the job. Who that someone is has to be checked separately.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The procedure",
+        "texto": "Four controls force an identity to hold up from start to finish"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "None of them is foolproof alone. Together they make an impostor keep the same story straight with different people, at different times, through channels they don't control. I would put them in this order:"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Identity before the firm offer",
+            "definicion": "Every finalist has their ID checked live, by someone trained to do it, through a verification service or in person. It comes at the end because collecting documents from every applicant piles up personal data the company has no need for."
+          },
+          {
+            "termino": "2. References through your own channel",
+            "definicion": "Call the previous employer's switchboard, or write to an address published on its website. A number supplied by the candidate only proves that somebody picks up. Confirm degrees with the institution that awarded them."
+          },
+          {
+            "termino": "3. A continuity witness",
+            "definicion": "Someone who was in the interview joins the first working meeting, cameras on, and confirms it is the same person. It helps to pick up a thread from that conversation: a project, a decision, a question left open."
+          },
+          {
+            "termino": "4. Access in stages",
+            "definicion": "The account starts with the bare minimum and grows once identity is confirmed. The laptop is handed over in person or against ID, and a change of address or bank account is queried before it is accepted."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The fourth control protects you most when the others fail. If somebody gets through every filter and their account only opens a training environment, you have a hiring problem. If that same account opens the customer database, you have a security incident."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The limits",
+        "texto": "A check that applies to everyone protects the honest candidate too"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Announce the check in the job posting and apply it to every finalist for the same type of role. Asking only the people who \"seem off\", have an accent or live abroad opens the door to discrimination. Saying so up front also keeps an honest person from hearing it as an accusation, and gives them time to ask for an alternative if they need one."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Part of this should go past legal before you start. Recording interviews, keeping copies of documents or using facial recognition all mean handling personal data, sometimes of a specially protected kind, and the rules vary by country. Often it is enough to log who did the check, when and with what result, without keeping the image."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "And when a doubt comes up, treat it as a doubt. Offer another time to verify, with a different person, and hold back access in the meantime. The interviewer shouldn't have to decide on the spot whether they are looking at an impostor."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Take your last remote hire and trace who saw that person at each stage: interview, signature, laptop delivery and first day. Look for one name from your company that appears at both the first and the last. If there isn't one, assign that role for the next opening. It doesn't require buying anything."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "How can you tell if a candidate is using a deepfake in a video interview?",
+            "respuesta": "No visual sign proves it for certain. Lips out of step with the voice or blurred edges can come from a bad connection, and impersonation tools keep fixing their flaws. It is more reliable to verify identity in a separate step, check references through your own channels and confirm that whoever starts work is whoever sat the interview."
+          },
+          {
+            "pregunta": "Do we need to go back to in-person interviews?",
+            "respuesta": "Not for every role. Meeting in person at the end of the process is a strong control when the job gives access to money, customer data or critical systems. For other roles, a live ID check may be enough, combined with limited access for the first few weeks. Decide it by type of role, and never by the impression a particular candidate makes."
+          },
+          {
+            "pregunta": "Does using AI to prepare for an interview make someone a fake candidate?",
+            "respuesta": "No. A person who uses an assistant to organize their answers is still who they say they are, and what needs a second look there is how you assess people. A fake candidate hides their identity or sends someone else in their place. These are two separate problems: you solve the first by changing the test and the second by verifying identity."
+          },
+          {
+            "pregunta": "What should we do if we find we have already hired a fake candidate?",
+            "respuesta": "Treat it as a security incident from the first minute. Security suspends access, preserves the logs and reviews what was viewed or copied, while legal works out how to deal with the person, the authorities and anyone affected. Afterwards, trace the stage at which the identity was lost and fix that step before the next hire."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Remote hiring can stay quick with these controls in place, because nearly all of them fall on finalists and on the first week. What changes is that somebody answers for the identity of the person coming in, just as somebody answers for their contract. In your company, who could say with confidence today that your last remote hire is the person who sat the interview?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's find the point in your hiring process where identity gets lost",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
