@@ -1,0 +1,317 @@
+{
+  "estado": "publicado",
+  "fecha": "2027-01-02",
+  "autor": "Carlos Andrés Ramírez",
+  "pilar": "responsible-scale",
+  "formato": "framework",
+  "es": {
+    "slug": "podemos-redactar-o-revisar-contratos-con-chatgpt-sin-abogado",
+    "titulo": "¿Revisar contratos con ChatGPT y sin abogado?",
+    "entradilla": "Sí, cuando el contrato parte de una plantilla que un abogado ya aprobó y se puede cancelar sin gran daño. En los demás, la IA sirve para preparar la consulta y alguien con criterio legal tiene que responderla. Lo que separa un caso del otro es cuánto cuesta deshacer lo firmado, y el importe lo refleja solo en parte.",
+    "descripcion": "Sí, si parte de una plantilla aprobada por un abogado y se puede cancelar sin gran daño. Tres carriles para decidir qué contratos necesitan consulta.",
+    "linkedin": {
+      "texto": "Muchas empresas deciden si llaman al abogado mirando el importe del contrato.\n\nUn contrato pequeño puede ceder la propiedad de un desarrollo o atar a la empresa durante años. ChatGPT explica bien lo que dice el documento, pero no sabe qué se acordó por teléfono ni qué cláusula falta.\n\nTres carriles para decidir qué se firma con una plantilla, qué se consulta y qué empieza en el abogado.",
+      "hashtags": [
+        "IA",
+        "Contratos",
+        "Pymes"
+      ]
+    },
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Sí, cuando el contrato parte de una plantilla que un abogado ya aprobó y se puede cancelar sin gran daño. En los demás, la IA sirve para preparar la consulta y alguien con criterio legal tiene que responderla. Lo que separa un caso del otro es cuánto cuesta deshacer lo firmado, y el importe lo refleja solo en parte."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En una empresa mediana se firman contratos todas las semanas: un proveedor de limpieza, un acuerdo de confidencialidad, una renovación de software, un cliente que envía sus propias condiciones. Casi ninguno pasa por un abogado. Alguien de administración lo lee por encima, pregunta si el precio es el acordado y lo manda a firmar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Por eso la comparación justa pocas veces es entre ChatGPT y un buen abogado. Suele ser entre ChatGPT y una lectura apurada un viernes por la tarde, y ahí la herramienta aporta bastante. La dificultad aparece cuando esa ayuda se convierte en permiso para firmar cosas que antes sí se consultaban."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La respuesta",
+        "texto": "¿Podemos redactar o revisar contratos con ChatGPT sin pasar por el abogado?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para contratos repetidos, cortos y cancelables, sí, siempre que exista una plantilla aprobada con la que comparar. Para los que son difíciles de deshacer, no. Entre ambos hay un grupo amplio en el que la IA hace la primera lectura y el abogado contesta dos o tres preguntas concretas. Estas señales indican que la empresa ya cruzó la línea sin haberlo decidido:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Se pide a la IA un contrato desde cero y se envía a la otra parte sin compararlo con ninguno anterior.",
+          "La pregunta que se le hace es «¿está bien este contrato?», y la respuesta se toma como una aprobación.",
+          "Cada área usa su propia versión del mismo acuerdo, porque cada una lo generó por su cuenta.",
+          "Se suben contratos completos, con nombres y precios, a una cuenta personal."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Lo que no está en el papel",
+        "texto": "La IA lee lo que está escrito, y muchos problemas están en lo que falta"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un asistente resume un contrato de treinta páginas en minutos, traduce una cláusula a lenguaje común y señala que la renovación es automática. Ese trabajo es útil y conviene aprovecharlo. Pero lo hace sobre el texto que recibe, y un contrato se entiende también por lo que ocurre alrededor."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Piensa en una empresa que encarga a un proveedor el desarrollo de su tienda en línea. El contrato describe plazos, pagos y entregas, y todo parece razonable. Nada dice de quién es el código al terminar. La herramienta puede advertirlo si alguien se lo pregunta, pero quien no conoce el riesgo tampoco sabe que debe preguntar. Además, no tiene forma de saber que en una llamada se prometió soporte durante un año, o que la empresa piensa cambiar de proveedor en seis meses."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A esto se suma la ley aplicable. Una cláusula habitual en un país puede ser nula en otro, y los modelos redactan con la misma seguridad en los dos casos. La propia OpenAI incluye entre los usos no permitidos el asesoramiento a medida que requiere licencia, como el legal, sin la participación adecuada de un profesional autorizado. Fuente: políticas de uso de OpenAI, versión del 29 de octubre de 2025."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El criterio",
+        "texto": "El importe engaña: lo que pesa es cuánto cuesta deshacer la firma"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Muchas empresas fijan la regla por dinero: a partir de cierta cifra, se consulta. Es fácil de aplicar y deja pasar lo peor. Una compra grande de material estándar, con entrega inmediata y pago contra factura, se resuelve rápido si algo sale mal. Un acuerdo de colaboración sin costo puede incluir una exclusividad de varios años que cierre un mercado entero."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Yo empezaría por dos preguntas que puede contestar cualquier persona del área. La primera: si mañana queremos salir de este contrato, ¿qué perdemos? La segunda: ¿en qué se aparta de la plantilla que ya tenemos aprobada? Con esas dos respuestas casi siempre queda claro a dónde va el documento."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Un contrato necesita abogado según lo que cuesta salir de él, más que según lo que cuesta firmarlo.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "El marco",
+        "texto": "Tres carriles ponen al abogado donde su criterio cambia el resultado"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Plantilla",
+            "definicion": "Contratos frecuentes, cortos y cancelables que salen de un modelo aprobado por un abogado. La IA completa los datos y compara la versión final con el original. Si no hay cambios en las cláusulas, firma quien tenga poder para hacerlo."
+          },
+          {
+            "termino": "2. Consulta acotada",
+            "definicion": "El documento lo trae la otra parte, o alguien tocó una cláusula sensible: responsabilidad, renovación, exclusividad, datos o propiedad. La IA prepara una página con las diferencias y las dudas. El abogado responde a esa página y revisa las cláusulas marcadas."
+          },
+          {
+            "termino": "3. Abogado desde el principio",
+            "definicion": "Lo que es difícil de revertir o tiene reglas propias: despidos, inmuebles, garantías personales, entrada de socios, cesión de propiedad intelectual y cualquier asunto con un conflicto abierto. Aquí la IA ayuda a ordenar los hechos, y el borrador lo dirige el profesional."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El primer carril solo funciona si las plantillas existen, y ahí conviene invertir. Un abogado que revisa cinco modelos y escribe qué cláusulas no se tocan deja resueltos muchos contratos futuros. Su tiempo rinde más en esa tarea que leyendo por décima vez el mismo acuerdo de confidencialidad."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El segundo mejora con la calidad de la pregunta. «Revise este contrato» obliga a leerlo todo. «El cliente quiere eliminar el límite de responsabilidad de la cláusula 9, ¿qué podemos aceptar?» se contesta mucho antes. Eso sí, conviene que el abogado reciba también el documento completo, por si la duda importante estaba en otra página."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "La confidencialidad",
+        "texto": "Lo que se escribe en el chat puede terminar en manos de la otra parte"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un contrato lleva precios, nombres y condiciones que a menudo están bajo confidencialidad. Subirlo a una cuenta personal puede incumplir el mismo acuerdo que se está revisando. Lo mínimo es una cuenta de empresa cuyas condiciones excluyan el entrenamiento con esos datos, y quitar lo que no haga falta para la consulta."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hay otro riesgo menos conocido. En febrero de 2026, un juez federal de Nueva York decidió que las conversaciones de un acusado con la versión de consumo de un asistente de IA no estaban protegidas por el secreto entre abogado y cliente, entre otras razones porque la herramienta no es un abogado. Fuente: United States v. Heppner, Distrito Sur de Nueva York. Es un caso penal de un solo país y otros tribunales pueden resolver distinto. Aun así, aconseja prudencia: si hay una disputa a la vista, la estrategia se habla con el abogado antes de escribirla en un chat."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Por dónde empezar",
+        "texto": "Reúne los últimos veinte contratos firmados y anota al lado de cada uno qué se perdería al salir de él mañana. Los que se repiten y se cancelan fácil indican qué plantillas encargar primero. Los que dan un susto muestran qué debió pasar por un abogado, y conviene que los vea ahora."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "¿Es válido un contrato redactado con ChatGPT?",
+            "respuesta": "En general, la validez de un contrato depende de que las partes puedan obligarse, estén de acuerdo y cumplan los requisitos de la ley aplicable, sin importar con qué herramienta se escribió. El riesgo está en el contenido: cláusulas nulas en tu país, contradicciones o ausencias que se descubren cuando hay un conflicto. Quien firma responde por ese texto."
+          },
+          {
+            "pregunta": "¿Qué contratos no conviene hacer sin abogado?",
+            "respuesta": "Los que son difíciles de deshacer o tienen reglas propias: despidos, inmuebles, garantías personales, entrada de socios, cesión de propiedad intelectual y acuerdos que cierran un conflicto. También los que incluyen exclusividad larga o responsabilidad sin límite, aunque el importe sea pequeño. En esos casos la IA puede ordenar los hechos y los documentos antes de la primera reunión."
+          },
+          {
+            "pregunta": "¿Cómo pedirle a ChatGPT que revise un contrato?",
+            "respuesta": "Dale una referencia y una tarea concreta. Funciona mejor pedirle que compare el documento con tu plantilla, liste cada diferencia con el número de cláusula y explique qué parte asume más obligaciones. Pregunta también qué temas habituales no aparecen. Después comprueba cada punto en el texto original, porque puede citar mal una cláusula o pasar otra por alto."
+          },
+          {
+            "pregunta": "¿Se puede subir un contrato confidencial a ChatGPT?",
+            "respuesta": "Depende del acuerdo firmado y del tipo de cuenta. Antes de subirlo hay que revisar si la cláusula de confidencialidad permite compartirlo con proveedores tecnológicos y si las condiciones del servicio excluyen entrenar con esos datos. Una cuenta personal no es el lugar adecuado. Muchas dudas se resuelven pegando solo la cláusula, sin nombres ni precios."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con este reparto, la empresa puede leer mejor los contratos pequeños que antes nadie leía y reservar el gasto legal para los que la comprometen durante años. La decisión que queda en manos de la dirección es quién coloca cada documento en su carril. En tu empresa, ¿quién puede decir hoy que un contrato no se firma hasta que lo vea un abogado?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Definamos qué contratos puede tratar tu equipo con IA y cuáles necesitan consulta",
+        "destino": "/es/contacto"
+      }
+    ]
+  },
+  "en": {
+    "slug": "can-you-draft-or-review-contracts-with-chatgpt-without-a-lawyer",
+    "titulo": "Can ChatGPT review contracts without a lawyer?",
+    "entradilla": "Yes, when the contract starts from a template a lawyer has already approved and you can cancel it without much harm. For the rest, AI is good at preparing the question and someone with legal judgment has to answer it. What separates the two is how much it costs to undo the signature, and the contract value tells you only part of that.",
+    "descripcion": "Yes, if it starts from a lawyer-approved template and is easy to cancel. Three lanes for deciding which contracts need legal advice.",
+    "bloques": [
+      {
+        "tipo": "entradilla",
+        "texto": "Yes, when the contract starts from a template a lawyer has already approved and you can cancel it without much harm. For the rest, AI is good at preparing the question and someone with legal judgment has to answer it. What separates the two is how much it costs to undo the signature, and the contract value tells you only part of that."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "A mid-sized company signs contracts every week: a cleaning supplier, a non-disclosure agreement, a software renewal, a customer who sends over its own terms. Hardly any of them reach a lawyer. Somebody in administration skims the document, checks that the price is the one agreed and sends it off for signature."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "So the fair comparison is rarely ChatGPT against a good lawyer. More often it is ChatGPT against a hurried read on a Friday afternoon, and there the tool helps a good deal. Trouble starts when that help turns into permission to sign things that used to get a second opinion."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The answer",
+        "texto": "Can we draft or review contracts with ChatGPT without going to a lawyer?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "For short, repeated contracts you can cancel, yes, provided there is an approved template to compare against. For the ones that are hard to undo, no. In between sits a large group where AI does the first read and a lawyer answers two or three specific questions. These signs suggest a company has crossed the line without ever deciding to:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Someone asks AI for a contract from scratch and sends it to the other side without checking it against an earlier one.",
+          "The question put to the tool is \"is this contract OK?\", and the reply is treated as sign-off.",
+          "Every department has its own version of the same agreement, because each one generated its own.",
+          "Whole contracts, names and prices included, are uploaded to a personal account."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "What the page leaves out",
+        "texto": "AI reads what is written, and many problems lie in what is missing"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "An assistant will summarize a thirty-page contract in minutes, put a clause into plain language and point out that renewal is automatic. That is useful work and worth having. But it works from the text it is given, and a contract also has to be read against what is going on around it."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Picture a company hiring a supplier to build its online store. The contract covers deadlines, payments and deliverables, and it all looks sensible. It says nothing about who owns the code at the end. The tool may flag that if asked, but a person who doesn't know the risk doesn't know to ask. Nor can it know that a year of support was promised on a call, or that the company plans to change suppliers in six months."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Then there is governing law. A clause that is routine in one country can be void in another, and the models write with equal confidence in both. OpenAI itself lists among its prohibited uses tailored advice that requires a license, such as legal advice, without appropriate involvement by a licensed professional. Source: OpenAI usage policies, version of October 29, 2025."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The test",
+        "texto": "Contract value misleads: what counts is the cost of undoing it"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Many companies set the rule by money: above a certain amount, ask legal. It is easy to apply and it lets the worst ones through. A large order of standard materials, delivered at once and paid on invoice, is quickly sorted out if something goes wrong. A partnership agreement that costs nothing can carry several years of exclusivity and close off an entire market."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "I would start with two questions anyone in the department can answer. First: if we wanted out of this contract tomorrow, what would we lose? Second: where does it depart from the template we have already approved? Those two answers nearly always tell you where the document should go."
+      },
+      {
+        "tipo": "cita",
+        "texto": "Whether a contract needs a lawyer depends more on what it costs to leave than on what it costs to sign.",
+        "fuente": "BECOME"
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "The framework",
+        "texto": "Three lanes put the lawyer where legal judgment changes the outcome"
+      },
+      {
+        "tipo": "indice",
+        "items": [
+          {
+            "termino": "1. Template",
+            "definicion": "Frequent, short, cancelable contracts built on a model a lawyer has approved. AI fills in the details and compares the final version with the original. If no clause has changed, whoever has signing authority signs."
+          },
+          {
+            "termino": "2. Narrow question",
+            "definicion": "The other side supplied the document, or somebody altered a sensitive clause: liability, renewal, exclusivity, data or ownership. AI prepares one page of differences and open points. The lawyer answers that page and reviews the clauses it flags."
+          },
+          {
+            "termino": "3. Lawyer from the start",
+            "definicion": "Anything hard to reverse or with rules of its own: dismissals, real estate, personal guarantees, new shareholders, transfers of intellectual property and any matter already in dispute. Here AI helps put the facts in order, and the professional leads the draft."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The first lane only works if the templates exist, and that is where the money is well spent. A lawyer who reviews five models and writes down which clauses stay untouched has settled a great many future contracts. Their time goes further there than in reading the same non-disclosure agreement for the tenth time."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "The second lane is as good as the question you ask. \"Please review this contract\" means reading all of it. \"The customer wants to strike the liability cap in clause 9, what can we accept?\" gets an answer much sooner. Send the full document along with it, though, in case the point that mattered was on another page."
+      },
+      {
+        "tipo": "subtitulo",
+        "antetitulo": "Confidentiality",
+        "texto": "What you type into the chat can end up with the other side"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Contracts contain prices, names and terms that are often confidential. Uploading one to a personal account may breach the very agreement you are reviewing. The minimum is a company account whose terms rule out training on that data, with anything the question doesn't need taken out first."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "There is a less familiar risk as well. In February 2026 a federal judge in New York held that a defendant's conversations with the consumer version of an AI assistant were not covered by attorney-client privilege, partly because the tool is not an attorney. Source: United States v. Heppner, Southern District of New York. It is one criminal case in one country, and other courts may see it differently. It still argues for caution: if a dispute is on the horizon, talk strategy with your lawyer before typing it into a chat."
+      },
+      {
+        "tipo": "destacado",
+        "antetitulo": "Where to start",
+        "texto": "Pull the last twenty contracts you signed and note beside each one what you would lose by leaving it tomorrow. The ones that repeat and cancel easily tell you which templates to commission first. The ones that give you a fright should have gone to a lawyer, and it is worth having one look at them now."
+      },
+      {
+        "tipo": "faq",
+        "items": [
+          {
+            "pregunta": "Is a contract written by ChatGPT legally valid?",
+            "respuesta": "Generally, validity depends on the parties being able to commit themselves, agreeing to the terms and meeting the requirements of the governing law, whatever tool was used to write it. The risk lies in the content: clauses that are void in your country, contradictions, or gaps that come to light in a dispute. Whoever signs answers for that text."
+          },
+          {
+            "pregunta": "Which contracts should you not handle without a lawyer?",
+            "respuesta": "Those that are hard to undo or have rules of their own: dismissals, real estate, personal guarantees, new shareholders, transfers of intellectual property and settlements. Add any contract with long exclusivity or uncapped liability, even if the amount is small. In those cases AI can put the facts and documents in order before the first meeting."
+          },
+          {
+            "pregunta": "How should you ask ChatGPT to review a contract?",
+            "respuesta": "Give it a reference and a specific task. It works better to ask it to compare the document with your template, list every difference by clause number and explain which side takes on more obligations. Ask which usual topics are missing, too. Then check each point against the original, because it can misquote one clause or overlook another."
+          },
+          {
+            "pregunta": "Can you upload a confidential contract to ChatGPT?",
+            "respuesta": "It depends on the agreement you signed and the type of account. Before uploading, check whether the confidentiality clause allows sharing with technology providers and whether the service terms rule out training on your data. A personal account is the wrong place for it. Many questions can be settled by pasting just the clause, without names or prices."
+          }
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Split this way, a company can read the small contracts nobody used to read and keep its legal budget for the ones that bind it for years. What is left for leadership to decide is who puts each document in its lane. In your company, who can say today that a contract doesn't get signed until a lawyer has seen it?"
+      },
+      {
+        "tipo": "cta",
+        "texto": "Let's define which contracts your team can handle with AI and which need advice",
+        "destino": "/en/contact"
+      }
+    ]
+  }
+}
